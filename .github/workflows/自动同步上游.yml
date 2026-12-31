@@ -51,6 +51,16 @@ jobs:
             fi
           done
 
+          # 同步上游扫描工作流后，自动补回 branches: main（防止上游原版无分支限制导致发 APK tag 时误触发报错）
+          python3 - <<'PYEOF'
+          p = ".github/workflows/接口处理扫描工具.yml"
+          s = open(p, encoding="utf-8").read()
+          if "  push:\n" in s and "  push:\n    branches:" not in s:
+              s = s.replace("  push:\n", "  push:\n    branches:\n      - main\n", 1)
+              open(p, "w", encoding="utf-8").write(s)
+              print("已为接口处理扫描工具补回 branches: main 限制")
+          PYEOF
+
       - name: 合并上游网页配置并保留自有域名
         run: |
           python3 - <<'PYEOF'
