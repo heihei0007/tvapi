@@ -627,7 +627,7 @@ def main():
     first_batch = [t for t in tasks if t[2] in ("fixed", "auto")]
     new_batch = [t for t in tasks if t[2] == "new"]
 
-    for batch_label, batch in (("固定与已收录", first_batch), ("新候选与多仓展开", new_batch)):
+    for batch_label, batch in (("固定与已收录", first_batch), ("新候选", new_batch)):
         if not batch:
             continue
         with ThreadPoolExecutor(max_workers=WORKERS) as ex:
@@ -647,32 +647,33 @@ def main():
                     r = {"name": name, "status": "EXC", "ok": False, "fail_reason": str(e), "bytes": 0, "success_url": url}
                     ok_valid, expanded = False, []
                 handle_result(item, r, ok_valid, expanded)
-        if batch_label == "新候选与多仓展开":
-            # 把多仓展开出的子接口继续跑一轮（共享剩余时间预算）
-            extra = []
-            for url, hint in expand_queue:
-                if time.time() > deadline or len(extra) >= MAX_NEW_PER_RUN:
-                    break
-                name = allocate_name(url, hint, state, reserved_plus)
-                reserved_plus.add(api_dl()._file_key(name) + ".json")
-                extra.append((url, name, "new"))
-            if extra:
-                print(f"\n📂 多仓展开额外补测 {len(extra)} 个子接口…")
-                with ThreadPoolExecutor(max_workers=WORKERS) as ex2:
-                    futs2 = {ex2.submit(run_one, it): it for it in extra if time.time() <= deadline}
-                    for fut in as_completed(futs2):
-                        item = futs2[fut]
-                        try:
-                            _, r, ok_valid, _ = fut.result()
-                        except Exception as e:
-                            url, name, kind = item
-                            r = {"name": name, "ok": False, "fail_reason": str(e), "bytes": 0, "success_url": url}
-                            ok_valid = False
-                        handle_result(item, r, ok_valid, [])
-            # 多仓子接口里没跑完的存回 pending（名字已分配好）
-            for url, name in expand_queue:
-                if url not in [u for u, _, _ in extra] and url not in state["auto"]:
-                    state["pending"][url] = name
+    # 处理多仓展开的子接口（无论本轮新候选是否为空都独立执行）
+    if expand_queue and time.time() <= deadline:
+        # 把多仓展开出的子接口继续跑一轮（共享剩余时间预算）
+        extra = []
+        for url, hint in expand_queue:
+            if time.time() > deadline or len(extra) >= MAX_NEW_PER_RUN:
+                break
+            name = allocate_name(url, hint, state, reserved_plus)
+            reserved_plus.add(api_dl()._file_key(name) + ".json")
+            extra.append((url, name, "new"))
+        if extra:
+            print(f"\n📂 多仓展开额外补测 {len(extra)} 个子接口…")
+            with ThreadPoolExecutor(max_workers=WORKERS) as ex2:
+                futs2 = {ex2.submit(run_one, it): it for it in extra if time.time() <= deadline}
+                for fut in as_completed(futs2):
+                    item = futs2[fut]
+                    try:
+                        _, r, ok_valid, _ = fut.result()
+                    except Exception as e:
+                        url, name, kind = item
+                        r = {"name": name, "ok": False, "fail_reason": str(e), "bytes": 0, "success_url": url}
+                        ok_valid = False
+                    handle_result(item, r, ok_valid, [])
+        # 多仓子接口里没跑完的存回 pending（名字已分配好）
+        for url, name in expand_queue:
+            if url not in [u for u, _, _ in extra] and url not in state["auto"]:
+                state["pending"][url] = name
 
     # 3) 用原生 update_list_txt 合并进 list.txt（只收 ok=True，旧条目保留）
     print(f"\n📌 本轮成功校验 {len(ok_results)} 条，调用原生 list.txt 合并…")
