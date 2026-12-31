@@ -13,6 +13,12 @@
       "url": "https://heihei0007.github.io/tvapi/",
       "icon": "icon-512.png",
       "desc": "https://heihei0007.github.io/tvapi/ · 与 App 内页面同步"
+    },
+    {
+      "name": "GitHub Releases 发布页（官方安装包备份）",
+      "url": "https://github.com/heihei0007/tvapi/releases",
+      "icon": "icon-512.png",
+      "desc": "进入 Releases 页面下载 mytv-1.0.5.apk，适合收藏发布记录"
     }
   ]
 }
