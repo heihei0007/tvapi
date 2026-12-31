@@ -1,0 +1,627 @@
+{
+  "spider": "http://1.94.31.214/api/dgyy/xiaosa0806.jar;md5;3f730fcabb00df7038c6f2f4e30d77e1",
+  "logo": "http://ficfac.com/logo.jpg",
+  "lives": [
+    {
+      "name": "DG直播【点击此处切换直播源】",
+      "type": 0,
+      "playerType": 2,
+      "url": "http://1.94.31.214/live/live9/dgtv.txt"
+    }
+  ],
+  "sites": [
+    {
+      "key": "js豆瓣",
+      "name": "💖首页┆豆瓣推荐|QQ群767828138",
+      "type": 3,
+      "api": "https://jihulab.com/ysxsbk/xduo/-/raw/main/libs/drpy2.min.js",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "ext": "https://jihulab.com/ysxsbk/xduo/-/raw/main/libs/douban.js"
+    },
+    {
+      "key": "豆瓣py",
+      "name": "💌┃影视导航[py]",
+      "type": 3,
+      "api": "http://ficfac.com/tv/py/douban.py",
+      "searchable": 0,
+      "filterable": 1
+    },
+    {
+      "name": "小白弹幕",
+      "key": "弹幕",
+      "type": 3,
+      "api": "csp_SecureDanmu",
+      "jar": "https://fastlink.cokey.xyz/f/N79LH4/danmu-spider-native.jar",
+      "searchable": 1,
+      "filterable": 0,
+      "quickSearch": 0,
+      "changeable": 0,
+      "ext": {
+        "apiUrls": [
+          "https://dm.abai.ccwu.cc/abai|LogVar",
+          "https://danmu.lily.lat/lilyemby",
+          "https://danmu.longemby.com/lilyemby",
+          "https://logvarrn.278612356.xyz/steven",
+          "https://logvardm.278612356.xyz/steven",
+          "https://dm.wodenas.xin/xiatianemby",
+          "https://danmu.wangziyang.top/020116",
+          "https://justdanmu.irisnb.com/iris-danmu",
+          "https://dmfl.us.ci/87654321",
+          "https://dm.660505.xyz:8443/a123456",
+          "https://dandan.wenjian.de/wenjian",
+          "https://dm.9090x.eu.org/xiaobai",
+          "https://danmu.0000996.xyz/87654321",
+          "https://dm.199333.xyz/dm",
+          "https://danmu.qianting168.com/456765847636987622146901",
+          "https://dmapi.6565n.xyz/87654321",
+          "https://dm.626258.xyz/87654321",
+          "https://logo.saodu.work:8888/87654321",
+          "http://ecs.dysobo.cn:9321/87654321",
+          "https://danmu.bona1984.com:99/87654321",
+          "https://www.zhinianruying.cc.cd/87654321",
+          "https://88920.dpdns.org/87654321",
+          "https://Dm.lJiaoVm.com/luosen",
+          "https://logvar-danmu.rinrin.top/87654321",
+          "https://logvar-rinrin.netlify.app/r1NYa9i",
+          "https://logdanmu.kongcheng666.dpdns.org/a123456",
+          "https://danmu.iyo.us.ci/theft-dastardly-prognosis-hula-agenda2-dropkick"
+        ]
+      }
+    },
+    {
+      "key": "聚合短剧",
+      "name": "🎬聚合丨短剧",
+      "type": 3,
+      "api": "http://ficfac.com/tv/lib/聚合短剧.js",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "红豆短剧",
+      "name": "红豆短剧",
+      "type": 3,
+      "api": "http://ficfac.com/tv/py/红豆短剧.py"
+    },
+    {
+      "key": "csp_T4_红果短剧_xxy",
+      "name": "红果短剧",
+      "type": 4,
+      "api": "https://api.uumnet.com/tvbox/php/nxduanju_xxy.php?token=nxyyds",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "NB012",
+      "name": "解析秒播",
+      "type": 3,
+      "api": "http://app.69mini.com/tvbox/AppYsV2.js",
+      "ext": {
+        "host": "http://ld.69mzf.cn/api.php/app/",
+        "*": [
+          "https://niubi.69mini.com/api/?key=de8570d02b2e5181978a6c47a8eb4d91&url="
+        ]
+      }
+    },
+    {
+      "key": "裤佬爱剧PY",
+      "name": "DG秒播",
+      "type": 3,
+      "api": "http://ficfac.com/tv/py/ppx.py",
+      "ext": "http://43.248.117.123:4680"
+    },
+    {
+      "key": "半日99",
+      "name": "半日秒播",
+      "type": 3,
+      "api": "csp_App99",
+      "ext": {
+        "host": "http://103.217.190.91:19987/app/bn",
+        "appkey": "http://ficfac.com/tv/24d625a8a29b4700a1a294c6f3b29e2c",
+        "versionName": "http://ficfac.com/tv/3.5.8",
+        "name": "http://ficfac.com/tv/半日闲",
+        "package": "http://ficfac.com/tv/com.yf.lelian",
+        "buildNumber": "2001",
+        "buildSignature": "http://ficfac.com/tv/A40DA80A59D170CAA950CF15C18C454D47A39B26989D8B640ECD745BA71BF5DC"
+      }
+    },
+    {
+      "key": "世界",
+      "name": "世界秒播",
+      "type": 3,
+      "api": "csp_AppGet",
+      "searchable": 1,
+      "changeable": 1,
+      "ext": {
+        "url": "https://appcms.4ksj.app",
+        "dataKey": "http://ficfac.com/tv/O3K6rYx75Q4xtiIE",
+        "dataIv": "http://ficfac.com/tv/O3K6rYx75Q4xtiIE"
+      }
+    },
+    {
+      "key": "马猴影视",
+      "name": "马猴秒播",
+      "type": 3,
+      "api": "csp_App3Q",
+      "ext": {
+        "host": "https://45.150.167.18:8000",
+        "finger": "http://ficfac.com/tv/SF-A962FEC75DA28D7514F2A16580334272A78AC0A8429F10C94F47C1BAFC876E3F",
+        "updateId": "http://ficfac.com/tv/43c1ef69-3748-aaeb-317f-c621c77653ee",
+        "deviceBrand": "http://ficfac.com/tv/vivo",
+        "deviceModel": "http://ficfac.com/tv/V2309A",
+        "pkg": "http://ficfac.com/tv/com.damahou.tv",
+        "sk": "http://ficfac.com/tv/SK-woniu-thanks",
+        "ver": "1"
+      }
+    },
+    {
+      "key": "怀桑",
+      "name": "怀桑秒播",
+      "type": 3,
+      "api": "csp_AppQi",
+      "searchable": 1,
+      "changeable": 1,
+      "ext": {
+        "site": "https://daen-1256234123.cos.ap-shanghai.myqcloud.com/MuQi/mqxhqj.txt",
+        "dataKey": "http://ficfac.com/tv/kj37zs29q22jk96t",
+        "dataIv": "http://ficfac.com/tv/kj37zs29q22jk96t",
+        "init": "http://ficfac.com/tv/initV122",
+        "ua": "http://ficfac.com/tv/okhttp/3.10.0"
+      }
+    },
+    {
+      "key": "天堂",
+      "name": "天堂秒播",
+      "type": 3,
+      "api": "csp_AppDrama",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "appName": "http://ficfac.com/tv/电影天堂",
+        "publicKey": "http://ficfac.com/tv/MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
+        "dataKey": "http://ficfac.com/tv/D2KREWRIBVNAUJJYEDL4VFHOY2Q0PQ==",
+        "dataIv": "http://ficfac.com/tv/OC1A06E197EF10CF3F6058CA7A803B5E",
+        "pkg": "http://ficfac.com/tv/com.dytiantang.one",
+        "host": "",
+        "site": "https://dyttandroid04-1372779881.cos.ap-shanghai.myqcloud.com/app_dyttandroid.txt",
+        "version": "http://ficfac.com/tv/3.0.0.7",
+        "decrypt": "0"
+      }
+    },
+    {
+      "key": "橘汁",
+      "name": "橘汁秒播",
+      "type": 3,
+      "api": "csp_AppDrama",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "appName": "http://ficfac.com/tv/橘汁",
+        "publicKey": "http://ficfac.com/tv/MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB",
+        "dataKey": "http://ficfac.com/tv/OW1WBLFZCLJ0WTNJCDMYEGXWYVP3PT0=",
+        "dataIv": "http://ficfac.com/tv/OC1A06E197EF10CF3F6058CA7A803B5E",
+        "pkg": "http://ficfac.com/tv/com.mxj.wylcjbxyx",
+        "host": "",
+        "site": "https://123-1349250429.cos.ap-shanghai.myqcloud.com/app.txt",
+        "version": "http://ficfac.com/tv/3.0.2.3",
+        "decrypt": "1"
+      }
+    },
+    {
+      "key": "薯条",
+      "name": "薯条秒播",
+      "type": 3,
+      "api": "csp_AppDrama",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "appName": "http://ficfac.com/tv/薯条影视",
+        "publicKey": "http://ficfac.com/tv/MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
+        "dataKey": "http://ficfac.com/tv/A1VACZJWDKRZY1P3MFV0DDRAZ3F3PT0=",
+        "dataIv": "http://ficfac.com/tv/OC1A06E197EF10CF3F6058CA7A803B5E",
+        "pkg": "http://ficfac.com/tv/com.st.standroid",
+        "host": "",
+        "site": "https://dyttandroid-1372779881.cos.ap-guangzhou.myqcloud.com/app_dyttandroid.txt",
+        "version": "http://ficfac.com/tv/5.0.0.1",
+        "decrypt": "0"
+      }
+    },
+    {
+      "name": "溜溜球秒播",
+      "key": "AppV7Llq",
+      "type": 3,
+      "jar": "https://zl.wpscdn.cn/2026/08/08/space_img/20e4ea98-d34f-4dc1-88ef-df3f30582e9a.png",
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "ext": "http://ficfac.com/tv/AppV7Llq"
+    },
+    {
+      "name": "猪脚秒播",
+      "key": "AppV7Zjdr",
+      "type": 3,
+      "jar": "https://zl.wpscdn.cn/2026/08/08/space_img/20e4ea98-d34f-4dc1-88ef-df3f30582e9a.png",
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "ext": "http://ficfac.com/tv/AppV7Zjdr"
+    },
+    {
+      "name": "小叔子秒播",
+      "key": "AppV7Xsz",
+      "type": 3,
+      "jar": "https://zl.wpscdn.cn/2026/08/08/space_img/20e4ea98-d34f-4dc1-88ef-df3f30582e9a.png",
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "ext": "http://ficfac.com/tv/AppV7Xsz"
+    },
+    {
+      "name": "小姨子秒播",
+      "key": "AppV7Xyz",
+      "type": 3,
+      "jar": "https://zl.wpscdn.cn/2026/08/08/space_img/20e4ea98-d34f-4dc1-88ef-df3f30582e9a.png",
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "ext": "http://ficfac.com/tv/AppV7Xyz"
+    },
+    {
+      "key": "山楂影视",
+      "name": "山楂秒播",
+      "type": 3,
+      "api": "csp_PianKu8"
+    },
+    {
+      "key": "枫叶影视",
+      "name": "枫叶秒播",
+      "type": 3,
+      "api": "csp_FengYe",
+      "ext": "https://www.vip1949.com/"
+    },
+    {
+      "key": "瓜子py",
+      "name": "瓜子秒播",
+      "type": 3,
+      "searchable": 1,
+      "changeable": 1,
+      "api": "http://ficfac.com/tv/py/瓜子.py"
+    },
+    {
+      "key": "袋鼠影视",
+      "name": "袋鼠秒播",
+      "type": 3,
+      "api": "http://i6.cc.cd/disk//552/%E8%A2%8B%E9%BC%A0%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "荐片",
+      "name": "新荐片秒播",
+      "api": "csp_JianPian",
+      "type": 3
+    },
+    {
+      "key": "荐片_js",
+      "name": "荐片秒播",
+      "api": "http://ficfac.com/tv/lib/dgjianpian.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "type": 3
+    },
+    {
+      "key": "片库影视",
+      "name": "片库秒播",
+      "type": 3,
+      "api": "http://ficfac.com/tv/lib/片库.js",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "猎手影视",
+      "name": "猎手秒播",
+      "type": 3,
+      "api": "http://ficfac.com/tv/py/猎手影视.py",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "映画",
+      "name": "映画秒播",
+      "type": 3,
+      "api": "csp_AppGet",
+      "searchable": 1,
+      "changeable": 1,
+      "ext": {
+        "url": "https://cms140.yhg.one/",
+        "dataKey": "http://ficfac.com/tv/bM7iC9eA3oZ1nB7z",
+        "dataIv": "http://ficfac.com/tv/bM7iC9eA3oZ1nB7z"
+      }
+    },
+    {
+      "key": "小鹿",
+      "name": "小鹿秒播",
+      "type": 3,
+      "api": "csp_AppQi",
+      "searchable": 1,
+      "changeable": 1,
+      "ext": {
+        "site": "https://xiaolu-1319209748.cos.ap-beijing.myqcloud.com/xiaolu.txt",
+        "dataKey": "http://ficfac.com/tv/x5Bep6Q78VCeYnPS",
+        "dataIv": "http://ficfac.com/tv/x5Bep6Q78VCeYnPS",
+        "ua": "http://ficfac.com/tv/okhttp/3.10.0"
+      }
+    },
+    {
+      "key": "电影天堂",
+      "name": "电影天堂",
+      "type": 3,
+      "api": "csp_DyGod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "金牌影院_js",
+      "name": "金牌秒播",
+      "type": 3,
+      "api": "http://ficfac.com/tv/lib/金牌影院.js",
+      "changeable": 1
+    },
+    {
+      "key": "云云",
+      "name": "云云",
+      "type": 3,
+      "api": "http://ficfac.com/tv/py/云云.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "两个BT",
+      "name": "两个BT",
+      "type": 3,
+      "api": "http://ficfac.com/tv/py/两个BT.py",
+      "changeable": 1
+    },
+    {
+      "key": "4KVM",
+      "name": "4KVM",
+      "type": 3,
+      "api": "http://ficfac.com/tv/py/4KVM.py",
+      "changeable": 1
+    },
+    {
+      "key": "永乐影视_js",
+      "name": "永乐影视",
+      "type": 3,
+      "api": "http://ficfac.com/tv/lib/永乐视频.js",
+      "changeable": 1
+    },
+    {
+      "key": "麦田影院",
+      "name": "麦田影院",
+      "type": 3,
+      "api": "http://ficfac.com/tv/py/麦田影院.py",
+      "changeable": 1
+    },
+    {
+      "key": "欣欣影视",
+      "name": "欣欣影视",
+      "type": 3,
+      "api": "http://ficfac.com/tv/py/欣欣影视.py",
+      "changeable": 1
+    },
+    {
+      "key": "八戒影视",
+      "name": "八戒影视",
+      "type": 3,
+      "api": "http://ficfac.com/tv/py/八戒影视.py",
+      "changeable": 1
+    },
+    {
+      "key": "土豆浏览器",
+      "name": "土豆",
+      "type": 3,
+      "api": "http://ficfac.com/tv/py/土豆浏览器.py",
+      "changeable": 1
+    },
+    {
+      "key": "蓝鹰",
+      "name": "独家资源",
+      "type": 3,
+      "quickSearch": 1,
+      "api": "csp_AppQi",
+      "ext": {
+        "url": "",
+        "site": "https://lanyinghz.oss-cn-hangzhou.aliyuncs.com/lanyingxmy.txt",
+        "dataKey": "http://ficfac.com/tv/ca94b06ca359d80e",
+        "dataIv": "http://ficfac.com/tv/ca94b06ca359d80e",
+        "deviceId": "",
+        "version": "120"
+      }
+    },
+    {
+      "key": "骚火影视",
+      "name": "骚火影视",
+      "type": 3,
+      "api": "http://ficfac.com/tv/py/骚火影视.py",
+      "changeable": 1
+    },
+    {
+      "key": "灵虎",
+      "name": "灵狐",
+      "type": 3,
+      "quickSearch": 1,
+      "api": "csp_AppGet",
+      "ext": {
+        "url": "",
+        "site": "https://bind.315999.xyz/89.txt",
+        "dataKey": "http://ficfac.com/tv/#getapp@TMD@2025",
+        "dataIv": "http://ficfac.com/tv/#getapp@TMD@2025",
+        "deviceId": "",
+        "version": ""
+      }
+    },
+    {
+      "key": "哇哇",
+      "name": "哇哇",
+      "type": 3,
+      "api": "http://ficfac.com/tv/py/哇哇.py",
+      "style": {
+        "type": "rect",
+        "ratio": 1.33
+      },
+      "changeable": 1
+    },
+    {
+      "key": "测试v4",
+      "name": "测试V4",
+      "type": 3,
+      "api": "https://mpimg.cn/down.php/9a74bfc73bb24b1582d75d4fc1af6bee.py",
+      "ext": "http://v.2video.cc"
+    },
+    {
+      "name": "小柠檬",
+      "key": "AppV7Xnm",
+      "type": 3,
+      "jar": "http://52xinghe.top/aowu//bfdb--cvdvds.png;md5;17da169cd07a6584a0ab7d9464291ef1",
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "filterable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "http://ficfac.com/tv/7a70288565eb2ea7fcb9caa81e70fa9b13ee58ba1822aa8523c74f6a121a89bc345fe38fef9dc3fc249579a57e237a5fcdca41acd65631bf64f5fa9f6e835b3088a92063dceeb42d58a7b04ffb553fe14a1cb52152621a36607f9e80bf6f90ba6aff021af94fc7aa4c4453aab00fd1bafc3344c4b79dfbdd6197df10212118f04a8ce1677269682f7eff880659c02b6130657e2baa759a2a661fdb78f4954368400ebbef006a3a97e1fb18944fea369f7957db304afa6e5f0dfe603b1c42afdd515403fcae8f6db7ccd021e3d896637140e6489ab7cd6d49cf8a2f63a25f8fe284e8123a7a4be17ba891f781f5c7edd3713d7b0c73ba5e8603ae42a280261a701e7e4682b7cd25e75ca41afaae0de7b572a65014c334faa3f4c1d770325ba94d45d48f26a4ef64d7bb81e9b1105aa94dc790d956a3c5c36aeee9680539b1137e1094df404bc0dbca594c83e0fe452fe79a926f25029235e91af698fe5e0809c6dbc8cfa660835d3e80f8c08e4528ba05a5ebf26f740bb1cb312fb4efb68ff5ab6cf53a85b70ff1c3612fac6114da63875b249c06c39e6547dfe2600371137f291856a37fcc84cd6256845132d29ebde57a97070aeb4d61bfb44b052af4d55b1e271f3dbd2653f783a979ece1d6262879169e09346c792a07fd31a6b148d28be42a171dac86668a8c41ec42d4a5573f7fe6c9f131da7e68afb4f9da50992ec08ae363beef804e7147c77a14a46ed9ab5b35f708bad8c4455e873884ce3d3b28914b64ac719a36a2dd995235e3505a7f8f7bb50a2c341b6fff8a421d04c95c774175ff30ed4ed0932c6625de78aa3d78c9abe380308cbe246fbedb671bbb87bb7536e7c8764cd28bbcca308c9087861d5855d437dd05b0ee6db88b2ffd68d17b9fe98127c35d1a87e47cd56fe5663bc2eac29221a548723259a5436553e13d52aeb2dbf1096399b5533525b6b9867c1088b961fc57a38f7591a96bdcf0ae17575665bdcace575217e0acb1c86e925ee733d6088370847c20219e129d087171b89de92334c3ffa5eccd516e4c5471e9e4ddf9a9f261a2bf8c3a1e4e536caa570786334f8b56517808e03a27ce460bb00ee6129cd97e72f916d8abc991d0fda57ee71256252b423098ec627fc4a0d8640266689d37adb8afee73fe139d1e4b48df5c1df6700b21993de7320ffb774a20aa8d01367c83f72718a8542ce437741329df83fab2719a54f11ba54123edd62e809c690d85b06803f16d387fc62e3cd39dfc7415c54ef1bda6cb916a6cd37d7bb03dee89efdfff67b86d20cf21434b2a1ab67af7b2f1205b5730a8eb02e2de1cc162f003c506136afa3b80daff976f7140f6ea11830081967dc9c1600ea2901e71c7dbb0faf7b6170f684834ac51a9c7adbd34253e954760f8bb5c5e2b4d49e01c58df4a9de8ae6f3029889839bb4e70802298f248ec6e3b80bc0ade0f2c9a5e7fcf5bece85799ec0e86bb136535dc0c29b9641dcb78ea6f788f032e8470c22c386136357c45ab659a62be9b79eb081a21776ee78ab00050bf557f67a4a978eb16e64ca4f2616ad9ddec4a24f69fdf7c92b42c3f76e3f0755abe32579b7694c4b5556555338d9f14f1c353ec408277c9c342252f06a2deee94143f0f25f34eb2a48333772eb540103761688d197464091f4efdc327a5a8a514c051a4ba8747f0e46b466c241b439ac3bcec53c3904fe82ed1dbca177c32cbbbd51b66542afcdd83f23c27c6d045501728684f1b541902c91c0f447305d3a4f48b238f49d405a0be53bd115b0c993ca2950b8ed7fe461001fe540cf3a9c86caafba4893f8d47c2052096b09a0889567f1f6d053dadb64f3731f893a9d95d5237611e96576af2dd9b0c872a345b3b29c21ae7c9e911e145b75bf579148c5718c9828b184b8cdff45c8e9b62eecfc70e51a08c5a637bfa4751c629278e0e33f3d674f6d19936acbfde944bf4b881c79c03c8b939acd70f6030afdcf8681b1322d2da11ec504ae18ddb6a50843ffd7079c0946bcd7fabf8edceb4fc437bd3b595139ef1a3b277da4e0f90691dab372a510116672df6af0eeab42b8e78440a5382f5fddce01a8a05d2b33d98fab0215c10df4addd027cdff7d6adf4154e5c19d4eb73b9800c588dd7cd864503686e6e87fc812e5b9c2be68b18ec4896aec61ccfc86fc4a0e2d5d31c383eacc92a78f67a126c7c91245cc555827976b6d3c8bef8d65c7d9f0402aa4f766ffc2f2ea9f5f90abb32a4f5dfaa06d383150fcc8cebdb7a41d6577dc7e0cd255e044ce1f226463708fe1d1394de17558de017e94c81faa44e03addd706212bb20dfd313c2dfc65caa40c24de48c94ce7ad7415c5402be16e47bfdbbf31140889acda2084c0f5d5adfb0a4c153a1aa2961acfc0a9bf8046f7cb89ba9048b327caf4eab1209d4fba66b794c8e9175b1817d8294d2d8bcd0c474ee789d79647d22bf7f27914d207d263df393f5c42b14d6917252d8e7e2cb35eb8d242e367847e603fd8029dc8cd1e07eea261f6b770dbc3541d36fe77524ae7cb3b35548207ca4b3850f438d537612a5915466b937f39d2029720240503f2c494a961ae776a0b87e4eca3f8bf88d6c3c2c120a671b29575ef9aaa20957f3192141fe698f8906e983c26377453b9cdb59d2b1793a028fb8e1c6f3d2c6d1c32d8d419de2f630af21e88c3ca7165dcee5c46870aad6122a39ccc5bd4d1c635d12331ee596b7bb4dd359fe18bd9f050889d44b5f360ab0e705a860b3edcf630c1c52a6625ce7e1a82d3ecbceb480cdb0c71c113ce6965c45edf2c10f6028405b01656077ed6403919197eae4bc3666209c14a3557837eccf41eeeaa7bf6772a239ad4794d03847fa1c6424dbe8a1e7161ca446d05856efcc7259993da49c4c72668ef7a7d547a4aa20c402dcf6fd3b70f51e63acfe79f177a185085520d22a2ffdeecba31941ed9f6aea3c25025437333e88d790fcd78d43ee2f5bc699cfe"
+    },
+    {
+      "key": "移动",
+      "name": "️移动秒播",
+      "type": 3,
+      "api": "csp_YD",
+      "searchable": 0,
+      "quickSearch": 1
+    },
+    {
+      "key": "热播影视",
+      "name": "热播影视",
+      "type": 3,
+      "api": "csp_AppRJ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": {
+        "url": "http://v.rbotv.cn"
+      }
+    },
+    {
+      "key": "bili",
+      "name": "哔哩哔哩",
+      "type": 3,
+      "jar": "http://ficfac.com/dgbb/new.jar",
+      "api": "csp_Bili",
+      "searchable": 1,
+      "changeable": 1,
+      "ext": {
+        "json": "http://ficfac.com/tv/lib/bili.js",
+        "cookie": "http://ficfac.com/dgbb/cookie.txt"
+      }
+    },
+    {
+      "key": "央库云",
+      "name": "央视云",
+      "type": 3,
+      "api": "http://ficfac.com/tv/py/cctv.py",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "华数",
+      "name": "华数┃影视",
+      "type": 3,
+      "api": "http://ficfac.com/tv/py/华数.py",
+      "changeable": 1
+    },
+    {
+      "key": "19005",
+      "name": "小草||野草口令|CF6F",
+      "api": "http://ficfac.com/tv/py/1905.py",
+      "quickSearch": 1,
+      "searchable": 1,
+      "filterable": 1,
+      "type": 3
+    }
+  ],
+  "parses": [
+    {
+      "name": "解析聚合",
+      "type": 3,
+      "url": "http://ficfac.com/tv/Web"
+    },
+    {
+      "name": "蓝光速解①",
+      "type": "1",
+      "url": "https://coffee.1ljx.com:32000/api/?key=36d3e7f8-f971-44a7-9063-5db4f218491d&url="
+    },
+    {
+      "name": "蓝光速解②",
+      "type": "1",
+      "url": "http://jx.wuleiyun.com/api/?key=QKFoRFrnfBOayqwhn8&url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "qiyi",
+          "爱奇艺",
+          "奇异",
+          "iqiyi",
+          "youku",
+          "优酷",
+          "bilibili",
+          "哔哩哔哩",
+          "yk",
+          "mgtv",
+          "芒果"
+        ]
+      }
+    },
+    {
+      "name": "777",
+      "type": 0,
+      "url": "https://www.huaqi.live/?url="
+    },
+    {
+      "name": "jsonplayer",
+      "type": 0,
+      "url": "https://jx.jsonplayer.com/player/?url="
+    },
+    {
+      "name": "xmflv",
+      "type": 0,
+      "url": "https://jx.xmflv.com/?url="
+    }
+  ]
+}

@@ -1,11 +1,11 @@
 {
-  "logo": "https://ncstatic-file.clewm.net/rsrc/2025/0930/20/945a6372224243d3f3d63cb309c0b7b1.png",
+  "logo": "https://gimg0.baidu.com/gimg/app=2001&n=0&g=0n&fmt=jpeg&src=ogkk.nxog.fun/template/DYXS2/static/picture/play-logo.png",
   "spider": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/img/index.jpg;md5;bb6246410dfee801115bc03d6f9a5d96",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
   "sites": [
     {
       "key": "豆瓣2",
-      "name": "📢仅限测试用，请勿演示贩卖购买，谨防上当受骗！",
+      "name": "📢万事顺意、喜气洋洋、阖家幸福、岁岁平安！",
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0
@@ -21,7 +21,7 @@
       "key": "config",
       "name": "接口失效",
       "type": 3,
-      "jar": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/img/ogzip.jpg;md5;1099425fce70d282c43f0be3e6850896",
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1231/19/379f3bc8526844999c76a494b3798459.jpg;md5;1099425fce70d282c43f0be3e6850896",
       "api": "csp_Config",
       "searchable": 0
     },
@@ -44,14 +44,14 @@
       "changeable": "0",
       "api": "csp_Duopan",
       "filterable": 1,
-      "jar": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/img/ogzip.jpg;md5;1099425fce70d282c43f0be3e6850896",
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1231/19/379f3bc8526844999c76a494b3798459.jpg;md5;1099425fce70d282c43f0be3e6850896",
       "ext": {
         "site_urls": [
           "https://woog.nxog.eu.org"
         ],
         "url_key": "csp_wogg1",
         "threadinfo": {
-          "chunksize": 239,
+          "chunksize": 224,
           "threads": 16
         }
       }
@@ -63,14 +63,14 @@
       "changeable": "0",
       "api": "csp_Duopan",
       "filterable": 1,
-      "jar": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/img/ogzip.jpg;md5;1099425fce70d282c43f0be3e6850896",
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1231/19/379f3bc8526844999c76a494b3798459.jpg;md5;1099425fce70d282c43f0be3e6850896",
       "ext": {
         "site_urls": [
           "https://ogkk.nxog.eu.org"
         ],
         "url_key": "http://tv.nxog.top/m/woog2",
         "threadinfo": {
-          "chunksize": 216,
+          "chunksize": 213,
           "threads": 16
         }
       }
@@ -366,7 +366,7 @@
     {
       "name": "tv",
       "type": 0,
-      "url": "https://tv.nxog.top/m/tv/没了?ou=4cf",
+      "url": "https://tv.nxog.top/m/tv/没了?ou=65",
       "logo": "https://cdn.jsdmirror.com/gh/fanmingming/live@main/tv/{name}.png",
       "playerType": 2,
       "timeout": 10

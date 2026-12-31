@@ -1,0 +1,643 @@
+{
+  "spider": "https://raw.githubusercontent.com/gta6664/gta6664/main/xyqxbpq.jar",
+  "wallpaper": "https://深色壁纸.xxooo.cf/",
+  "sites": [
+    {
+      "key": "[公众号:藏宝阁优选馆]",
+      "name": "[公众号:藏宝阁优选馆]",
+      "type": 3,
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/pg.jar",
+      "api": "csp_Douban",
+      "searchable": 0,
+      "changeable": 1,
+      "indexs": 1,
+      "ext": "https://raw.githubusercontent.com/gta6664/gta6664/main/douban.json"
+    },
+    {
+      "key": "群哔哩哔哩",
+      "name": "🧘‍♂️瑜伽┃健身",
+      "type": 3,
+      "api": "csp_Bili",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/spideryule.jar",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/gta6664/gta6664/main/Bili.json"
+    },
+    {
+      "key": "配置中心",
+      "name": "配置中心",
+      "type": 3,
+      "api": "csp_Config",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/凡人.jar",
+      "searchable": 0,
+      "changeable": 0,
+      "indexs": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 1.597
+      }
+    },
+    {
+      "key": "玩偶哥哥",
+      "name": "玩偶｜4K",
+      "type": 3,
+      "api": "csp_PanWebShare",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/凡人.jar",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/gta6664/gta6664/main/wogg.json"
+    },
+    {
+      "key": "移动4K云盘",
+      "name": "移动4K云盘",
+      "type": 3,
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/YD.jar",
+      "api": "csp_YDjisu",
+      "searchable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "凯少爷3k极光",
+      "name": "凯少爷3k极光",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/gta6664/gta6664/main/瓜子影视.py"
+    },
+    {
+      "key": "独播影视",
+      "name": "独播｜影视",
+      "type": 3,
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/spider.jar",
+      "api": "csp_Duboku"
+    },
+    {
+      "key": "金牌影视",
+      "name": "金牌｜影视",
+      "type": 3,
+      "api": "csp_Jpys",
+      "ext": "https://y2s52n7.com,https://m.hkybqufgh.com,https://m.sizhengxt.com,https://m.9zhoukj.com,https://m.sizhengxt.com,https://m.jiabaide.cn"
+    },
+    {
+      "key": "农民影视",
+      "name": "农民｜影视",
+      "type": 3,
+      "api": "csp_XYQHiker",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/xyqxbpq.jar",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://raw.githubusercontent.com/gta6664/gta6664/main/农民影视.json"
+    },
+    {
+      "key": "瓜子影视",
+      "name": "瓜子｜影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/gta6664/gta6664/main/瓜子影视.py"
+    },
+    {
+      "key": "快看影视",
+      "name": "快看｜影视",
+      "type": 3,
+      "api": "csp_Kuaikan",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/spider.jar",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "虎牙资源",
+      "name": "虎牙资源",
+      "type": 1,
+      "api": "https://www.huyaapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [
+        "动作片",
+        "科幻片",
+        "战争片",
+        "喜剧片",
+        "爱情片",
+        "恐怖片",
+        "犯罪片",
+        "剧情片",
+        "冒险片",
+        "记录片",
+        "内地剧",
+        "短剧",
+        "韩剧",
+        "香港剧",
+        "台湾剧",
+        "欧美剧",
+        "体育赛事",
+        "综艺",
+        "动画片",
+        "中国动漫"
+      ]
+    },
+    {
+      "key": "游子视频",
+      "name": "游子视频",
+      "type": 3,
+      "searchable": 1,
+      "filterable": 1,
+      "quickSearch": 1,
+      "api": "csp_XBPQ",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/xyqxbpq.jar",
+      "ext": {
+        "请求头": "https://raw.githubusercontent.com/gta6664/gta6664/main/User-Agent$MOBILE_UA",
+        "编码": "https://raw.githubusercontent.com/gta6664/gta6664/main/UTF-8",
+        "分类url": "https://youzisp.tv/vodshow/{cateId}--------{catePg}---.html",
+        "分类": "https://raw.githubusercontent.com/gta6664/gta6664/main/电影$dianying#电视剧$dianshiju#纪录片$jilupian#动漫$dongman#综艺$zongyi",
+        "简介": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
+      }
+    },
+    {
+      "key": "短剧网",
+      "name": "短剧网2",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/xyqxbpq.jar",
+      "ext": {
+        "分类": "https://raw.githubusercontent.com/gta6664/gta6664/main/短剧$duanju#电影$dianying#电视剧$dianshiju#动漫$dongman#综艺$zongyi",
+        "分类url": "https://www.duanjuwang.cc/vodtype/{cateId}/page/{catePg}.html"
+      }
+    },
+    {
+      "key": "凯少爷蚂蚁影库",
+      "name": "凯少爷蚂蚁影库",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/xyqxbpq.jar",
+      "ext": {
+        "请求头": "https://raw.githubusercontent.com/gta6664/gta6664/main/User-Agent$MOBILE_UA",
+        "编码": "https://raw.githubusercontent.com/gta6664/gta6664/main/UTF-8",
+        "分类url": "https://www.mayiyingku.com/show/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html[https://www.mayiyingku.com/show/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html];;x",
+        "分类": "https://raw.githubusercontent.com/gta6664/gta6664/main/电影$1#连续剧$2#动漫$4#综艺$3",
+        "线路数组": "https://raw.githubusercontent.com/gta6664/gta6664/main/hl-tabs-btn hl-slide-swiper&&</a >",
+        "线路标题": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁祝您观影愉快🍁",
+        "简介": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
+      }
+    },
+    {
+      "key": "吉吉短剧",
+      "name": "吉吉短剧",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/xyqxbpq.jar",
+      "ext": {
+        "请求头": "https://raw.githubusercontent.com/gta6664/gta6664/main/User-Agent$MOBILE_UA",
+        "编码": "https://raw.githubusercontent.com/gta6664/gta6664/main/UTF-8",
+        "分类": "https://raw.githubusercontent.com/gta6664/gta6664/main/短剧$1#电视剧$5",
+        "分类url": "https://www.jjduanju.com/sort/{cateId}/page/{catePg}.html",
+        "线路标题": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁祝您观影愉快🍁",
+        "简介": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
+      }
+    },
+    {
+      "key": "人人影视",
+      "name": "人人影视",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/xyqxbpq.jar",
+      "ext": {
+        "请求头": "https://raw.githubusercontent.com/gta6664/gta6664/main/User-Agent$MOBILE_UA",
+        "编码": "https://raw.githubusercontent.com/gta6664/gta6664/main/UTF-8",
+        "分类": "https://raw.githubusercontent.com/gta6664/gta6664/main/电影$1#电视剧$2#动漫$4#综艺$3",
+        "分类url": "https://rrys.lv/k/{cateId}--------{catePg}---/",
+        "线路标题": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁祝您观影愉快🍁",
+        "简介": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
+      }
+    },
+    {
+      "key": "雪糕TV",
+      "name": "雪糕TV",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/xyqxbpq.jar",
+      "ext": {
+        "分类": "https://raw.githubusercontent.com/gta6664/gta6664/main/电影$1#剧集$2#综艺$3#动漫$4",
+        "类型": "https://raw.githubusercontent.com/gta6664/gta6664/main/动作片$1#喜剧片$2#爱情片$21#海外动漫$3#科幻片$4#恐怖片$5#剧情片$6#战争片$7#纪录片$8#其他$9",
+        "分类url": "https://www.xgitv.com/vshow/{cateId}-----------.html"
+      }
+    },
+    {
+      "key": "影视大全",
+      "name": "影视大全",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/xyqxbpq.jar",
+      "ext": {
+        "请求头": "https://raw.githubusercontent.com/gta6664/gta6664/main/User-Agent$MOBILE_UA",
+        "编码": "https://raw.githubusercontent.com/gta6664/gta6664/main/UTF-8",
+        "分类url": "https://www.yingshidaquantv.com/ysdqshow/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html",
+        "分类": "https://raw.githubusercontent.com/gta6664/gta6664/main/电影$1#电视剧$2#综艺$3#动漫$4",
+        "类型": "https://raw.githubusercontent.com/gta6664/gta6664/main/动作片$6#喜剧片$7#爱情片$8#科幻片$9#恐怖片$10#剧情片$11#战争片$12#记录片$20||国产剧$13#香港剧$14#韩国剧$15#欧美剧$16#台湾剧$21#日本剧$22#泰国剧$23||空||空",
+        "剧情": "https://raw.githubusercontent.com/gta6664/gta6664/main/喜剧&爱情&恐怖&动作&科幻&剧情&战争&警匪&犯罪&动画&奇幻&武侠&冒险&枪战&恐怖&悬疑&惊悚&经典&青春&文艺&微电影&古装&历史&运动&农村&儿童&网络电影||古装&战争&青春偶像&喜剧&家庭&犯罪&动作&奇幻&剧情&历史&经典&乡村&情景&商战&网剧&其他||选秀&情感&访谈&播报&旅游&音乐&美食&纪实&曲艺&生活&游戏互动&财经&求职||情感&科幻&热血&推理&搞笑&冒险&萝莉&校园&动作&机战&运动&战争&少年&少女&社会&原创&亲子&益智&励志&其他",
+        "剧情值": "https://raw.githubusercontent.com/gta6664/gta6664/main/*",
+        "地区": "https://raw.githubusercontent.com/gta6664/gta6664/main/大陆&香港&台湾&美国&法国&英国&日本&韩国&德国&泰国&印度&意大利&西班牙&加拿大&其他||内地&韩国&香港&台湾&日本&美国&泰国&英国&新加坡&其他||内地&港台&日韩&欧美||国产&日本&欧美&其他",
+        "地区值": "https://raw.githubusercontent.com/gta6664/gta6664/main/*",
+        "年份": "https://raw.githubusercontent.com/gta6664/gta6664/main/2000-2024",
+        "年份值": "https://raw.githubusercontent.com/gta6664/gta6664/main/*",
+        "字母": "https://raw.githubusercontent.com/gta6664/gta6664/main/A&B&C&D&E&F&G&H&I&J&K&L&M&N&O&P&Q&R&S&T&U&V&W&X&Y&Z&0-9",
+        "字母值": "https://raw.githubusercontent.com/gta6664/gta6664/main/*",
+        "排序": "https://raw.githubusercontent.com/gta6664/gta6664/main/时间&人气&评分",
+        "排序值": "https://raw.githubusercontent.com/gta6664/gta6664/main/time&hits&score"
+      }
+    },
+    {
+      "key": "大米星球",
+      "name": "大米星球",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/xyqxbpq.jar",
+      "ext": {
+        "请求头": "https://raw.githubusercontent.com/gta6664/gta6664/main/User-Agent$MOBILE_UA",
+        "编码": "https://raw.githubusercontent.com/gta6664/gta6664/main/UTF-8",
+        "分类": "https://raw.githubusercontent.com/gta6664/gta6664/main/电影$dianying#电视剧$dsj#动漫$dongman#综艺$zongyi#爽文短剧$shuangwenduanju#4k电影$4kdianying",
+        "分类url": "https://www.cbdsqw.com/vodshow/{cateId}-{area}-{by}-{class}-{lang}---page-{catePg}---{year}.html",
+        "线路标题": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁祝您观影愉快🍁",
+        "简介": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
+      }
+    },
+    {
+      "key": "一个G影视",
+      "name": "一个G影视",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/xyqxbpq.jar",
+      "ext": {
+        "分类": "https://raw.githubusercontent.com/gta6664/gta6664/main/电影$1#电视剧$2#综艺$3#动漫$4#短剧$5",
+        "分类url": "https://www.ygg01.com/vodshow/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html"
+      }
+    },
+    {
+      "key": "布卡影院",
+      "name": "布卡影院",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/xyqxbpq.jar",
+      "ext": {
+        "请求头": "https://raw.githubusercontent.com/gta6664/gta6664/main/User-Agent$MOBILE_UA",
+        "编码": "https://raw.githubusercontent.com/gta6664/gta6664/main/UTF-8",
+        "分类": "https://raw.githubusercontent.com/gta6664/gta6664/main/论理片$lunlipian#电影$dy#电视剧$dsj#综艺$zy#动漫$dm#体育$tiyu#短剧$duanju",
+        "分类url": "https://www.bk-yy.com/vodshow/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html",
+        "简介": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
+      }
+    },
+    {
+      "key": "短剧天堂",
+      "name": "短剧天堂",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/xyqxbpq.jar",
+      "ext": {
+        "请求头": "https://raw.githubusercontent.com/gta6664/gta6664/main/User-Agent$MOBILE_UA",
+        "编码": "https://raw.githubusercontent.com/gta6664/gta6664/main/UTF-8",
+        "分类": "https://raw.githubusercontent.com/gta6664/gta6664/main/短剧$duanju",
+        "分类url": "https://www.duanjutiantang.com/class/{cateId}-----------{catePg}/"
+      }
+    },
+    {
+      "key": "芒果TV",
+      "name": "芒果TV",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/xyqxbpq.jar",
+      "ext": {
+        "请求头": "https://raw.githubusercontent.com/gta6664/gta6664/main/User-Agent$MOBILE_UA",
+        "编码": "https://raw.githubusercontent.com/gta6664/gta6664/main/UTF-8",
+        "分类": "https://raw.githubusercontent.com/gta6664/gta6664/main/电视剧$dianshi#电影$dianying#动漫$dongman#综艺$zongyi#短剧$duanju#",
+        "分类url": "https://www.mgtv123.com/vodtype/{cateId}-{catePg}/"
+      }
+    },
+    {
+      "key": "人人影视",
+      "name": "人人影视",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/xyqxbpq.jar",
+      "ext": {
+        "请求头": "https://raw.githubusercontent.com/gta6664/gta6664/main/User-Agent$MOBILE_UA",
+        "编码": "https://raw.githubusercontent.com/gta6664/gta6664/main/UTF-8",
+        "分类url": "https://www.renrys.com/revodshow/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html",
+        "分类": "https://raw.githubusercontent.com/gta6664/gta6664/main/电影$1#电视剧$2#动漫$4#综艺$3#豆瓣电影Top250$42"
+      }
+    },
+    {
+      "key": "秀儿影视",
+      "name": "秀儿影视",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/xyqxbpq.jar",
+      "ext": {
+        "请求头": "https://raw.githubusercontent.com/gta6664/gta6664/main/User-Agent$MOBILE_UA",
+        "编码": "https://raw.githubusercontent.com/gta6664/gta6664/main/UTF-8",
+        "分类url": "https://xiuer.pro/vod/show/id/{cateId}/page/{catePg}/",
+        "分类": "https://raw.githubusercontent.com/gta6664/gta6664/main/电视剧$2#电影$1#综艺$3#动漫$4#短剧$duanju",
+        "线路标题": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁祝您观影愉快🍁",
+        "简介": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
+      }
+    },
+    {
+      "key": "大师兄影视",
+      "name": "大师兄影视",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/xyqxbpq.jar",
+      "ext": {
+        "请求头": "https://raw.githubusercontent.com/gta6664/gta6664/main/User-Agent$MOBILE_UA",
+        "编码": "https://raw.githubusercontent.com/gta6664/gta6664/main/UTF-8",
+        "分类url": "https://www.ruiding3bu.com/ruvodshow/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html",
+        "分类": "https://raw.githubusercontent.com/gta6664/gta6664/main/电影$dianying#电视剧$dianshiju#动漫$dongman#综艺$zongyi#豆瓣电影Top250$42",
+        "简介": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
+      }
+    },
+    {
+      "key": "永乐视频",
+      "name": "永乐视频",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/xyqxbpq.jar",
+      "ext": {
+        "请求头": "https://raw.githubusercontent.com/gta6664/gta6664/main/User-Agent$MOBILE_UA",
+        "编码": "https://raw.githubusercontent.com/gta6664/gta6664/main/UTF-8",
+        "分类": "https://raw.githubusercontent.com/gta6664/gta6664/main/电影$1#电视剧$2#综艺$3#动漫$4#",
+        "类型": "https://raw.githubusercontent.com/gta6664/gta6664/main/动作片$6#喜剧片$7#爱情片$8#科幻片$9#奇幻片$10#恐怖片$11#剧情片$12#战争片$20#动画片$26#悬疑片$22#冒险片$23#犯罪片$24#惊悚片$45#歌舞片$46#灾难片$47#网络片$48||国产剧$13#港台剧$14#日剧$15#韩剧$33#欧美剧$16#泰剧$34#新马剧$35#其他剧$25||内地综艺$27#港台综艺$28#日本综艺$29#韩国综艺$36#欧美综艺$30#新马泰综艺$37#其他综艺$38||国产动漫$31#日本动漫$32#韩国动漫$39#港台动漫$40#新马泰动漫$41#欧美动漫$42#其他动漫$43",
+        "分类url": "https://www.ylys.tv/vodshow/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}/",
+        "简介": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
+      }
+    },
+    {
+      "key": "Freeok",
+      "name": "FreeOk追剧",
+      "type": 3,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "api": "csp_XBPQ",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/xyqxbpq.jar",
+      "ext": {
+        "请求头": "https://raw.githubusercontent.com/gta6664/gta6664/main/User-Agent$MOBILE_UA",
+        "编码": "https://raw.githubusercontent.com/gta6664/gta6664/main/UTF-8",
+        "分类url": "https://www.freeok.run/show/{cateId}--------{catePg}---{year}.html",
+        "分类": "https://raw.githubusercontent.com/gta6664/gta6664/main/电影$1#剧集$2#动漫$3#综艺$4#少儿$5",
+        "线路标题": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁祝您观影愉快🍁",
+        "简介": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
+      }
+    },
+    {
+      "key": "YSDQ.ME",
+      "name": "YSDQ.ME",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/xyqxbpq.jar",
+      "ext": {
+        "请求头": "https://raw.githubusercontent.com/gta6664/gta6664/main/User-Agent$MOBILE_UA",
+        "编码": "https://raw.githubusercontent.com/gta6664/gta6664/main/UTF-8",
+        "分类url": "https://www.ysdq.me/vodshow/{cateId}------{catePg}-.html",
+        "分类": "https://raw.githubusercontent.com/gta6664/gta6664/main/电影$1#电视剧$2#动漫$5#综艺$4#短剧$3",
+        "线路标题": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁祝您观影愉快🍁",
+        "简介": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
+      }
+    },
+    {
+      "key": "凯少爷囧次元动漫",
+      "name": "凯少爷囧次元动漫",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/xyqxbpq.jar",
+      "ext": {
+        "请求头": "https://raw.githubusercontent.com/gta6664/gta6664/main/User-Agent$MOBILE_UA",
+        "编码": "https://raw.githubusercontent.com/gta6664/gta6664/main/UTF-8",
+        "分类url": "https://jiongciyuan.org/index.php/vod/type/id/{cateId}/page/{catePg}.html[https://jiongciyuan.org/index.php/vod/type/id/{cateId}.html];;x",
+        "分类": "https://raw.githubusercontent.com/gta6664/gta6664/main/新番放送$20#追番计划$4",
+        "线路标题": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁祝您观影愉快🍁",
+        "简介": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
+      }
+    },
+    {
+      "key": "统一影视",
+      "name": "统一影视",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/xyqxbpq.jar",
+      "ext": {
+        "请求头": "https://raw.githubusercontent.com/gta6664/gta6664/main/User-Agent$MOBILE_UA",
+        "编码": "https://raw.githubusercontent.com/gta6664/gta6664/main/UTF-8",
+        "分类url": "https://ty1010.com/index.php/vod/type/id/{cateId}{year}/{class}/{area}/page/{catePg}.html",
+        "分类": "https://raw.githubusercontent.com/gta6664/gta6664/main/电视剧$1#电影$2#动漫$3#综艺$4#体育赛事$5#短剧$41",
+        "线路标题": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁祝您观影愉快🍁",
+        "简介": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
+      }
+    },
+    {
+      "key": "鬼片之家",
+      "name": "鬼片之家",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/xyqxbpq.jar",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "请求头": "https://raw.githubusercontent.com/gta6664/gta6664/main/User-Agent$MOBILE_UA",
+        "编码": "https://raw.githubusercontent.com/gta6664/gta6664/main/UTF-8",
+        "主页url": "https://www.guipian360.com/",
+        "二次截取": "https://raw.githubusercontent.com/gta6664/gta6664/main/class=\"m-movies clearfix\"&&id=\"page\"",
+        "数组": "https://raw.githubusercontent.com/gta6664/gta6664/main/<article&&</article>",
+        "图片": "https://raw.githubusercontent.com/gta6664/gta6664/main/src=\"&&\"",
+        "标题": "https://raw.githubusercontent.com/gta6664/gta6664/main/title=\"&&\"",
+        "副标题": "https://raw.githubusercontent.com/gta6664/gta6664/main/<span>&&</span>",
+        "链接": "https://raw.githubusercontent.com/gta6664/gta6664/main/href=\"&&\"",
+        "播放数组": "https://raw.githubusercontent.com/gta6664/gta6664/main/class=\"abc\"&&</ul>",
+        "播放列表": "https://raw.githubusercontent.com/gta6664/gta6664/main/<li>&&</li>",
+        "播放链接": "https://raw.githubusercontent.com/gta6664/gta6664/main/href=\"&&\"",
+        "播放标题": "https://raw.githubusercontent.com/gta6664/gta6664/main/>&&</a >",
+        "线路二次截取": "https://raw.githubusercontent.com/gta6664/gta6664/main/<dl>&&</dl>",
+        "线路数组": "https://raw.githubusercontent.com/gta6664/gta6664/main/<li>&&</li>",
+        "线路标题": "https://raw.githubusercontent.com/gta6664/gta6664/main/>&&</a >",
+        "跳转播放链接": "https://raw.githubusercontent.com/gta6664/gta6664/main/var player_*\"url\":\"&&\"",
+        "简介": "https://raw.githubusercontent.com/gta6664/gta6664/main/简介：</span>&&</p >",
+        "搜索url": "https://www.guipian360.com/vodsearch/{wd}----------{pg}---.html",
+        "分类url": "https://www.guipian360.com/list/{cateId}-{catePg}.html",
+        "分类": "https://raw.githubusercontent.com/gta6664/gta6664/main/鬼片大全$1#恐怖片$3#动漫$4#电视剧$2",
+        "类型": "https://raw.githubusercontent.com/gta6664/gta6664/main/大陆鬼片$6#日韩鬼片$7#林正英鬼片$8#港台鬼片$9#泰国鬼片$10#欧美鬼片$11||空||空||国产剧$12#美剧$13#韩剧$14#日剧$15#泰剧$16#港台剧$20#其他剧$22"
+      }
+    },
+    {
+      "key": "量子影视",
+      "name": "量子影视",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/xyqxbpq.jar",
+      "ext": {
+        "分类": "https://raw.githubusercontent.com/gta6664/gta6664/main/电影$1#连续剧$2#动漫$4#综艺$5#体育$35#电影解说$38",
+        "分类url": "https://lzi888.com/index.php/vod/type/{cateId}/page/{catePg}.html"
+      }
+    },
+    {
+      "key": "面包网",
+      "name": "面包网",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/xyqxbpq.jar",
+      "ext": {
+        "请求头": "https://raw.githubusercontent.com/gta6664/gta6664/main/User-Agent$MOBILE_UA",
+        "编码": "https://raw.githubusercontent.com/gta6664/gta6664/main/UTF-8",
+        "分类url": "https://v.aiwule.com/vodshow/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html",
+        "分类": "https://raw.githubusercontent.com/gta6664/gta6664/main/电影$20#电视剧$21#动漫$23#综艺$22#短剧$47",
+        "线路数组": "https://raw.githubusercontent.com/gta6664/gta6664/main/hl-tabs-btnhl-slide-swiper&&</a >",
+        "线路标题": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁祝您观影愉快🍁",
+        "简介": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
+      }
+    },
+    {
+      "key": "看戏网",
+      "name": "看戏网",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/xyqxbpq.jar",
+      "ext": {
+        "请求头": "https://raw.githubusercontent.com/gta6664/gta6664/main/User-Agent$MOBILE_UA",
+        "编码": "https://raw.githubusercontent.com/gta6664/gta6664/main/UTF-8",
+        "分类url": "https://www.kanxir.com/tags/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html",
+        "分类": "https://raw.githubusercontent.com/gta6664/gta6664/main/电影$1#电视剧$2#综艺$3#动漫$4",
+        "线路数组": "https://raw.githubusercontent.com/gta6664/gta6664/main/hl-tabs-btnhl-slide-swiper&&</a >",
+        "线路标题": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁祝您观影愉快🍁",
+        "简介": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
+      }
+    },
+    {
+      "key": "MX动漫",
+      "name": "MX┃动漫",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/xyqxbpq.jar",
+      "ext": {
+        "请求头": "https://raw.githubusercontent.com/gta6664/gta6664/main/User-Agent$MOBILE_UA",
+        "编码": "https://raw.githubusercontent.com/gta6664/gta6664/main/UTF-8",
+        "分类url": "https://www.mxdm123.com/type/{cateId}/page/{catePg}",
+        "分类": "https://raw.githubusercontent.com/gta6664/gta6664/main/中国动漫$rb#日本动漫$rb#欧美动漫$om#动画片$dhp#",
+        "线路数组": "https://raw.githubusercontent.com/gta6664/gta6664/main/hl-tabs-btn hl-slide-swiper&&</a >",
+        "线路标题": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁祝您观影愉快🍁",
+        "简介": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
+      }
+    },
+    {
+      "key": "火车太堵",
+      "name": "火车太堵",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/xyqxbpq.jar",
+      "ext": {
+        "请求头": "https://raw.githubusercontent.com/gta6664/gta6664/main/User-Agent$MOBILE_UA",
+        "编码": "https://raw.githubusercontent.com/gta6664/gta6664/main/UTF-8",
+        "分类url": "https://tdgo.shop/vodshow/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html",
+        "分类": "https://raw.githubusercontent.com/gta6664/gta6664/main/电影$20#剧集$21#动漫$22#综艺$23#短剧$24#福利$27",
+        "线路数组": "https://raw.githubusercontent.com/gta6664/gta6664/main/hl-tabs-btn hl-slide-swiper&&</a >",
+        "线路标题": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁祝您观影愉快🍁",
+        "简介": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
+      }
+    },
+    {
+      "key": "悟空影视",
+      "name": "悟空影视",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/xyqxbpq.jar",
+      "ext": {
+        "请求头": "https://raw.githubusercontent.com/gta6664/gta6664/main/User-Agent$MOBILE_UA",
+        "编码": "https://raw.githubusercontent.com/gta6664/gta6664/main/UTF-8",
+        "分类url": "https://www.chinasumadang.com/sumadangVS/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html",
+        "分类": "https://raw.githubusercontent.com/gta6664/gta6664/main/电影$1#电视剧$2#动漫$4#综艺$3#短剧$44",
+        "线路数组": "https://raw.githubusercontent.com/gta6664/gta6664/main/hl-tabs-btn hl-slide-swiper&&</a>",
+        "线路标题": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁祝您观影愉快🍁",
+        "简介": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
+      }
+    },
+    {
+      "key": "哈哈影视",
+      "name": "哈哈影视",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/xyqxbpq.jar",
+      "ext": {
+        "请求头": "https://raw.githubusercontent.com/gta6664/gta6664/main/User-Agent$MOBILE_UA",
+        "编码": "https://raw.githubusercontent.com/gta6664/gta6664/main/UTF-8",
+        "分类url": "https://www.hahads.com/show/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html",
+        "分类": "https://raw.githubusercontent.com/gta6664/gta6664/main/电影$1#电视剧$2#动漫$4#综艺$5",
+        "简介": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
+      }
+    },
+    {
+      "key": "Vidhub视频",
+      "name": "Vidhub视频",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/xyqxbpq.jar",
+      "ext": {
+        "请求头": "https://raw.githubusercontent.com/gta6664/gta6664/main/User-Agent$MOBILE_UA",
+        "编码": "https://raw.githubusercontent.com/gta6664/gta6664/main/UTF-8",
+        "分类": "https://raw.githubusercontent.com/gta6664/gta6664/main/电影$1#连续剧$2#综艺$3#动漫$4",
+        "分类url": "https://vidhub1.cc/vodtype/{cateId}/{year}/{class}/{area}/page/{catePg}.html",
+        "线路数组": "https://raw.githubusercontent.com/gta6664/gta6664/main/hl-tabs-btn hl-slide-swiper&&</a >",
+        "线路标题": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁祝您观影愉快🍁",
+        "简介": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
+      }
+    },
+    {
+      "key": "PPXDM动漫",
+      "name": "PPXDM动漫",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "jar": "https://raw.githubusercontent.com/gta6664/gta6664/main/xyqxbpq.jar",
+      "ext": {
+        "请求头": "https://raw.githubusercontent.com/gta6664/gta6664/main/User-Agent$MOBILE_UA",
+        "编码": "https://raw.githubusercontent.com/gta6664/gta6664/main/UTF-8",
+        "分类url": "https://www.ppxdm.com/v-show/{cateId}-{area}-{by}-{class}-{lang}-{letter}--{catePg}----{year}.html",
+        "分类": "https://raw.githubusercontent.com/gta6664/gta6664/main/动漫电影$1#日本动漫$2#国产动漫$3#欧美动漫$4#短剧$20",
+        "简介": "https://raw.githubusercontent.com/gta6664/gta6664/main/🍁凯少爷🍁水印广告勿信，谨防诈骗🍁"
+      }
+    }
+  ],
+  "logo": "https://gh.jasonzeng.dev/https://raw.githubusercontent.com/gta6664/gta6664/refs/heads/main/%E6%97%B6%E7%A9%BA%E7%A9%BF%E6%A2%AD%20(15)_%E7%88%B1%E7%BB%99%E7%BD%91_aigei_com.gif",
+  "lives": [
+    {
+      "name": "🧨🧧ZB🧨🧧",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/gta6664/gta6664/main/直播.txt",
+      "playerType": 1,
+      "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
+      "logo": "https://live.fanmingming.com/tv/{name}.png"
+    }
+  ],
+  "parses": [
+    {
+      "name": "聚合1",
+      "type": 3,
+      "url": "https://raw.githubusercontent.com/gta6664/gta6664/main/Demo"
+    },
+    {
+      "name": "聚合0",
+      "type": 3,
+      "url": "https://raw.githubusercontent.com/gta6664/gta6664/main/Web"
+    },
+    {
+      "name": "AI自动",
+      "url": "http://wmm.ys.wmmys.cn/api/index?parsesId=3&appid=10000&videoUrl=",
+      "type": "1"
+    },
+    {
+      "name": "👇如遇卡顿尝试切换LJK/EXO👇",
+      "url": "https://raw.githubusercontent.com/",
+      "type": "1"
+    },
+    {
+      "name": "无敌凯少爷免费接口禁止贩卖",
+      "url": "http://jx.hjfggzs.top/api/diy/?key=MgayuZRdJt07QuimYV&url=",
+      "type": "0"
+    }
+  ]
+}
