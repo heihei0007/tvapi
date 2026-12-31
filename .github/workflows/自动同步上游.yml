@@ -81,12 +81,19 @@ jobs:
           # 强制保留自有 GitHub Pages 域名与误道者备用镜像，绝不使用上游占位符
           merged["apiDomains"] = [
               {"tag": "自建主站(我的GitHub)", "base": f"{pages_base}/tvbox/"},
-              {"tag": "误道者分流镜像(备用)", "base": "https://0.wudaozhe.net/tvbox/"},
-              {"tag": "误道者全球镜像(备用)", "base": "https://1.wudaozhe.net/tvbox/"},
+              {"tag": "分流线路", "base": "https://0.wudaozhe.net/tvbox/"},
+              {"tag": "全球线路", "base": "https://1.wudaozhe.net/tvbox/"},
+              {"tag": "备份三线", "base": "https://0.12yue.de5.net/tvbox/"},
+              {"tag": "备份四线", "base": "https://0.cdz.qzz.io/tvbox/"},
+              {"tag": "备份五线", "base": "https://0.wdzb.eu.cc/tvbox/"},
           ]
           merged["liveDomains"] = [
               {"tag": "自建直播主站(我的GitHub)", "base": f"{pages_base}/tvbox/live/"},
-              {"tag": "误道者直播镜像(备用)", "base": "https://0.wudaozhe.net/tvbox/live/"},
+              {"tag": "分流线路", "base": "https://0.wudaozhe.net/tvbox/live/"},
+              {"tag": "全球线路", "base": "https://1.wudaozhe.net/tvbox/live/"},
+              {"tag": "备份三线", "base": "https://0.12yue.de5.net/tvbox/live/"},
+              {"tag": "备份四线", "base": "https://0.cdz.qzz.io/tvbox/live/"},
+              {"tag": "备份五线", "base": "https://0.wdzb.eu.cc/tvbox/live/"},
           ]
           with open("config.json", "w", encoding="utf-8") as f:
               json.dump(merged, f, ensure_ascii=False, indent=2)
