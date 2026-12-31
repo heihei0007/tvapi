@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "url": "https://heihei0007.github.io/tvapi/mytv-1.0.2.apk",
-  "sha256": "6fe7c7e751fba9807020157516bb3684aaf4b3dbde8b22d3ba35496e71211b7e",
-  "notes": "1. 新增自动检测更新：打开 App 自动检查，有新版弹窗一键下载安装；\n2. 「测速挑源」页新增手动「检查 App 更新」按钮；\n3. 下载自动校验文件完整性（SHA256），安装更安全。"
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "url": "https://heihei0007.github.io/tvapi/mytv-1.0.3.apk",
+  "sha256": "bf3f91d05a79e537493a5aec014c0ec38f91570db9c57719b6c0b61a836f160a",
+  "notes": "1. 右上角新增「使用说明」面板，功能说明下方可直接「检查 App 更新」；\n2. 「我的TV源库」标题下方显示当前版本号；\n3. 底部 4 个按钮恢复 emoji 图标（单行完整显示）。"
 }
