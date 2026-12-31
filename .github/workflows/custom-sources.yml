@@ -11,6 +11,11 @@ on:
         required: false
         type: string
         default: "35"
+      ct_refine:
+        description: "本轮城通预筛存活候选最多精测多少个（默认80）"
+        required: false
+        type: string
+        default: "80"
 
 concurrency:
   group: tvbox-repo-write
@@ -22,7 +27,7 @@ permissions:
 jobs:
   custom-fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 40
     steps:
       - name: 检出仓库
         uses: actions/checkout@v4
@@ -40,7 +45,8 @@ jobs:
       - name: 运行我的补充源抓取
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          CUSTOM_BUDGET: "1500"
+          CUSTOM_BUDGET: "1800"
+          CT_DAILY_REFINE: ${{ github.event.inputs.ct_refine || '80' }}
           MAX_NEW_PER_RUN: ${{ github.event.inputs.max_new }}
           PYTHONIOENCODING: utf-8
           PYTHONUNBUFFERED: "1"
