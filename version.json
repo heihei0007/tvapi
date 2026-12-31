@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "url": "https://heihei0007.github.io/tvapi/mytv-1.0.3.apk",
-  "sha256": "bf3f91d05a79e537493a5aec014c0ec38f91570db9c57719b6c0b61a836f160a",
-  "notes": "1. 右上角新增「使用说明」面板，功能说明下方可直接「检查 App 更新」；\n2. 「我的TV源库」标题下方显示当前版本号；\n3. 底部 4 个按钮恢复 emoji 图标（单行完整显示）。"
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "url": "https://heihei0007.github.io/tvapi/mytv-1.0.4.apk",
+  "sha256": "2151ad8013a1b7b7df90935764f7b0612211fc223d4d3ff794064c24aab41a8d",
+  "notes": "修复下载完成后因后台线程弹安装框导致的报错（Can't create handler inside thread），安装提示与权限申请已全部改为回到主线程执行。"
 }
