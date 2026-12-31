@@ -38,19 +38,21 @@ public class SpeedActivity extends Activity {
     TextView status;
     ExecutorService pool = Executors.newFixedThreadPool(12);
     volatile int runId = 0;
+    final List<Item> cachedSources = Collections.synchronizedList(new ArrayList<Item>());
 
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        Util.applyBars(this, Color.rgb(245, 247, 251), Color.rgb(245, 247, 251));
         LinearLayout root = new LinearLayout(this);
         root.setOrientation(LinearLayout.VERTICAL);
         root.setBackgroundColor(Color.rgb(245, 247, 251));
         int pad = Util.dp(this, 10);
-        root.setPadding(pad, pad, pad, pad);
+        root.setPadding(pad, Util.dp(this, 6), pad, pad);
 
         LinearLayout top = new LinearLayout(this);
         top.setOrientation(LinearLayout.HORIZONTAL);
         Button bSrc = makeBtn("测接口源（自建仓）", Util.BLUE);
-        Button bLine = makeBtn("测镜像线路", Util.TEAL);
+        Button bLine = makeBtn("测镜像线路", Util.BLUE);
         LinearLayout.LayoutParams lp0 = new LinearLayout.LayoutParams(0, Util.dp(this, 42), 1f);
         top.addView(bSrc, lp0);
         LinearLayout.LayoutParams lp1 = new LinearLayout.LayoutParams(0, Util.dp(this, 42), 1f);
@@ -122,7 +124,7 @@ public class SpeedActivity extends Activity {
             public void onClick(View v) { startSourceSpeed(); }
         });
         bLine.setOnClickListener(new View.OnClickListener() {
-            public void onClick(View v) { startMirrorSpeed(); }
+            public void onClick(View v) { showMirrorSourcePicker(); }
         });
         startSourceSpeed();
     }
@@ -132,6 +134,10 @@ public class SpeedActivity extends Activity {
         b.setText(t);
         b.setTextColor(Color.WHITE);
         b.setTextSize(13);
+        b.setSingleLine(true);
+        b.setPadding(4, 0, 4, 0);
+        b.setMinWidth(0);
+        b.setMinimumWidth(0);
         b.setAllCaps(false);
         b.setBackground(Util.btnBg(color, this));
         return b;
@@ -157,6 +163,7 @@ public class SpeedActivity extends Activity {
                         it.url = Util.TVBOX + Util.encodePath(fn);
                         todo.add(it);
                     }
+                    cachedSources.clear(); cachedSources.addAll(todo);
                     runOnUiThread(new Runnable() {
                         public void run() { status.setText("共 " + todo.size() + " 个源，12 线程测速中..."); }
                     });
@@ -236,14 +243,134 @@ public class SpeedActivity extends Activity {
         }).start();
     }
 
-    void startMirrorSpeed() {
+    void showMirrorSourcePicker() {
+        final LinearLayout card = new LinearLayout(this);
+        card.setOrientation(LinearLayout.VERTICAL);
+        card.setBackgroundColor(Color.WHITE);
+        card.setPadding(Util.dp(this, 16), Util.dp(this, 12), Util.dp(this, 16), Util.dp(this, 14));
+
+        TextView t = new TextView(this);
+        t.setText("选择要测镜像线路的源");
+        t.setTextSize(16.5f);
+        t.setTextColor(Util.DARK);
+        t.setGravity(Gravity.CENTER);
+        t.setTypeface(null, android.graphics.Typeface.BOLD);
+        card.addView(t);
+
+        TextView sub = new TextView(this);
+        sub.setText("说明：测镜像线路是拿「同一个源」分别测它在自建、分流、全球等 6 条线路下的速度。请点选要测的源：");
+        sub.setTextSize(12);
+        sub.setTextColor(Util.GRAY);
+        sub.setLineSpacing(2, 1.1f);
+        LinearLayout.LayoutParams sublp = new LinearLayout.LayoutParams(-1, -2);
+        sublp.setMargins(0, Util.dp(this, 6), 0, Util.dp(this, 8));
+        card.addView(sub, sublp);
+
+        final TextView hint = new TextView(this);
+        hint.setTextSize(12.5f);
+        hint.setTextColor(Util.BLUE);
+        hint.setPadding(0, 0, 0, Util.dp(this, 6));
+        hint.setText("加载源列表中…");
+        card.addView(hint);
+
+        final ListView lv = new ListView(this);
+        lv.setDivider(new android.graphics.drawable.ColorDrawable(Color.rgb(226, 232, 240)));
+        lv.setDividerHeight(Util.dp(this, 1));
+        final List<Item> listData = new ArrayList<Item>();
+        final String curUrl = Util.getCurUrl(this);
+        final BaseAdapter adp = new BaseAdapter() {
+            public int getCount() { return listData.size(); }
+            public Object getItem(int pos) { return listData.get(pos); }
+            public long getItemId(int pos) { return pos; }
+            public View getView(int pos, View cv, ViewGroup parent) {
+                Item it = listData.get(pos);
+                TextView tv = new TextView(thisActivity());
+                boolean isCur = it.url.equals(curUrl);
+                tv.setText(it.name + (isCur ? "  (上次选用)" : ""));
+                tv.setTextSize(14);
+                tv.setTextColor(isCur ? Util.BLUE : Util.DARK);
+                tv.setTypeface(null, isCur ? android.graphics.Typeface.BOLD : android.graphics.Typeface.NORMAL);
+                int pv = Util.dp(thisActivity(), 11);
+                tv.setPadding(Util.dp(thisActivity(), 8), pv, Util.dp(thisActivity(), 8), pv);
+                return tv;
+            }
+        };
+        lv.setAdapter(adp);
+        LinearLayout.LayoutParams lvlp = new LinearLayout.LayoutParams(-1, Util.dp(this, 280));
+        lvlp.setMargins(0, 0, 0, Util.dp(this, 10));
+        card.addView(lv, lvlp);
+
+        Button bClose = makeBtn("取消", Color.rgb(148, 163, 184));
+        bClose.setBackground(Util.btnBg(Color.rgb(148, 163, 184), this));
+        card.addView(bClose, new LinearLayout.LayoutParams(-1, Util.dp(this, 42)));
+
+        final AlertDialog dlg = new AlertDialog.Builder(this).setView(card).create();
+        lv.setOnItemClickListener(new AdapterView.OnItemClickListener() {
+            public void onItemClick(AdapterView<?> p, View v, int pos, long id) {
+                dlg.dismiss();
+                Util.setCurUrl(SpeedActivity.this, listData.get(pos).url);
+                startMirrorSpeedFor(listData.get(pos).url);
+            }
+        });
+        bClose.setOnClickListener(new View.OnClickListener() {
+            public void onClick(View v) { dlg.dismiss(); }
+        });
+        dlg.show();
+        try { dlg.getWindow().setBackgroundDrawable(Util.round(Color.WHITE, this, 16)); } catch (Exception e) {}
+
+        new Thread(new Runnable() {
+            public void run() {
+                List<Item> data = new ArrayList<Item>();
+                synchronized (cachedSources) {
+                    if (!cachedSources.isEmpty()) {
+                        data.addAll(cachedSources);
+                    }
+                }
+                if (data.isEmpty()) {
+                    try {
+                        String listTxt = Util.httpGet(Util.REPO + "list.txt", 8000, 10000, 500000);
+                        for (String line : listTxt.split("\n")) {
+                            String st = line.trim();
+                            if (st.isEmpty() || st.startsWith("#")) continue;
+                            String fn = st.split("\\|")[0].trim();
+                            if (!fn.endsWith(".json")) continue;
+                            Item it = new Item();
+                            it.name = fn.substring(0, fn.length() - 5);
+                            it.url = Util.TVBOX + Util.encodePath(fn);
+                            data.add(it);
+                        }
+                        cachedSources.clear();
+                        cachedSources.addAll(data);
+                    } catch (Exception e) {}
+                }
+                final List<Item> fdata = data;
+                runOnUiThread(new Runnable() {
+                    public void run() {
+                        listData.clear();
+                        listData.addAll(fdata);
+                        hint.setText(fdata.isEmpty() ? "读取源列表失败，请点「测接口源」测完后再试" : "共 " + fdata.size() + " 个源可选：");
+                        adp.notifyDataSetChanged();
+                    }
+                });
+            }
+        }).start();
+    }
+
+    private String rawFn(String fn) {
+        if (fn.contains("%")) return fn;
+        return Util.encodePath(fn);
+    }
+
+    private SpeedActivity thisActivity() { return this; }
+
+    void startMirrorSpeedFor(final String srcUrlFinal) {
         final int myRun = ++runId;
         items.clear();
         adapter.notifyDataSetChanged();
         status.setText("正在测镜像线路...");
         new Thread(new Runnable() {
             public void run() {
-                String cur = Util.getCurUrl(SpeedActivity.this);
+                String cur = srcUrlFinal;
                 final String fn = cur.substring(cur.lastIndexOf('/') + 1);
                 final String[][] bases = {
                     {"自建主站(我的GitHub)", Util.TVBOX},
@@ -260,11 +387,10 @@ public class SpeedActivity extends Activity {
                         public void run() {
                             long bestMs = Long.MAX_VALUE;
                             boolean ok = false;
-                            String note = "不可用/超时";
                             for (int a = 0; a < 2; a++) {
                                 long t0 = System.currentTimeMillis();
                                 try {
-                                    String body = Util.httpGet(b[1] + fn, 8000, 10000, 3000000);
+                                    String body = Util.httpGet(b[1] + rawFn(fn), 8000, 10000, 3000000);
                                     long dt = System.currentTimeMillis() - t0;
                                     if (body.trim().startsWith("{") && new JSONObject(body.trim()).optJSONArray("sites") != null) {
                                         ok = true;
@@ -274,7 +400,7 @@ public class SpeedActivity extends Activity {
                             }
                             Item it = new Item();
                             it.name = b[0];
-                            it.url = b[1] + fn;
+                            it.url = b[1] + rawFn(fn);
                             it.ok = ok;
                             it.ms = ok ? bestMs : Long.MAX_VALUE;
                             it.info = ok ? (bestMs + " ms · [点击选用]") : "❌ 当前网络不可用";
@@ -299,7 +425,8 @@ public class SpeedActivity extends Activity {
                         items.clear();
                         items.addAll(sorted);
                         adapter.notifyDataSetChanged();
-                        status.setText("「" + fn + "」6 条镜像线路实测结果（按 ms 升序）：");
+                        String srcName = Util.shortNameFromUrl(srcUrlFinal);
+                        status.setText("源「" + srcName + "」在 6 条线路的速度（按 ms 升序，点线路选用）：");
                     }
                 });
             }
