@@ -39,7 +39,7 @@
       {
         "icon": "vip/gh.svg",
         "label": "GitHub",
-        "url": "https://github.com/heihei0007/heihei0007.github.io"
+        "url": "https://github.com/heihei0007/tvapi"
       }
     ]
   },
@@ -75,7 +75,7 @@
   "apiDomains": [
     {
       "tag": "自建主站(我的GitHub)",
-      "base": "https://heihei0007.github.io/tvbox/"
+      "base": "https://heihei0007.github.io/tvapi/tvbox/"
     },
     {
       "tag": "误道者分流镜像(备用)",
@@ -89,7 +89,7 @@
   "liveDomains": [
     {
       "tag": "自建直播主站(我的GitHub)",
-      "base": "https://heihei0007.github.io/tvbox/live/"
+      "base": "https://heihei0007.github.io/tvapi/tvbox/live/"
     },
     {
       "tag": "误道者直播镜像(备用)",
@@ -148,7 +148,7 @@
   ],
   "liveAggregate": {
     "title": "海量直播聚合多线路专用接口",
-    "url": "https://heihei0007.github.io/tvbox/海量直播聚合接口.json"
+    "url": "https://heihei0007.github.io/tvapi/tvbox/海量直播聚合接口.json"
   },
   "downloadSources": [
     {
