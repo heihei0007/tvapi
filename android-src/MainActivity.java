@@ -58,6 +58,9 @@ public class MainActivity extends Activity {
                 view.postDelayed(new Runnable() {
                     public void run() { injectHeaderExtras(); }
                 }, 1200);
+                view.postDelayed(new Runnable() {
+                    public void run() { injectHeaderExtras(); }
+                }, 2500);
             }
         });
         root.addView(web, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1f));
@@ -69,7 +72,7 @@ public class MainActivity extends Activity {
         bar.setGravity(Gravity.CENTER_VERTICAL);
 
         String[] titles = {"⚡ 测速", "📺 推送换源", "🎬 投屏", "🚀 拉起猫影视"};
-        int[] colors = {Util.BLUE, Util.BLUE, Util.TEAL, Util.BLUE};
+        int[] colors = {Util.BLUE, Util.BLUE, Util.BLUE, Util.BLUE};
         for (int i = 0; i < 4; i++) {
             final int idx = i;
             Button b = new Button(this);
@@ -141,15 +144,20 @@ public class MainActivity extends Activity {
     }
 
     private void injectHeaderExtras() {
-        String ver = Updater.localVersionName(this);
+        final String ver = Updater.localVersionName(this);
         String js = "javascript:(function(){try{"
             + "document.body.style.paddingTop='6px';document.body.style.background='#eef2f7';"
-            + "var h1=document.querySelector('.header-block h1');"
-            + "if(h1){var v=document.getElementById('apk-ver-tag');"
-            + "if(!v){v=document.createElement('div');v.id='apk-ver-tag';"
-            + "v.style.cssText='text-align:center;font-size:11px;color:#7a8fa3;margin-top:-6px;margin-bottom:2px;line-height:1.4;';"
-            + "h1.parentNode.insertBefore(v,h1.nextSibling);}"
-            + "v.innerText='当前版本：v" + ver + "';}"
+            + "var hb=document.querySelector('.header-block');"
+            + "var h1=hb?hb.querySelector('h1'):null;"
+            + "var sp=document.getElementById('header-title');"
+            + "if(hb&&h1&&sp){"
+            + "var v=document.getElementById('apk-ver-tag');"
+            + "if(!v){v=document.createElement('div');v.id='apk-ver-tag';h1.parentNode.insertBefore(v,h1.nextSibling);}"
+            + "v.style.cssText='text-align:center;font-size:11px;color:#7a8fa3;line-height:1.4;margin-top:2px;margin-bottom:4px;';"
+            + "v.innerText='当前版本：v" + ver + "';"
+            + "var rb=hb.getBoundingClientRect();var rs=sp.getBoundingClientRect();"
+            + "if(rs.width>0&&rb.width>0){var sh=(rs.left-rb.left+rs.width/2)-rb.width/2;v.style.transform='translateX('+sh.toFixed(1)+'px)';}"
+            + "}"
             + "}catch(e){}})();";
         web.loadUrl(js);
     }
