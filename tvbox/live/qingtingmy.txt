@@ -1,0 +1,4 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="qingtingmy",qingtingmy
+注意事项,#genre#
+20261231090309仅供测试自用如有侵权请通知,http://rihou.cc:555/mp4?id=lndjll.mp4

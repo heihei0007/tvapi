@@ -1,0 +1,27 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="qingtingmyq",qingtingmyq
+注意事项,#genre#
+20261231073848仅供测试自用如有侵权请通知,http://rihou.cc:555/mp4?id=lndjll.mp4
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>aktv.top</title>
+<meta name="description" content="Find information, resources and relevant links for aktv.top. This domain may be for sale.">
+<script async src="https://assets.abovedomains.com/javascript/forsale.min.js?d=aktv.top"></script>
+<style>body{background:#101c36;color:#fff;font-family:Helvetica,Arial,sans-serif;margin:0}h1{text-align:center;margin-top:1rem}.content{max-width:640px;margin:1rem auto;padding:0 1rem;text-align:center}.footer{text-align:center;padding:1.5rem 1rem;font-size:.85rem}.footer a{color:#fff}</style>
+</head>
+<body>
+<h1>aktv.top</h1>
+<div class="content">Find information, resources and relevant links for aktv.top.<br/>This domain may be for sale.</div>
+<div class="footer">
+<a href="/terms.html">Terms of Service</a> <span>|</span> <a href="/privacy.html">Privacy Policy</a>
+</div>
+</body>
+</html>
+20250509 09:21:46,https://gitee.com/kabigo/tv/raw/master/assets/about1080p.mp4
+(请)(地)每日一首,https://cloud.video.taobao.com//play/u/57349687/p/1/e/6/t/1/240192067467.mp4
+(勿)(址)MovieMusic欣赏,https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/dee3e3af-2706-3e77-a952-91b99f6d1819/5711200/manifest.m3u8
+(贩)(已)AMC音乐,https://AMChls.wns.live/hls/stream.m3u8
+(卖)(变)音乐欣赏,http://61.221.215.25:8800/hls/49/index.m3u8
