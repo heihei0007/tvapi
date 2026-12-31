@@ -92,7 +92,12 @@ def build(repo: Path, keystore: Path, ks_pass: str, alias: str, key_pass: str, v
         for jf in src_root.glob("*.java"):
             shutil.copy(jf, pkg_dir / jf.name)
         shutil.copytree(src_root / "res", w / "res")
-        shutil.copy(src_root / "AndroidManifest.xml", w / "AndroidManifest.xml")
+        manifest_path = w / "AndroidManifest.xml"
+        shutil.copy(src_root / "AndroidManifest.xml", manifest_path)
+        mtext = manifest_path.read_text(encoding="utf-8")
+        mtext = re.sub(r'android:versionCode="\d+"', f'android:versionCode="{version_code}"', mtext)
+        mtext = re.sub(r'android:versionName="[^"]*"', f'android:versionName="{version_name}"', mtext)
+        manifest_path.write_text(mtext, encoding="utf-8")
         (w / "gen").mkdir()
         (w / "classes").mkdir()
         (w / "dex").mkdir()
@@ -110,6 +115,12 @@ def build(repo: Path, keystore: Path, ks_pass: str, alias: str, key_pass: str, v
             "-R", "compiled.zip",
             "--auto-add-overlay",
         ], cwd=w)
+
+        badging = subprocess.check_output([str(aapt2), "dump", "badging", str(w / "unsigned.apk")], text=True)
+        first_line = badging.splitlines()[0] if badging else ""
+        print("aapt2 badging:", first_line, flush=True)
+        if f"versionCode='{version_code}'" not in first_line or f"versionName='{version_name}'" not in first_line:
+            raise RuntimeError(f"APK 包内版本号与目标不符！期望 versionCode={version_code} versionName={version_name}，实际: {first_line}")
 
         sources = [str(p) for p in w.glob("src/**/*.java")] + [str(p) for p in w.glob("gen/**/*.java")]
         run(["javac", "-encoding", "UTF-8", "-source", "8", "-target", "8", "-cp", android_jar, "-d", "classes"] + sources, cwd=w)
