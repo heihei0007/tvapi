@@ -21,12 +21,13 @@ public class CastActivity extends Activity {
 
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        Util.applyBars(this, Color.rgb(245, 247, 251), Color.rgb(245, 247, 251));
         ScrollView sv = new ScrollView(this);
         LinearLayout root = new LinearLayout(this);
         root.setOrientation(LinearLayout.VERTICAL);
         root.setBackgroundColor(Color.rgb(245, 247, 251));
         int pad = Util.dp(this, 12);
-        root.setPadding(pad, pad, pad, pad);
+        root.setPadding(pad, Util.dp(this, 6), pad, pad);
         sv.addView(root);
 
         TextView title = new TextView(this);
@@ -59,7 +60,7 @@ public class CastActivity extends Activity {
             b.setTextColor(Color.WHITE);
             b.setAllCaps(false);
             b.setTextSize(14);
-            b.setBackground(Util.btnBg(i == 1 ? Util.TEAL : Util.BLUE, this));
+            b.setBackground(Util.btnBg(Util.BLUE, this));
             LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, Util.dp(this, 48));
             lp.setMargins(0, 0, 0, Util.dp(this, 10));
             root.addView(b, lp);
