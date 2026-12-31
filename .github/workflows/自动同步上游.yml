@@ -1,0 +1,111 @@
+name: 自动同步误道者上游规则
+
+on:
+  schedule:
+    # 每天 UTC 15:30 = 北京时间 23:30，在 00:05 抓源任务之前同步最新源清单和脚本
+    - cron: "30 15 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: tvbox-repo-write
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  sync-upstream:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout 自有仓库
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: 拉取误道者上游引用
+        run: |
+          git fetch --no-tags https://github.com/lubin776/tvbox-api-backup.git main
+          echo "UPSTREAM_SHA=$(git rev-parse FETCH_HEAD)" >> "$GITHUB_ENV"
+
+      - name: 按白名单同步脚本、源清单与核心工作流
+        run: |
+          set -e
+          # 只同步代码与源清单规则；不同步 tvbox/、list.txt 等两边各自生成的产物，避免冲突
+          FILES=(
+            "python"
+            "api_list.json"
+            "apilinks.txt"
+            "rylinks.txt"
+            "index.html"
+            "style.css"
+            "js"
+            ".github/workflows/api下载.yml"
+            ".github/workflows/ry下载.yml"
+            ".github/workflows/接口处理扫描工具.yml"
+          )
+          for f in "${FILES[@]}"; do
+            if git cat-file -e "FETCH_HEAD:$f" 2>/dev/null; then
+              git checkout FETCH_HEAD -- "$f"
+              echo "已同步: $f"
+            fi
+          done
+
+      - name: 合并上游网页配置并保留自有域名
+        run: |
+          python3 - <<'PYEOF'
+          import json, subprocess
+
+          def load_json(text):
+              try:
+                  return json.loads(text)
+              except Exception:
+                  return {}
+
+          upstream_raw = subprocess.run(["git", "show", "FETCH_HEAD:config.json"], capture_output=True, text=True).stdout
+          try:
+              with open("config.json", encoding="utf-8") as f:
+                  local_cfg = json.load(f)
+          except Exception:
+              local_cfg = {}
+
+          up_cfg = load_json(upstream_raw)
+          pages_base = "https://heihei0007.github.io/tvbox-api-backup"
+
+          # 以本地 config 为基础，吸收上游的内容型栏目（下载、视频、更多、关于贡献者等）
+          merged = dict(local_cfg)
+          for k in ("downloadSources", "videoTabs", "moreTabs", "shgroups", "liveAggregate"):
+              if k in up_cfg:
+                  merged[k] = up_cfg[k]
+
+          # 强制保留自有 GitHub Pages 域名与误道者备用镜像，绝不使用上游占位符
+          merged["apiDomains"] = [
+              {"tag": "自建主站(我的GitHub)", "base": f"{pages_base}/tvbox/"},
+              {"tag": "误道者分流镜像(备用)", "base": "https://0.wudaozhe.net/tvbox/"},
+              {"tag": "误道者全球镜像(备用)", "base": "https://1.wudaozhe.net/tvbox/"},
+          ]
+          merged["liveDomains"] = [
+              {"tag": "自建直播主站(我的GitHub)", "base": f"{pages_base}/tvbox/live/"},
+              {"tag": "误道者直播镜像(备用)", "base": "https://0.wudaozhe.net/tvbox/live/"},
+          ]
+          with open("config.json", "w", encoding="utf-8") as f:
+              json.dump(merged, f, ensure_ascii=False, indent=2)
+          PYEOF
+
+      - name: 提交同步结果（共享并发锁防冲突）
+        env:
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add python/ api_list.json apilinks.txt rylinks.txt index.html style.css js/ config.json .github/workflows/api下载.yml .github/workflows/ry下载.yml .github/workflows/接口处理扫描工具.yml || true
+          if git diff --cached --quiet; then
+            echo "上游规则无变化，无需提交"
+          else
+            git commit -m "chore: 自动同步误道者上游脚本与源清单 (run $RUN_ID)"
+            for i in 1 2 3; do
+              git pull --rebase --autostash && git push && exit 0
+              sleep 5
+            done
+            exit 1
+          fi
