@@ -20,7 +20,7 @@ on:
 
 # 与仓库其他写仓库的工作流共用互斥锁，防止并发 push 冲突
 concurrency:
-  group: tvbox-repo-write
+  group: build-apk-release
   cancel-in-progress: false
 
 permissions:
