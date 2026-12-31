@@ -17,6 +17,99 @@
 
 
 
+🔰高清频道🔰,#genre#
+浙江卫视4K,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
+江苏卫视4K,http://k.061899.xyz/k.php?id=jsws
+东方卫视4K,http://171.213.239.57:4022/rtp/239.94.0.119:5140
+北京卫视4K,http://171.213.239.57:4022/rtp/239.94.0.111:5140
+广东卫视4K,http://171.213.239.57:4022/rtp/239.94.0.114:5140
+深圳卫视4K,http://171.213.239.57:4022/rtp/239.94.0.113:5140
+湖南卫视4K,http://171.213.239.57:4022/rtp/239.94.0.116:5140
+山东卫视4K,http://171.213.239.57:4022/rtp/239.94.0.120:5140
+四川卫视4K,http://171.213.239.57:4022/rtp/239.94.0.115:5140
+CCTV-1综合,http://k.061899.xyz/k.php?id=cctv1
+CCTV-2财经,http://k.061899.xyz/k.php?id=cctv2
+CCTV-3综艺,http://k.061899.xyz/k.php?id=cctv3
+CCTV-4中文国际,http://k.061899.xyz/k.php?id=cctv4
+CCTV-4美洲,http://k.061899.xyz/k.php?id=cctv4m
+CCTV-4欧洲,http://k.061899.xyz/k.php?id=cctv4o
+CCTV-5体育,http://k.061899.xyz/k.php?id=cctv5
+CCTV-5+体育赛事,http://k.061899.xyz/k.php?id=cctv5p
+CCTV-6电影,http://k.061899.xyz/k.php?id=cctv6
+CCTV-7国防军事,http://k.061899.xyz/k.php?id=cctv7
+CCTV-8电视剧,http://k.061899.xyz/k.php?id=cctv8
+CCTV-9纪录,http://k.061899.xyz/k.php?id=cctv9
+CCTV-10科教,http://k.061899.xyz/k.php?id=cctv10
+CCTV-11戏曲,http://k.061899.xyz/k.php?id=cctv11
+CCTV-12社会与法,http://k.061899.xyz/k.php?id=cctv12
+CCTV-13新闻,http://k.061899.xyz/k.php?id=cctv13
+CCTV-14少儿,http://k.061899.xyz/k.php?id=cctv14
+CCTV-15音乐,http://k.061899.xyz/k.php?id=cctv15
+CCTV-16奥运,http://k.061899.xyz/k.php?id=cctv16
+CCTV-17农业农村,http://k.061899.xyz/k.php?id=cctv17
+CHC家庭影院,http://k.061899.xyz/k.php?id=jtyy
+CHC动作电影,http://k.061899.xyz/k.php?id=dzdy
+CHC影迷电影,http://k.061899.xyz/k.php?id=ymdy
+CCTV发现之旅,http://k.061899.xyz/k.php?id=fxzl
+CCTV中学生,http://k.061899.xyz/k.php?id=zxs
+CCTV老故事,http://k.061899.xyz/k.php?id=lgs
+CGTN,http://k.061899.xyz/k.php?id=cgtn
+CGTN纪录,http://k.061899.xyz/k.php?id=cgtnjl
+CCTV西班牙语,http://k.061899.xyz/k.php?id=cgtne
+CCTV法语,http://k.061899.xyz/k.php?id=cgtnf
+CCTV阿拉伯语,http://k.061899.xyz/k.php?id=cgtna
+CCTV俄语,http://k.061899.xyz/k.php?id=cgtnr
+CETV 1 中国教育,http://k.061899.xyz/k.php?id=cetv1
+CETV 2 中国教育,http://k.061899.xyz/k.php?id=cetv2
+CETV 4 中国教育,http://k.061899.xyz/k.php?id=cetv4
+浙江卫视,http://k.061899.xyz/k.php?id=zjws
+广东卫视,http://k.061899.xyz/k.php?id=gdws
+江苏卫视,http://k.061899.xyz/k.php?id=jsws
+东方卫视,http://k.061899.xyz/k.php?id=dfws
+陕西卫视,http://k.061899.xyz/k.php?id=sxws
+江西卫视,http://k.061899.xyz/k.php?id=jxws
+湖北卫视,http://k.061899.xyz/k.php?id=hubws
+吉林卫视,http://k.061899.xyz/k.php?id=jlws
+青海卫视,http://k.061899.xyz/k.php?id=qhws
+河南卫视,http://k.061899.xyz/k.php?id=hnws
+东南卫视,http://k.061899.xyz/k.php?id=dnws
+大湾区卫视,http://k.061899.xyz/k.php?id=dwqws
+海南卫视,http://k.061899.xyz/k.php?id=hinws
+湖南卫视,http://k.061899.xyz/k.php?id=hunws
+北京卫视,http://k.061899.xyz/k.php?id=bjws
+天津卫视,http://k.061899.xyz/k.php?id=tjws
+重庆卫视,http://k.061899.xyz/k.php?id=cqws
+黑龙江卫视,http://k.061899.xyz/k.php?id=hljws
+吉林卫视,http://k.061899.xyz/k.php?id=jlws
+辽宁卫视,http://k.061899.xyz/k.php?id=lnws
+内蒙古卫视,http://k.061899.xyz/k.php?id=nmgws
+宁夏卫视,http://k.061899.xyz/k.php?id=nxws
+甘肃卫视,http://k.061899.xyz/k.php?id=gsws
+安多卫视,http://k.061899.xyz/k.php?id=adws
+河北卫视,http://k.061899.xyz/k.php?id=hbws
+山西卫视,http://k.061899.xyz/k.php?id=sxiws
+山东卫视,http://k.061899.xyz/k.php?id=sdws
+安徽卫视,http://k.061899.xyz/k.php?id=ahws
+深圳卫视,http://k.061899.xyz/k.php?id=szws
+广西卫视,http://k.061899.xyz/k.php?id=gxws
+云南卫视,http://k.061899.xyz/k.php?id=ynws
+贵州卫视,http://k.061899.xyz/k.php?id=gzws
+四川卫视,http://k.061899.xyz/k.php?id=scws
+新疆卫视,http://k.061899.xyz/k.php?id=xjws
+西藏卫视,http://k.061899.xyz/k.php?id=xzws
+兵团卫视,http://k.061899.xyz/k.php?id=btws
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

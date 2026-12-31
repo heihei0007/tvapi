@@ -297,6 +297,7 @@ dyttcj|👖裤佬丨天堂丨采集|type: 1|api: http://dyttzyw.com/api.php/prov
 bfzycj|👖裤佬丨暴风丨采集|type: 1|api: http://by.bfzyapi.com/api.php/provide/vod
 jszycj|👖裤佬丨极速丨采集|type: 1|api: https://jszyapi.com/api.php/provide/vod/from/jsm3u8/at/json
 3|👖体育|type: 1|api: https://ty.jsnzkpg.de5.net/t4.json
+影视 | 尤酷[直连]|[385KB/s|2701ms|中] 影视 | 尤酷[直连]|type: 1|api: https://api.ukuapi.com/api.php/provide/vod/?ac=list
 360|360 | 采集|type: 1|api: https://360zy.com/api.php/provide/vod/
 巨量|巨量 | 采集|type: 1|api: https://api.juliang.live/api/provide/vod/
 光速|光速 | 采集|type: 1|api: https://api.guangsuapi.com/api.php/provide/vod/
