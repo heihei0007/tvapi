@@ -153,13 +153,13 @@ public class Updater {
                 Exception lastErr = null;
                 for (int attempt = 1; attempt <= 3; attempt++) {
                     try {
-                        File out = downloadOnce(act, url, expectSha, tv, pb);
+                        final File out = downloadOnce(act, url, expectSha, tv, pb);
                         UI.post(new Runnable() {
                             public void run() {
                                 try { dlg.dismiss(); } catch (Exception e) {}
+                                if (!act.isFinishing()) installNow(act, out);
                             }
                         });
-                        installNow(act, out);
                         return;
                     } catch (final Exception e) {
                         lastErr = e;
@@ -170,6 +170,7 @@ public class Updater {
                 UI.post(new Runnable() {
                     public void run() {
                         try { dlg.dismiss(); } catch (Exception e) {}
+                        if (act.isFinishing()) return;
                         new AlertDialog.Builder(act)
                             .setTitle("下载更新失败")
                             .setMessage("原因：" + (fe == null ? "未知错误" : fe.getMessage()) + "\n可稍后重试，或用手机浏览器下载安装包。")
@@ -256,6 +257,11 @@ public class Updater {
     }
 
     public static void installNow(final Activity act, File apk) {
+        if (Looper.myLooper() != Looper.getMainLooper()) {
+            final File fArg = apk;
+            UI.post(new Runnable() { public void run() { installNow(act, fArg); } });
+            return;
+        }
         if (!apk.exists()) {
             toast(act, "安装包不存在，请重新检查更新");
             return;
@@ -331,7 +337,13 @@ public class Updater {
         return bos.toString("UTF-8");
     }
 
-    private static void toast(Activity act, String s) {
-        Toast.makeText(act, s, Toast.LENGTH_SHORT).show();
+    private static void toast(final Activity act, final String s) {
+        if (Looper.myLooper() == Looper.getMainLooper()) {
+            Toast.makeText(act, s, Toast.LENGTH_SHORT).show();
+        } else {
+            UI.post(new Runnable() {
+                public void run() { Toast.makeText(act, s, Toast.LENGTH_SHORT).show(); }
+            });
+        }
     }
 }
