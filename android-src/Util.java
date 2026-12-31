@@ -1,10 +1,19 @@
 package com.heihei.tvapi;
 
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.Button;
+import android.widget.LinearLayout;
+import android.widget.ListView;
+import android.widget.TextView;
+import android.widget.BaseAdapter;
+
 import android.app.Activity;
 import android.app.AlertDialog;
 import android.content.ClipData;
 import android.content.ClipboardManager;
 import android.content.Context;
+import android.os.Build;
 import android.content.DialogInterface;
 import android.content.Intent;
 import android.content.SharedPreferences;
@@ -164,6 +173,31 @@ public class Util {
         return new String[]{"192.168.88.8", "192.168.88.35", "192.168.88.46"}[i];
     }
 
+
+    public static void applyBars(Activity act, int bgColor, int navColor) {
+        try {
+            act.getWindow().setStatusBarColor(bgColor);
+            if (Build.VERSION.SDK_INT >= 23) {
+                act.getWindow().getDecorView().setSystemUiVisibility(View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR);
+            }
+            act.getWindow().setNavigationBarColor(navColor);
+        } catch (Exception e) {}
+    }
+
+    public static Button blueBtn(Context c, String text) {
+        Button b = new Button(c);
+        b.setText(text);
+        b.setTextColor(Color.WHITE);
+        b.setAllCaps(false);
+        b.setSingleLine(true);
+        b.setGravity(android.view.Gravity.CENTER);
+        b.setPadding(4, 0, 4, 0);
+        b.setMinWidth(0);
+        b.setMinimumWidth(0);
+        b.setBackground(btnBg(BLUE, c));
+        return b;
+    }
+
     public static void launchSavedApp(final Activity act, boolean forcePick) {
         final String url = getCurUrl(act);
         copyText(act, url);
@@ -208,27 +242,89 @@ public class Util {
         }
         fPkgs.add("");
         fLabels.add("仅复制地址，不打开应用");
-        new AlertDialog.Builder(act)
-            .setTitle("选择要拉起的影视 App（选一次自动记住）")
-            .setItems(fLabels.toArray(new String[0]), new DialogInterface.OnClickListener() {
-                public void onClick(DialogInterface d, int which) {
-                    String p = fPkgs.get(which);
-                    if (p.length() == 0) {
-                        Toast.makeText(act, "已复制源地址到剪贴板", Toast.LENGTH_SHORT).show();
-                        return;
-                    }
-                    String label = fLabels.get(which);
-                    sp.edit().putString("saved_pkg", p).putString("saved_label", label).apply();
-                    Intent it = pm.getLaunchIntentForPackage(p);
-                    if (it != null) {
+
+        final LinearLayout card = new LinearLayout(act);
+        card.setOrientation(LinearLayout.VERTICAL);
+        card.setBackgroundColor(Color.WHITE);
+        card.setPadding(dp(act, 16), dp(act, 12), dp(act, 16), dp(act, 14));
+
+        TextView t = new TextView(act);
+        t.setText("选择要拉起的影视 App");
+        t.setTextSize(16.5f);
+        t.setTextColor(DARK);
+        t.setGravity(android.view.Gravity.CENTER);
+        t.setTypeface(null, android.graphics.Typeface.BOLD);
+        card.addView(t);
+
+        TextView sub = new TextView(act);
+        sub.setText("选一次自动记住；已自动复制当前源地址到剪贴板");
+        sub.setTextSize(11.5f);
+        sub.setTextColor(GRAY);
+        sub.setGravity(android.view.Gravity.CENTER);
+        LinearLayout.LayoutParams sublp = new LinearLayout.LayoutParams(-1, -2);
+        sublp.setMargins(0, dp(act, 4), 0, dp(act, 8));
+        card.addView(sub, sublp);
+
+        final ListView lv = new ListView(act);
+        lv.setDivider(new android.graphics.drawable.ColorDrawable(Color.rgb(226, 232, 240)));
+        lv.setDividerHeight(Util.dp(act, 1));
+        BaseAdapter adp = new BaseAdapter() {
+            public int getCount() { return fLabels.size(); }
+            public Object getItem(int pos) { return fLabels.get(pos); }
+            public long getItemId(int pos) { return pos; }
+            public View getView(int pos, View cv, ViewGroup parent) {
+                TextView tv = new TextView(act);
+                String txt = fLabels.get(pos);
+                boolean highlight = txt.toLowerCase().contains("cattv") || txt.contains("猫影视");
+                tv.setText(txt + (pIsSaved(pkgsSaved(sp), fPkgs.get(pos)) ? "  (已绑定)" : ""));
+                tv.setTextSize(14);
+                tv.setTextColor(highlight ? BLUE : DARK);
+                tv.setTypeface(null, highlight ? android.graphics.Typeface.BOLD : android.graphics.Typeface.NORMAL);
+                int pv = dp(act, 12);
+                tv.setPadding(dp(act, 8), pv, dp(act, 8), pv);
+                return tv;
+            }
+        };
+        lv.setAdapter(adp);
+        LinearLayout.LayoutParams lvlp = new LinearLayout.LayoutParams(-1, dp(act, 300));
+        lvlp.setMargins(0, 0, 0, dp(act, 10));
+        card.addView(lv, lvlp);
+
+        Button bCancel = blueBtn(act, "取消");
+        bCancel.setBackground(btnBg(Color.rgb(148, 163, 184), act));
+        card.addView(bCancel, new LinearLayout.LayoutParams(-1, dp(act, 42)));
+
+        final AlertDialog dlg = new AlertDialog.Builder(act).setView(card).create();
+        lv.setOnItemClickListener(new android.widget.AdapterView.OnItemClickListener() {
+            public void onItemClick(android.widget.AdapterView<?> parent, View view, int which, long id) {
+                dlg.dismiss();
+                String p = fPkgs.get(which);
+                if (p.length() == 0) {
+                    Toast.makeText(act, "已复制源地址到剪贴板", Toast.LENGTH_SHORT).show();
+                    return;
+                }
+                String label = fLabels.get(which);
+                sp.edit().putString("saved_pkg", p).putString("saved_label", label).apply();
+                Intent it = pm.getLaunchIntentForPackage(p);
+                if (it != null) {
+                    try {
                         act.startActivity(it);
                         Toast.makeText(act, "已复制源地址！打开" + label + "后长按输入框粘贴即可", Toast.LENGTH_LONG).show();
+                    } catch (Exception e) {
+                        Toast.makeText(act, "拉起失败：" + e.getMessage(), Toast.LENGTH_SHORT).show();
                     }
                 }
-            })
-            .setNegativeButton("取消", null)
-            .show();
+            }
+        });
+        bCancel.setOnClickListener(new View.OnClickListener() {
+            public void onClick(View v) { dlg.dismiss(); }
+        });
+        dlg.show();
+        try { dlg.getWindow().setBackgroundDrawable(Util.round(Color.WHITE, act, 16)); } catch (Exception e) {}
     }
+
+    private static String pkgsSaved(SharedPreferences sp) { return sp.getString("saved_pkg", ""); }
+    private static boolean pIsSaved(String a, String b) { return a != null && a.equals(b); }
 
     static int rank(String label) {
         String l = label.toLowerCase();
