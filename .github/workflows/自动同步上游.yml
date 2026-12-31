@@ -70,7 +70,7 @@ jobs:
               local_cfg = {}
 
           up_cfg = load_json(upstream_raw)
-          pages_base = "https://heihei0007.github.io/tvbox-api-backup"
+          pages_base = "https://heihei0007.github.io/tvapi"
 
           # 以本地 config 为基础，吸收上游的内容型栏目（下载、视频、更多、关于贡献者等）
           merged = dict(local_cfg)
