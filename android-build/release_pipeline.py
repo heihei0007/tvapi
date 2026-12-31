@@ -58,44 +58,45 @@ def main():
     alias = os.environ.get("KEY_ALIAS", "tvapi")
     key_pass = os.environ.get("KEY_PASSWORD") or ks_pass
 
-    out_apk = REPO / f"mytv-{vn}.apk"
     generic_apk = REPO / "mytv.apk"
 
-    with tempfile.TemporaryDirectory(prefix="tvapi_ks_") as ktmp:
-        ks_file = Path(ktmp) / "release.jks"
-        import base64
-        ks_file.write_bytes(base64.b64decode(ks_b64))
-        build_apk.build(REPO, ks_file, ks_pass, alias, key_pass, vc, vn, out_apk)
+    # 构建产物放在临时目录，仓库根目录只保留 mytv.apk；带版本号历史包只传 GitHub Releases
+    with tempfile.TemporaryDirectory(prefix="tvapi_rel_") as btmp:
+        versioned_apk = Path(btmp) / f"mytv-{vn}.apk"
+        with tempfile.TemporaryDirectory(prefix="tvapi_ks_") as ktmp:
+            ks_file = Path(ktmp) / "release.jks"
+            import base64
+            ks_file.write_bytes(base64.b64decode(ks_b64))
+            build_apk.build(REPO, ks_file, ks_pass, alias, key_pass, vc, vn, versioned_apk)
 
-    # 同步通用下载文件（与带版本号文件字节一致）
-    generic_apk.write_bytes(out_apk.read_bytes())
-    sha = hashlib.sha256(out_apk.read_bytes()).hexdigest()
+        generic_apk.write_bytes(versioned_apk.read_bytes())
+        sha = hashlib.sha256(generic_apk.read_bytes()).hexdigest()
 
-    new_vinfo = {
-        "versionCode": vc,
-        "versionName": vn,
-        "url": f"https://heihei0007.github.io/tvapi/mytv-{vn}.apk",
-        "sha256": sha,
-        "notes": notes,
-    }
-    (REPO / "version.json").write_text(json.dumps(new_vinfo, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        new_vinfo = {
+            "versionCode": vc,
+            "versionName": vn,
+            "url": "https://heihei0007.github.io/tvapi/mytv.apk",
+            "sha256": sha,
+            "notes": notes,
+        }
+        (REPO / "version.json").write_text(json.dumps(new_vinfo, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    # 1) 先创建 Release 并上传附件（任何失败都不会把坏版本号推给手机）
-    gh_env = dict(os.environ)
-    gh_env["GH_TOKEN"] = os.environ.get("BUILD_PAT") or os.environ.get("GITHUB_TOKEN")
-    run([
-        "gh", "release", "create", tag,
-        str(out_apk), str(generic_apk),
-        "--repo", "heihei0007/tvapi",
-        "--target", out(["git", "rev-parse", "HEAD"]),
-        "--title", f"我的TV源库 v{vn}",
-        "--notes", f"## 我的TV源库 v{vn}\n\n- versionCode: {vc}\n- versionName: {vn}\n- SHA-256: `{sha}`\n\n{notes}\n",
-    ], env=gh_env)
+        # 1) 先创建 Release 并上传带版本号的安装包（任何失败都不会把坏版本号推给手机）
+        gh_env = dict(os.environ)
+        gh_env["GH_TOKEN"] = os.environ.get("BUILD_PAT") or os.environ.get("GITHUB_TOKEN")
+        run([
+            "gh", "release", "create", tag,
+            str(versioned_apk),
+            "--repo", "heihei0007/tvapi",
+            "--target", out(["git", "rev-parse", "HEAD"]),
+            "--title", f"我的TV源库 v{vn}",
+            "--notes", f"## 我的TV源库 v{vn}\n\n- versionCode: {vc}\n- versionName: {vn}\n- SHA-256: `{sha}`\n\n{notes}\n",
+        ], env=gh_env)
 
-    # 2) 同步源文件目录结构说明文件（不覆盖用户代码），提交版本更新到 main
+    # 2) 提交根目录 mytv.apk 与 version.json 到 main（Pages 原子同步）
     run(["git", "config", "user.name", "github-actions[bot]"])
     run(["git", "config", "user.email", "github-actions[bot]@users.noreply.github.com"])
-    run(["git", "add", "version.json", "mytv.apk", f"mytv-{vn}.apk"])
+    run(["git", "add", "version.json", "mytv.apk"])
     # 若 Release 打 tag 与 HEAD 相同，提交 main 后 tag 指向稍早 commit 也不影响（代码一致，仅 version.json 更新）
     run(["git", "commit", "-m", f"release: 自动发布我的TV源库 v{vn} (versionCode {vc})"])
     for attempt in range(3):

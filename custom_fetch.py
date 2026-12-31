@@ -574,10 +574,54 @@ def download_ct_txt(opener, api_base, dir_id, passcode, access_pass, row):
         raw = dr.read(20 * 1024 * 1024)
     for enc in ("utf-8-sig", "gb18030", "utf-8"):
         try:
-            return raw.decode(enc)
+            return raw.decode(enc), raw
         except Exception:
             continue
-    return raw.decode("utf-8", errors="ignore")
+    return raw.decode("utf-8", errors="ignore"), raw
+
+
+def archive_ct_raw_txt(raw_name, raw_bytes, folder="ctfile_raw", keep=3):
+    """把下载的城通原始 txt 按原字节存到 ctfile_raw/，只保留最新 keep 份（按存档时间淘汰最老）。"""
+    import hashlib as _hl
+    safe_base = os.path.basename(str(raw_name or "ctfile.txt"))
+    safe_base = re.sub(r'[\\/:*?"<>|\x00-\x1f]', "_", safe_base).strip() or "ctfile.txt"
+    if not safe_base.lower().endswith(".txt"):
+        safe_base += ".txt"
+
+    os.makedirs(folder, exist_ok=True)
+    existing = [f for f in os.listdir(folder) if f.lower().endswith(".txt")]
+    # 内容完全一致的已存档过，不重复占一个保留名额
+    already = False
+    for f in existing:
+        try:
+            with open(os.path.join(folder, f), "rb") as ef:
+                if _hl.sha256(ef.read()).digest() == _hl.sha256(raw_bytes).digest():
+                    already = True
+                    break
+        except Exception:
+            pass
+
+    if not already:
+        ts_prefix = time.strftime("%Y-%m-%d_%H%M%S", time.gmtime(time.time() + 8 * 3600))
+        target = os.path.join(folder, f"{ts_prefix}_{safe_base}")
+        n = 1
+        base_target = target
+        while os.path.exists(target):
+            stem, ext = os.path.splitext(base_target)
+            target = f"{stem}_{n}{ext}"
+            n += 1
+        with open(target, "wb") as wf:
+            wf.write(raw_bytes)
+        print(f"  💾 城通原始 txt 已原样备份到 {target}（{len(raw_bytes)} 字节）")
+        existing.append(os.path.basename(target))
+
+    # 按文件名前缀时间排序，超出 keep 份时淘汰最老的
+    all_txt = sorted(f for f in os.listdir(folder) if f.lower().endswith(".txt"))
+    while len(all_txt) > keep:
+        oldest = all_txt.pop(0)
+        os.remove(os.path.join(folder, oldest))
+        print(f"  🗑 城通原始备份超出 {keep} 份上限，已淘汰最旧文件: {oldest}")
+    return all_txt
 
 
 _TLS = threading.local()
@@ -673,7 +717,11 @@ def discover_ctfile_sub(sub_url, known_canon, excludes, state, cfg=None):
         return queue
 
     print(f"  📄 城通最新 txt: {txt_name}（文件夹共 {len(txt_rows)} 个 txt，最新一期变动或队列已空，开始重新预筛）")
-    txt_content = download_ct_txt(opener, api_base, link_id, passcode, ap, latest)
+    txt_content, raw_txt_bytes = download_ct_txt(opener, api_base, link_id, passcode, ap, latest)
+    try:
+        archive_ct_raw_txt(txt_name, raw_txt_bytes)
+    except Exception as ae:
+        print(f"  ⚠ 城通原始 txt 存档失败（不影响后续抓源）: {ae}")
     all_urls = extract_fn(txt_content)
     cand, seen = [], set()
     for u in all_urls:

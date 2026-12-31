@@ -1,7 +1,7 @@
 {
   "versionCode": 7,
   "versionName": "1.0.6",
-  "url": "https://heihei0007.github.io/tvapi/mytv-1.0.6.apk",
+  "url": "https://heihei0007.github.io/tvapi/mytv.apk",
   "sha256": "ef72436505d9e8438681fb77996ba89d99bd626ad925f7382954bc2774e1dc34",
   "notes": "1. 云端自动打包与自动签名功能上线验证版（界面与功能同 v1.0.5，修复下载页点击）；\n2. 签名证书与原安装包完全一致，可直接覆盖安装。"
 }
