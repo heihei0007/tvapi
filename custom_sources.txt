@@ -1,0 +1,47 @@
+# 我的补充源清单（独立文件，每晚同步上游不会覆盖它）
+# 修改方法：在 GitHub 网页打开本文件点右上角铅笔编辑，保存后每天凌晨 02:00 自动抓取；
+#          想立刻执行：Actions 页面找到「我的补充源」点 Run workflow，或叫豆包帮你跑。
+#
+# 支持三种写法（# 开头为注释，空行忽略）：
+# 1) 固定源：  名称, 接口网址        —— 每天抓取并备份成 tvbox/名称.json，加进 App 测速和网页点播列表
+# 2) 订阅源：  订阅, 网址            —— 支持 GitHub 仓库地址（自动找仓库里和README里的新接口）
+#                                     或 txt/md 列表网址（自动提取里面的接口网址）
+#                                     每天自动检查新出现的源，验证是合法 TVBox 接口才自动收录
+# 3) 排除项：  排除, 关键词或网址片段  —— 自动订阅时跳过不想收的源（对固定源不生效，固定源你写了就抓）
+# 注意：纯直播 m3u、猫源 .js.md5 不属于点播 JSON，不会放进点播列表，避免测速报错。
+
+# ---------- 固定补充源（来自你之前那份 txt 里仓库尚未收录的点播接口） ----------
+短剧专线, http://box.ufuzi.com/tv/qq/短剧频道/api.json
+摸鱼-fish.json, https://6800.kstore.vip/fish.json
+挺好分享多仓, http://ztha.top/TVBox/GYCK.json
+匿名单仓, https://12586.kstore.space/123.txt
+new.999888123.xyz, http://new.999888123.xyz
+王二小, https://9280.kstore.vip/newwex.json
+拾光多仓, http://xmbjm.fh4u.org/dc.txt
+香雅晴, https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json
+Lightconer镜像-老刘备, https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/laoliubei.json
+Lightconer镜像-小马, https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/xiaoma.json
+Lightconer镜像-肥猫, https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/feimao.json
+qist仓库, https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/js.json
+老刘备, https://raw.liucn.cc/box/m.json
+常用gh加速, https://gh-proxy.org/https://raw.githubusercontent.com/jixiejishu/tvboxinformation/main/tvboxtools/jk/dxl/T%26S.txt
+Lightconer多仓订阅, https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/%E5%A4%9A%E4%BB%93%E8%AE%A2%E9%98%85.json
+Lightconer镜像-王二小, https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/wangerxiao.json
+王二小-2, http://new.王二小放牛娃.top
+高天流云, https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json
+Lightconer镜像-4K小盒子, https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/4k.json
+Lightconer单仓聚合, https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/%E5%8D%95%E4%BB%93%E8%81%9A%E5%90%88.json
+老刘备-2, https://gh-proxy.org/https://raw.githubusercontent.com/liu673cn/box/main/m.json
+jixiejishu仓库, https://gh-proxy.org/https://raw.githubusercontent.com/jixiejishu/zyt/refs/heads/main/xszb.json
+分享者, https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/main/001.json
+ai.王二小放牛娃.top, http://ai.王二小放牛娃.top/
+ggrrttyyiii仓库, https://gh-proxy.org/https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json
+4K小盒子, http://xhztv.top/4k.json
+xiaobaitulele仓库, https://gh-proxy.org/https://raw.githubusercontent.com/xiaobaitulele/xptv/refs/heads/main/main/all_direct.json
+盒子地窖接口, https://catvodspider-49d.pages.dev/json/config.json
+Lightconer镜像-小盒子单仓, https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/xiaohezi.json
+fm.litterfishs.kdns.fr, http://fm.litterfishs.kdns.fr/api.json
+盒子地窖接口-2, https://gh-proxy.org/https://raw.githubusercontent.com/Greatwallcorner/CatVodSpider/master/json/config.json
+
+# ---------- 自动订阅源（发现新接口会自动加入，下面这行不需要可删除） ----------
+订阅, https://github.com/wuxierj/TVBox
