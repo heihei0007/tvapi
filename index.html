@@ -1,14 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
-<head>
-  <link rel="manifest" href="manifest.json">
-  <meta name="theme-color" content="#2563eb">
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  <meta name="apple-mobile-web-app-title" content="我的TV源库">
-  <link rel="apple-touch-icon" href="icon-180.png">
-
+<head><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#2563eb"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="我的TV源库"><link rel="apple-touch-icon" href="icon-180.png">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
   <meta name="color-scheme" content="light">
@@ -1658,8 +1650,8 @@
 
     <div class="header-block">
       <h1>
-        <img class="header-logo" id="header-logo" src="icon-512.png" alt="Logo">
-        <span id="header-title">我的TV源库</span>
+        <img class="header-logo" id="header-logo" src="" alt="Logo">
+        <span id="header-title"></span>
       </h1>
       <div class="header-divider"></div>
       <p class="subtitle" id="header-subtitle"></p>
@@ -2092,7 +2084,7 @@
       if (site.logo) headerLogo.src = site.logo;
       headerTitle.textContent = site.title || '海量接口搬运备份';
 
-      headerSubtitle.textContent = site.subtitle || '备用数据源，防屏不迷路';
+      headerSubtitle.textContent = site.subtitle || '个人专属接口备份站';
 
       if (site.footer) footerText.textContent = site.footer;
 
@@ -2975,12 +2967,5 @@
       }
     })();
   </script>
-  <script>
-    if ('serviceWorker' in navigator) {
-      window.addEventListener('load', function() {
-        navigator.serviceWorker.register('sw.js', { scope: './' }).catch(function(){});
-      });
-    }
-  </script>
-  </body>
+<script>if ("serviceWorker" in navigator) { window.addEventListener("load", function() { navigator.serviceWorker.register("sw.js", { scope: "./" }).catch(function(){}); }); }</script></body>
 </html>

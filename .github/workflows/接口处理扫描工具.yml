@@ -11,9 +11,9 @@ on:
     - cron: '0 19 * * *'
   workflow_dispatch:  # 允许手动触发
   push:
-    # 仅在 main 分支脚本/工作流改动时触发；禁止 Release 推送 tag 触发（游离 HEAD 无法 git push 会报错）
     branches:
       - main
+    # 仅在脚本/工作流本身改动时额外跑一次；tvbox/ 是产物目录，变更不必重扫
     paths:
       - 'python/**'
       - '.github/workflows/接口处理扫描工具.yml'
