@@ -58,22 +58,6 @@ public class SpeedActivity extends Activity {
         top.addView(bLine, lp1);
         root.addView(top);
 
-        Button bUpd = new Button(this);
-        bUpd.setText("检查 App 更新（当前 v" + Updater.localVersionName(this) + "）");
-        bUpd.setTextSize(12.5f);
-        bUpd.setSingleLine(true);
-        bUpd.setTextColor(Util.BLUE);
-        bUpd.setPadding(4, 0, 4, 0);
-        bUpd.setBackground(Util.btnBg(Color.WHITE, this));
-        LinearLayout.LayoutParams lpUpd = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, Util.dp(this, 38));
-        lpUpd.setMargins(0, Util.dp(this, 6), 0, 0);
-        root.addView(bUpd, lpUpd);
-        bUpd.setOnClickListener(new View.OnClickListener() {
-            public void onClick(View v) {
-                Updater.check(SpeedActivity.this, true);
-            }
-        });
-
         status = new TextView(this);
         status.setTextSize(14);
         status.setTextColor(Util.DARK);
@@ -328,9 +312,4 @@ public class SpeedActivity extends Activity {
         pool.shutdownNow();
     }
 
-    @Override
-    protected void onActivityResult(int requestCode, int resultCode, android.content.Intent data) {
-        super.onActivityResult(requestCode, resultCode, data);
-        Updater.onActivityResult(this, requestCode);
-    }
 }
