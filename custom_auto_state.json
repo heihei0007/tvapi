@@ -1,6 +1,58 @@
 {
-  "names": {},
-  "auto": {},
+  "names": {
+    "http://box.ufuzi.com/tv/qq/短剧频道/api.json": "短剧专线",
+    "https://6800.kstore.vip/fish.json": "摸鱼-fish.json",
+    "http://ztha.top/TVBox/GYCK.json": "挺好分享多仓",
+    "https://12586.kstore.space/123.txt": "匿名单仓",
+    "http://new.999888123.xyz": "new.999888123.xyz",
+    "https://9280.kstore.vip/newwex.json": "王二小-补2",
+    "http://xmbjm.fh4u.org/dc.txt": "拾光多仓",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json": "香雅晴",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/laoliubei.json": "Lightconer镜像-老刘备",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/xiaoma.json": "Lightconer镜像-小马",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/feimao.json": "Lightconer镜像-肥猫",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/js.json": "qist仓库",
+    "https://raw.liucn.cc/box/m.json": "老刘备",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/jixiejishu/tvboxinformation/main/tvboxtools/jk/dxl/T%26S.txt": "常用gh加速",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/%E5%A4%9A%E4%BB%93%E8%AE%A2%E9%98%85.json": "Lightconer多仓订阅",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/wangerxiao.json": "Lightconer镜像-王二小",
+    "http://new.王二小放牛娃.top": "王二小-2",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json": "高天流云",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/4k.json": "Lightconer镜像-4K小盒子",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/%E5%8D%95%E4%BB%93%E8%81%9A%E5%90%88.json": "Lightconer单仓聚合",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/liu673cn/box/main/m.json": "老刘备-2",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/jixiejishu/zyt/refs/heads/main/xszb.json": "jixiejishu仓库",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/main/001.json": "分享者-补2",
+    "http://ai.王二小放牛娃.top/": "ai.王二小放牛娃.top",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json": "ggrrttyyiii仓库",
+    "http://xhztv.top/4k.json": "4K小盒子",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/xiaobaitulele/xptv/refs/heads/main/main/all_direct.json": "xiaobaitulele仓库",
+    "https://catvodspider-49d.pages.dev/json/config.json": "盒子地窖接口",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/xiaohezi.json": "Lightconer镜像-小盒子单仓",
+    "http://fm.litterfishs.kdns.fr/api.json": "fm.litterfishs.kdns.fr",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/Greatwallcorner/CatVodSpider/master/json/config.json": "盒子地窖接口-2",
+    "https://raw.githubusercontent.com/wxrjck/-YSC-/main/wx.json": "raw.githubuser_wx",
+    "https://xn--zq2ao005e.u.xn--dkw.xn--6qq986b3xl/apia.php?id=1": "装🅱.u.欧.我爱你_apia.php",
+    "https://xn--hiih-wn6lw489o.v.nxog.top/apia.php?id=1": "hi装🅱ih.v.nxog._apia.php",
+    "http://www.饭太硬.xyz/tv": "www.饭太硬.xyz_tv",
+    "https://d.kstore.dev/download/9280/wex.json": "d.kstore.dev_wex",
+    "https://jihulab.com/ymz1231/xymz/-/raw/main/ymshaoer": "jihulab.com_ymshaoer"
+  },
+  "auto": {
+    "https://d.kstore.dev/download/9280/wex.json": {
+      "name": "d.kstore.dev_wex",
+      "added": "2026-12-31"
+    }
+  },
   "pending": {},
-  "bad": {}
+  "bad": {
+    "https://raw.githubusercontent.com/wxrjck/-YSC-/main/wx.json": "2026-12-31",
+    "http://www.饭太硬.xyz/tv": "2026-12-31",
+    "https://jihulab.com/ymz1231/xymz/-/raw/main/ymshaoer": "2026-12-31",
+    "https://xn--hiih-wn6lw489o.v.nxog.top/apia.php?id=1": "2026-12-31",
+    "https://xn--zq2ao005e.u.xn--dkw.xn--6qq986b3xl/apia.php?id=1": "2026-12-31"
+  },
+  "stats": {
+    "last_run": "2026-12-31 13:47:58"
+  }
 }
