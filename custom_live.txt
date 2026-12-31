@@ -1,4 +1,6 @@
 # 固定纯直播清单（独立于上游自动扫描，每天北京时间 04:30 自动备份并写入 App 直播列表，不会被上游同名条目顶掉）
 # 写法：名称, 直播网址   （也可以只写一行网址）
-# 想要新增固定直播就往这里加一行，第二天 04:30 后自动生效；改完也可叫豆包手动跑一次立即生效。
 王子多情zb固定, http://wangziduoqing.cn/yuan/zb.txt
+看电视呗直播, http://8.138.7.223/live.txt
+DG直播, http://1.94.31.214/live/live9/dgtv.txt
+天空直播, http://west.shaonv.me/tvbox/live.txt

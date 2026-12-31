@@ -1,0 +1,265 @@
+{
+  "spider": "https://13537.kstore.vip/tvbox/苍蓝.jar",
+  "wallpaper": "http://127.0.0.1:9978/proxy?do=wall",
+  "logo": "https://p9.itc.cn/q_70/images03/20230119/7ef94aa2546243778f79744c3a3f22e7.gif",
+  "sites": [
+    {
+      "key": "豆瓣",
+      "name": "🔰苍蓝公开接口🔰",
+      "type": 3,
+      "api": "csp_Douban",
+      "searchable": 0
+    },
+    {
+      "key": "文件",
+      "name": "🔰苍蓝vip接口，微信扫码🔰",
+      "type": 3,
+      "api": "csp_Market",
+      "jar": "https://13537.kstore.vip/tvbox/lib/机哥剧圈.jar",
+      "searchable": 0,
+      "changeable": 0,
+      "indexs": 0,
+      "ext": "https://13537.kstore.vip/tvbox/lib/机哥.js"
+    },
+    {
+      "key": "预告",
+      "name": "🌀Q群：1030964575🌀",
+      "type": 3,
+      "api": "csp_YGP",
+      "searchable": 0
+    },
+    {
+      "key": "热播影视",
+      "name": "💯热播·苍蓝💯",
+      "type": 3,
+      "api": "csp_AppRJ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": {
+        "url": "http://v.rbotv.cn"
+      }
+    },
+    {
+      "key": "旺旺影视",
+      "name": "💯旺旺·苍蓝💯",
+      "type": 3,
+      "api": "csp_Wwys",
+      "ext": "https://vip.wwgz.cn:5200"
+    },
+    {
+      "key": "荐片",
+      "name": "💯荐片·苍蓝💯",
+      "api": "csp_JianPian",
+      "type": 3,
+      "ext": {
+        "site": [
+          "https://www.zxfmj.com"
+        ]
+      }
+    },
+    {
+      "key": "看么",
+      "name": "💯看片·苍蓝💯",
+      "type": 3,
+      "api": "csp_KanJuMe",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "半日99",
+      "name": "💯日出·苍蓝💯",
+      "type": 3,
+      "api": "csp_App99",
+      "ext": {
+        "host": "http://103.217.190.91:19987/app/bn",
+        "versionName": "https://13537.kstore.vip/tvbox/3.5.8",
+        "name": "https://13537.kstore.vip/tvbox/半日闲",
+        "package": "https://13537.kstore.vip/tvbox/com.yf.lelian",
+        "buildNumber": "2001",
+        "buildSignature": "https://13537.kstore.vip/tvbox/A40DA80A59D170CAA950CF15C18C454D47A39B26989D8B640ECD745BA71BF5DC"
+      }
+    },
+    {
+      "key": "星辰影视",
+      "name": "💯星辰·苍蓝💯",
+      "type": 3,
+      "api": "csp_XingChen"
+    },
+    {
+      "key": "独播影视",
+      "name": "💯独播·苍蓝💯",
+      "type": 3,
+      "api": "csp_Duboku"
+    },
+    {
+      "key": "厂长影视",
+      "name": "💯厂长·苍蓝💯",
+      "type": 3,
+      "api": "csp_Czsapp",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://www.4kcz.com"
+    },
+    {
+      "key": "爱看机器人",
+      "name": "💯爱看·苍蓝💯",
+      "type": 3,
+      "api": "csp_Ikanbot",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "金牌影视",
+      "name": "💯金牌·苍蓝💯",
+      "type": 3,
+      "api": "csp_Jpys",
+      "ext": "https://www.sunnafh.com,https://m.sizhengxt.com,https://m.jiabaide.cn"
+    },
+    {
+      "key": "河马短剧",
+      "name": "💯短剧·苍蓝💯",
+      "type": 3,
+      "api": "csp_ShortHema",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "漫国动漫",
+      "name": "💯动漫·苍蓝💯",
+      "type": 3,
+      "api": "csp_AnimeGHG"
+    },
+    {
+      "key": "push_agent",
+      "name": "🌀以上线路仅为测试，vip正版接口Q群获取🌀",
+      "type": 3,
+      "api": "csp_PushGuard",
+      "searchable": 0,
+      "filterable": 0,
+      "changeable": 0,
+      "timeout": 25
+    }
+  ],
+  "parses": [
+    {
+      "name": "QQ群：1030964575",
+      "type": 0,
+      "url": "https://jx.xmflv.com/?url="
+    }
+  ],
+  "lives": [
+    {
+      "name": "🔰苍蓝小屋🔰",
+      "type": 0,
+      "url": "https://13537.kstore.vip/%E6%9C%BA%E5%93%A5%E5%89%A7%E5%9C%88/lib/zby.txt",
+      "playerType": 2,
+      "timeout": 10
+    }
+  ],
+  "rules": [
+    {
+      "name": "cl",
+      "hosts": [
+        "magnet"
+      ],
+      "regex": [
+        "最 新",
+        "直 播",
+        "更 新"
+      ]
+    },
+    {
+      "name": "火山嗅探",
+      "hosts": [
+        "huoshan.com"
+      ],
+      "regex": [
+        "item_id="
+      ]
+    },
+    {
+      "name": "抖音嗅探",
+      "hosts": [
+        "douyin.com"
+      ],
+      "regex": [
+        "is_play_url="
+      ]
+    },
+    {
+      "name": "农民嗅探",
+      "hosts": [
+        "toutiaovod.com"
+      ],
+      "regex": [
+        "video/tos/cn"
+      ]
+    },
+    {
+      "name": "七新嗅探",
+      "hosts": [
+        "api.52wyb.com"
+      ],
+      "regex": [
+        "m3u8?pt=m3u8"
+      ]
+    },
+    {
+      "name": "夜市",
+      "hosts": [
+        "yeslivetv.com"
+      ],
+      "script": [
+        "document.getElementsByClassName('vjs-big-play-button')[0].click()"
+      ]
+    },
+    {
+      "name": "毛驴",
+      "hosts": [
+        "www.maolvys.com"
+      ],
+      "script": [
+        "document.getElementsByClassName('swal-button swal-button--confirm')[0].click()"
+      ]
+    },
+    {
+      "name": "czzy",
+      "hosts": [
+        "10086.cn"
+      ],
+      "regex": [
+        "/storageWeb/servlet/downloadServlet"
+      ]
+    },
+    {
+      "name": "bdys",
+      "hosts": [
+        "bytetos.com",
+        "byteimg.com",
+        "bytednsdoc.com",
+        "pstatp.com"
+      ],
+      "regex": [
+        "/tos-cn"
+      ],
+      "exclude": [
+        ".m3u8"
+      ]
+    },
+    {
+      "name": "bdys10",
+      "hosts": [
+        "bdys10.com"
+      ],
+      "regex": [
+        "/obj/"
+      ],
+      "exclude": [
+        ".m3u8"
+      ]
+    }
+  ]
+}

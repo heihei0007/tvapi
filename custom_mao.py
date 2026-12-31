@@ -34,6 +34,11 @@ UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like 
 SEED_MD5_URLS = [
     "https://cy-cat.pages.dev/index.js.md5",
     "https://9280.kstore.space/cat/index.js.md5",
+    "https://9280.kstore.vip/cat/index.js.md5",
+    "http://wexfnw:wexfnw@cat.999888987.xyz/index.js.md5",
+    "http://wexfnw:wexfnw@cat.999888123.xyz/index.js.md5",
+    "https://woleigedouer:woleigedouer@catpaw.douer.me/index.js.md5",
+    "http://wexfnw:wexfnw@cat.xn--4kq62z5rby2qupq9ub.top/index.js.md5",
 ]
 
 # 公开且确认含 .js.md5 猫源地址的原始清单（每日顺带扫描里面的 .md5 链接）
