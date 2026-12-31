@@ -7,18 +7,6 @@
       "url": "https://heihei0007.github.io/tvapi/mytv.apk",
       "icon": "icon-512.png",
       "desc": "最新版 APK 安装包（与 Releases 最新版一致）· 点击下载，含测速、推送换源、投屏、猫源"
-    },
-    {
-      "name": "我的TV源库（网页版主页）",
-      "url": "https://heihei0007.github.io/tvapi/",
-      "icon": "icon-512.png",
-      "desc": "https://heihei0007.github.io/tvapi/ · 与 App 内页面同步"
-    },
-    {
-      "name": "GitHub Releases 发布页（官方安装包备份）",
-      "url": "https://github.com/heihei0007/tvapi/releases",
-      "icon": "icon-512.png",
-      "desc": "查看所有历史版本安装包，在 Releases 页下载对应版本 APK"
     }
   ]
 }
