@@ -56,6 +56,7 @@ MAO_JS = r"""    let rawMaoText = null;
           let lines = renderUrlLine('原始猫源(.js.md5)', it.md5Url);
           lines += renderUrlLine('原始 JS', it.jsUrl);
           lines += renderUrlLine('自建备份 JS', it.backupUrl);
+          lines += renderUrlLine('自建猫源(.js.md5)', it.backupUrl + '.md5');
           const dateHtml = it.date ? `<span class="${isNew ? 'badge-new' : 'badge-old'}">验证备份 ${typeof formatDateToChinese === 'function' ? formatDateToChinese(it.date) : it.date}</span>` : '';
           const sizeHtml = it.size ? `&nbsp;&nbsp;${it.size}` : '';
           html += `<div class="api-item" data-name="${it.name.toLowerCase()} ${it.md5Url.toLowerCase()}">

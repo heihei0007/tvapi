@@ -360,6 +360,8 @@ def run():
                     # 原样字节写入，不改动任何字符
                     with open(fp, "wb") as wf:
                         wf.write(info["js_raw"])
+                    with open(fp + ".md5", "w", encoding="ascii") as mf:
+                        mf.write(hashlib.md5(info["js_raw"]).hexdigest())
                     label = state["ok"].get(u, {}).get("label") or derive_label(u)
                     state["ok"][u] = {
                         "file": fname,
