@@ -79,6 +79,8 @@ jobs:
                   merged[k] = up_cfg[k]
 
           # 强制保留自有 GitHub Pages 域名与误道者备用镜像，绝不使用上游占位符
+          merged["site"]["logo"] = "icon-512.png"
+          merged["site"]["title"] = "我的TV源库"
           merged["apiDomains"] = [
               {"tag": "自建主站(我的GitHub)", "base": f"{pages_base}/tvbox/"},
               {"tag": "分流线路", "base": "https://0.wudaozhe.net/tvbox/"},
