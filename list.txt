@@ -70,4 +70,15 @@ Lightconer镜像_小盒子单仓.json|20261231|49.8K|https://gh-proxy.org/https:
 ai_王二小放牛娃_top.json|20261231|23.9K|http://ai.王二小放牛娃.top/
 fm_litterfishs_kdns_fr.json|20261231|37.7K|http://fm.litterfishs.kdns.fr/api.json
 d_kstore_dev_wex.json|20261231|24.0K|https://d.kstore.dev/download/9280/wex.json
+匿名单仓_菜妮丝.json|20261231|10.8K|https://tv.菜妮丝.top
+匿名单仓_二月红.json|20261231|19.0K|https://700sjro44343.vicp.fun/eggp/0211/tv.json
+匿名单仓_少儿频道.json|20261231|6.0K|https://z.qiqiv.cn/222
+匿名单仓_戏曲音乐.json|20261231|2.0K|http://z.qiqiv.cn/666
+拾光多仓_南风_在线.json|20261231|47.1K|https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json
+拾光多仓_小马_在线.json|20261231|30.4K|http://szyyds.cn/tv/x.json
+挺好分享多仓__讴歌线路.json|20261231|8.3K|http://tv.nxog.top/m/111.php?ou=公众号欧歌
+Lightconer多仓订阅_讴歌.json|20261231|6.6K|https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/ouge.json
+常用gh加速__常_奇奇戏曲.json|20261231|2.0K|https://z.qiqiv.cn/666
+常用gh加速__常_嗷呜.json|20261231|20.8K|http://www.嗷呜.cc/tv
+常用gh加速__常_嗷呜备1.json|20261231|21.0K|http://www.2525666.xyz/tv
 X4少儿频道.json|20261102|19.2K|https://0.wudaozhe.net/5/tv少儿.json
