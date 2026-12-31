@@ -37,13 +37,14 @@ public class PushActivity extends Activity {
 
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        Util.applyBars(this, Color.rgb(245, 247, 251), Color.rgb(245, 247, 251));
         final SharedPreferences sp = Util.prefs(this);
         ScrollView sv = new ScrollView(this);
         LinearLayout root = new LinearLayout(this);
         root.setOrientation(LinearLayout.VERTICAL);
         root.setBackgroundColor(Color.rgb(245, 247, 251));
         int pad = Util.dp(this, 12);
-        root.setPadding(pad, pad, pad, pad);
+        root.setPadding(pad, Util.dp(this, 6), pad, pad);
         sv.addView(root);
 
         // source card
@@ -90,7 +91,7 @@ public class PushActivity extends Activity {
         searchBtn.setText("🔍 自动搜索家里的猫影视（识别 CatTV·接口）");
         searchBtn.setTextColor(Color.WHITE);
         searchBtn.setAllCaps(false);
-        searchBtn.setBackground(Util.btnBg(Util.TEAL, this));
+        searchBtn.setBackground(Util.btnBg(Util.BLUE, this));
         root.addView(searchBtn, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, Util.dp(this, 46)));
         root.addView(gap(8));
 
