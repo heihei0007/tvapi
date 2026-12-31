@@ -406,7 +406,7 @@ def expand_multi_store_file(fp):
         obj = json.loads(ad.extract_json(raw))
         if isinstance(obj, dict):
             # 有些多仓 JSON 用 stores/sites 里放 url 列表
-            for key in ("stores", "repos", "list"):
+            for key in ("urls", "stores", "repos", "list", "data"):
                 if isinstance(obj.get(key), list) and obj[key] and isinstance(obj[key][0], dict) and "url" in obj[key][0]:
                     obj = obj[key]
                     break
