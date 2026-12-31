@@ -52,11 +52,20 @@ jobs:
           PYTHONUNBUFFERED: "1"
         run: python custom_fetch.py
 
+      - name: 抓取并备份猫源（单独生成 mao_list.txt）
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MAO_BUDGET: "360"
+          MAO_MAX_NEW: "80"
+          PYTHONIOENCODING: utf-8
+          PYTHONUNBUFFERED: "1"
+        run: python custom_mao.py
+
       - name: 提交补充源产物
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add tvbox/ list.txt custom_auto_state.json
+          git add tvbox/ list.txt custom_auto_state.json mao/ mao_list.txt custom_mao_state.json
           if git diff --cached --quiet; then
             echo "无变更，跳过提交"
           else

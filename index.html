@@ -1688,7 +1688,13 @@
         </div>
       </div>
 
-      <div class="tab-panel" id="download-panel">
+            <div class="tab-panel" id="mao-panel">
+        <div class="api-list" id="maoListContainer">
+          <div class="loading" id="maoLoading">⏳ 正在加载猫源列表...</div>
+        </div>
+      </div>
+
+<div class="tab-panel" id="download-panel">
         <div id="downloads-content">
           <div class="loading">⏳ 正在加载下载资源...</div>
         </div>
@@ -2506,6 +2512,57 @@
       await renderDynamicPanel(cfg.moreTabs || [], 'more-content', 'more');
     }
 
+    let rawMaoText = null;
+    async function renderMaoList() {
+      const container = document.getElementById('maoListContainer');
+      if (!container) return;
+      try {
+        if (typeof SEARCH_CFG !== 'undefined') {
+          if (SEARCH_CFG.selectors) SEARCH_CFG.selectors.mao = '#maoListContainer .api-item';
+          if (Array.isArray(SEARCH_CFG.searchableTabs) && SEARCH_CFG.searchableTabs.indexOf('mao') < 0) SEARCH_CFG.searchableTabs.push('mao');
+          if (Array.isArray(SEARCH_CFG.searchableTabsFull) && SEARCH_CFG.searchableTabsFull.indexOf('mao') < 0) SEARCH_CFG.searchableTabsFull.push('mao');
+        }
+        const res = await fetch('mao_list.txt?t=' + Date.now() + '&r=' + Math.random(), { cache: 'no-store' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        rawMaoText = await res.text();
+        const items = rawMaoText.trim().split('\n').filter(l => l.trim()).map(line => {
+          const p = line.split('|').map(s => s.trim());
+          if (!p[0] || !p[3]) return null;
+          const md5Url = p[3];
+          const jsUrl = p[5] || (md5Url.toLowerCase().endsWith('.md5') ? md5Url.slice(0, -4) : md5Url);
+          const backupUrl = 'https://heihei0007.github.io/tvapi/mao/' + p[0];
+          let disp = p[4] && p[4] !== 'null' ? p[4] : '';
+          if (!disp) {
+            try { const uu = new URL(md5Url); disp = uu.hostname + ' · ' + p[0].replace(/\.js$/i, ''); } catch (_) { disp = p[0].replace(/\.js$/i, ''); }
+          }
+          return { file: p[0], name: disp, date: p[1] || '', size: p[2] || '', md5Url: md5Url, jsUrl: jsUrl, backupUrl: backupUrl };
+        }).filter(Boolean);
+        if (!items.length) {
+          container.innerHTML = '<div class="error-msg">⚠️ 猫源列表暂无已验证条目（每日自动抓取并通过 index.js MD5 校验后显示）</div>';
+          return;
+        }
+        let html = '';
+        items.forEach(it => {
+          const isNew = typeof isRecent === 'function' && isRecent(it.date);
+          let lines = renderUrlLine('原始猫源(.js.md5)', it.md5Url);
+          lines += renderUrlLine('原始 JS', it.jsUrl);
+          lines += renderUrlLine('自建备份 JS', it.backupUrl);
+          const dateHtml = it.date ? `<span class="${isNew ? 'badge-new' : 'badge-old'}">验证备份 ${typeof formatDateToChinese === 'function' ? formatDateToChinese(it.date) : it.date}</span>` : '';
+          const sizeHtml = it.size ? `&nbsp;&nbsp;${it.size}` : '';
+          html += `<div class="api-item" data-name="${it.name.toLowerCase()} ${it.md5Url.toLowerCase()}">
+            <div class="api-item-header">
+              <div class="api-item-name" title="${it.name}">${it.name}</div>
+              <div class="api-item-meta">${dateHtml}${sizeHtml}</div>
+            </div>
+            <div class="api-item-urls">${lines}</div>
+          </div>`;
+        });
+        container.innerHTML = html;
+      } catch (err) {
+        container.innerHTML = `<div class="error-msg">❌ 猫源列表加载失败：${err.message || err}（请确认 mao_list.txt 已生成）</div>`;
+      }
+    }
+
     async function renderDownloads() {
       await renderDynamicPanel(DOWNLOAD_SOURCES, 'downloads-content', 'more');
     }
@@ -2714,6 +2771,7 @@
         renderApi();
       }
       if (tabId === 'live') renderLiveList();
+      if (tabId === 'mao') renderMaoList();
       if (tabId === 'download') renderDownloads();
       if (tabId === 'video') renderVideo();
       if (tabId === 'more') renderMore();

@@ -116,6 +116,9 @@ jobs:
               f.write(h_idx)
           PYEOF
 
+      - name: 应用自建网页补丁（猫源选项卡与本站APP图标链接）
+        run: python3 custom_site_patch.py
+
       - name: 提交同步结果（共享并发锁防冲突）
         env:
           RUN_ID: ${{ github.run_id }}

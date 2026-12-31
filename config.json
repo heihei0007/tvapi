@@ -158,6 +158,10 @@
       "label": "直播"
     },
     {
+      "id": "mao",
+      "label": "猫源"
+    },
+    {
       "id": "download",
       "label": "下载"
     },
@@ -182,8 +186,8 @@
     {
       "name": "本站APP",
       "url": "cy/本站APP.json",
-      "icon": "📱",
-      "description": "官方客户端",
+      "icon": "icon-512.png",
+      "description": "我的TV源库官方客户端",
       "type": "online"
     },
     {

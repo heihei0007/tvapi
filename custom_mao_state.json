@@ -1,0 +1,146 @@
+{
+  "next_id": 17,
+  "names": {
+    "https://9280.kstore.space/cat/index.js.md5": "cat_001.js",
+    "https://cy-cat.pages.dev/index.js.md5": "cat_002.js",
+    "https://9280.kstore.vip/cat/index.js.md5": "cat_003.js",
+    "http://wexfnw:wexfnw@cat.xn--4kq62z5rby2qupq9ub.top/index.js.md5": "cat_004.js",
+    "https://woleigedouer:woleigedouer@catpaw.douer.me/index.js.md5": "cat_005.js",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/4TVBox/Cat/refs/heads/main/index.js.md5": "cat_006.js",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/xymn2023/catbox/refs/heads/main/av/index.js.md5": "cat_007.js",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/smdl/index.js.md5": "cat_008.js",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/nitan-tv/nitan/refs/heads/main/js/index.js.md5": "cat_009.js",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/Yswag/xptv-extensions/refs/heads/jstv/index.js.md5": "cat_010.js",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/luyett/index.js.md5": "cat_011.js",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/androwsc/catvod/refs/heads/main/ad/index.js.md5": "cat_012.js",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/xiaosag/hmtv/main/index.js.md5": "cat_013.js",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/lmentor/index.js.md5": "cat_014.js",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/fangkuia/XPTV/refs/heads/main/dist/index.js.md5": "cat_015.js",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/wangdacui003/hmtv/main/index.js.md5": "cat_016.js"
+  },
+  "ok": {
+    "https://9280.kstore.space/cat/index.js.md5": {
+      "file": "cat_001.js",
+      "label": "9280.kstore.space",
+      "size": "13.4K",
+      "date": "20261231",
+      "js_url": "https://9280.kstore.space/cat/index.js"
+    },
+    "https://cy-cat.pages.dev/index.js.md5": {
+      "file": "cat_002.js",
+      "label": "cy-cat.pages.dev",
+      "size": "3.2M",
+      "date": "20261231",
+      "js_url": "https://cy-cat.pages.dev/index.js"
+    },
+    "https://9280.kstore.vip/cat/index.js.md5": {
+      "file": "cat_003.js",
+      "label": "9280.kstore.vip",
+      "size": "13.4K",
+      "date": "20261231",
+      "js_url": "https://9280.kstore.vip/cat/index.js"
+    },
+    "http://wexfnw:wexfnw@cat.xn--4kq62z5rby2qupq9ub.top/index.js.md5": {
+      "file": "cat_004.js",
+      "label": "cat.王二小放牛娃.top",
+      "size": "6.6M",
+      "date": "20261231",
+      "js_url": "http://wexfnw:wexfnw@cat.xn--4kq62z5rby2qupq9ub.top/index.js"
+    },
+    "https://woleigedouer:woleigedouer@catpaw.douer.me/index.js.md5": {
+      "file": "cat_005.js",
+      "label": "catpaw.douer.me",
+      "size": "8.7M",
+      "date": "20261231",
+      "js_url": "https://woleigedouer:woleigedouer@catpaw.douer.me/index.js"
+    },
+    "https://gh-proxy.org/https://raw.githubusercontent.com/4TVBox/Cat/refs/heads/main/index.js.md5": {
+      "file": "cat_006.js",
+      "label": "4TVBox/heads",
+      "size": "1.3M",
+      "date": "20261231",
+      "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/4TVBox/Cat/refs/heads/main/index.js"
+    },
+    "https://gh-proxy.org/https://raw.githubusercontent.com/xymn2023/catbox/refs/heads/main/av/index.js.md5": {
+      "file": "cat_007.js",
+      "label": "xymn2023/av",
+      "size": "1.4M",
+      "date": "20261231",
+      "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/xymn2023/catbox/refs/heads/main/av/index.js"
+    },
+    "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/smdl/index.js.md5": {
+      "file": "cat_008.js",
+      "label": "Darklessing/smdl",
+      "size": "6.6M",
+      "date": "20261231",
+      "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/smdl/index.js"
+    },
+    "https://gh-proxy.org/https://raw.githubusercontent.com/nitan-tv/nitan/refs/heads/main/js/index.js.md5": {
+      "file": "cat_009.js",
+      "label": "nitan-tv/js",
+      "size": "1.5M",
+      "date": "20261231",
+      "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/nitan-tv/nitan/refs/heads/main/js/index.js"
+    },
+    "https://gh-proxy.org/https://raw.githubusercontent.com/Yswag/xptv-extensions/refs/heads/jstv/index.js.md5": {
+      "file": "cat_010.js",
+      "label": "Yswag/jstv",
+      "size": "3.6M",
+      "date": "20261231",
+      "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Yswag/xptv-extensions/refs/heads/jstv/index.js"
+    },
+    "https://gh-proxy.com/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/luyett/index.js.md5": {
+      "file": "cat_011.js",
+      "label": "Darklessing/luyett",
+      "size": "13.7M",
+      "date": "20261231",
+      "js_url": "https://gh-proxy.com/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/luyett/index.js"
+    },
+    "https://gh-proxy.org/https://raw.githubusercontent.com/androwsc/catvod/refs/heads/main/ad/index.js.md5": {
+      "file": "cat_012.js",
+      "label": "androwsc/ad",
+      "size": "1.3M",
+      "date": "20261231",
+      "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/androwsc/catvod/refs/heads/main/ad/index.js"
+    },
+    "https://gh-proxy.org/https://raw.githubusercontent.com/xiaosag/hmtv/main/index.js.md5": {
+      "file": "cat_013.js",
+      "label": "xiaosag/hmtv",
+      "size": "4.7M",
+      "date": "20261231",
+      "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/xiaosag/hmtv/main/index.js"
+    },
+    "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/lmentor/index.js.md5": {
+      "file": "cat_014.js",
+      "label": "Darklessing/lmentor",
+      "size": "9.8M",
+      "date": "20261231",
+      "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/lmentor/index.js"
+    },
+    "https://gh-proxy.org/https://raw.githubusercontent.com/fangkuia/XPTV/refs/heads/main/dist/index.js.md5": {
+      "file": "cat_015.js",
+      "label": "fangkuia/dist",
+      "size": "2.3M",
+      "date": "20261231",
+      "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/fangkuia/XPTV/refs/heads/main/dist/index.js"
+    },
+    "https://gh-proxy.org/https://raw.githubusercontent.com/wangdacui003/hmtv/main/index.js.md5": {
+      "file": "cat_016.js",
+      "label": "wangdacui003/hmtv",
+      "size": "4.7M",
+      "date": "20261231",
+      "js_url": "https://gh-proxy.org/https://raw.githubusercontent.com/wangdacui003/hmtv/main/index.js"
+    }
+  },
+  "bad": {
+    "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/niuer/index.js.md5": "20261231",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/douer/index.js.md5": "20261231",
+    "https://www.maflya.com/MAfly1/mao/index.js.md5": "20261231",
+    "https://maflya.com/MAfly1/mao/tangs/index.js.md5": "20261231",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/LeelandoAi/LeeCatPaw/refs/heads/main/index.js.md5": "20261231",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/fiihxrt/cat/refs/heads/main/index.js.md5": "20261231",
+    "https://ghfast.top/https://raw.githubusercontent.com/ggboomla/catpaw/refs/heads/x3/index.js.md5": "20261231",
+    "https://omnibox:18@omnibox.qzz.io/api/subscription/18/catvod/index.js.md5": "20261231",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/mhmdxahmd/mafly/refs/heads/main/MAfly1/mao/tangs/index.js.md5": "20261231"
+  }
+}

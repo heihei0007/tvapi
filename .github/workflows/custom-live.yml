@@ -1,0 +1,43 @@
+name: 固定纯直播自动备份（04:30）
+
+on:
+  schedule:
+    # 每天 UTC 20:30 = 北京时间 04:30（在 03:00 上游直播扫描结束之后，避免被上游重写冲掉）
+    - cron: '30 20 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: tvbox-repo-write
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  sync-fixed-live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: 同步固定直播到 livelist.txt 与 tvbox/live/
+        run: python3 custom_live_sync.py
+
+      - name: 提交固定直播产物
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add livelist.txt tvbox/live/
+          if git diff --cached --quiet; then
+            echo "无变更，跳过提交"
+          else
+            git commit -m "chore(live): 更新固定直播备份 $(TZ='CST-8' date +%Y-%m-%d)"
+            for i in 1 2 3; do
+              git pull --rebase --autostash && git push && exit 0
+              sleep 5
+            done
+            exit 1
+          fi

@@ -1,3 +1,4 @@
+王子多情zb固定.txt|20261231|273.0K|http://wangziduoqing.cn/yuan/zb.txt|固定清单|null|
 cluntop.m3u|20261231|905.7K|https://clun.top/lib/iptv.m3u|clun|null|
 cluntoptest.m3u|20261231|433.2K|https://clun.top/lib/iptv_test.m3u|clun|null|
 歌手直播.m3u|20261231|72.9K|https://mgtv.ottiptv.cc/mglist.m3u|clun|null|
