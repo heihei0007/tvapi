@@ -1,0 +1,63 @@
+name: 我的补充源（自定义与订阅）
+
+on:
+  schedule:
+    # 每天 UTC 18:00 = 北京时间 02:00（在 00:05 点播、01:00 ry 之后，03:00 扫描之前）
+    - cron: '0 18 * * *'
+  workflow_dispatch:
+    inputs:
+      max_new:
+        description: "本轮最多新测多少个候选源（默认35）"
+        required: false
+        type: string
+        default: "35"
+
+concurrency:
+  group: tvbox-repo-write
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  custom-fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: 设置 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 安装依赖
+        run: pip install requests urllib3
+
+      - name: 运行我的补充源抓取
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CUSTOM_BUDGET: "1500"
+          MAX_NEW_PER_RUN: ${{ github.event.inputs.max_new }}
+          PYTHONIOENCODING: utf-8
+          PYTHONUNBUFFERED: "1"
+        run: python custom_fetch.py
+
+      - name: 提交补充源产物
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tvbox/ list.txt custom_auto_state.json
+          if git diff --cached --quiet; then
+            echo "无变更，跳过提交"
+          else
+            git commit -m "chore(custom): 更新我的补充源 $(TZ='CST-8' date +%Y-%m-%d)"
+            for i in 1 2 3; do
+              git pull --rebase --autostash && git push && exit 0
+              sleep 5
+            done
+            exit 1
+          fi
