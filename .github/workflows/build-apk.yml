@@ -1,0 +1,65 @@
+name: 打包发布我的TV源库APK
+
+on:
+  workflow_dispatch:
+    inputs:
+      version_name:
+        description: '版本号（如 1.0.6；留空则自动在现有补丁号基础上 +1）'
+        required: false
+        default: ''
+      notes:
+        description: '更新说明（写入 version.json 的 notes 与 Release 说明）'
+        required: false
+        default: ''
+  push:
+    branches:
+      - main
+    paths:
+      - 'android-src/**'
+      - 'android-build/**'
+
+# 与仓库其他写仓库的工作流共用互斥锁，防止并发 push 冲突
+concurrency:
+  group: tvbox-repo-write
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: 拉取仓库
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.BUILD_PAT }}
+          fetch-depth: 0
+
+      - name: 配置 JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: 自动打包、签名并发布 Release
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+          BUILD_PAT: ${{ secrets.BUILD_PAT }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          INPUT_VERSION_NAME: ${{ github.event.inputs.version_name }}
+          INPUT_NOTES: ${{ github.event.inputs.notes }}
+        run: python3 android-build/release_pipeline.py
+
+      - name: 清理临时目录（确认密钥绝不残留工作区）
+        if: always()
+        run: |
+          git status --short
+          if git ls-files | grep -iE '\.jks$|\.keystore$'; then
+            echo "错误：检测到密钥文件进入仓库跟踪列表！"
+            exit 1
+          fi
