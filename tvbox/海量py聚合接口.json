@@ -25,7 +25,7 @@
       "key": "py_shortfilm",
       "name": "短剧[py]",
       "type": 3,
-      "api": "https://clun.top/py/shortfilm.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/shortfilm.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -43,7 +43,7 @@
       "key": "py_maple",
       "name": "枫叶[py]",
       "type": 3,
-      "api": "https://clun.top/py/maple.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/maple.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -52,7 +52,7 @@
       "key": "py_juzong",
       "name": "剧踪[py]",
       "type": 3,
-      "api": "https://clun.top/py/juzong.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/juzong.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -61,7 +61,7 @@
       "key": "py_hongguo",
       "name": "红果[py]",
       "type": 3,
-      "api": "https://clun.top/py/hongguo.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/hongguo.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -79,7 +79,7 @@
       "key": "py_pianku4k",
       "name": "片库[py]",
       "type": 3,
-      "api": "https://clun.top/py/pianku4k.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/pianku4k.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -88,7 +88,7 @@
       "key": "py_huavod",
       "name": "华视[py]",
       "type": 3,
-      "api": "https://clun.top/py/huavod.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/huavod.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -106,7 +106,7 @@
       "key": "py_8kvod",
       "name": "酷客[py]",
       "type": 3,
-      "api": "https://clun.top/py/8kvod.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/8kvod.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -124,7 +124,7 @@
       "key": "py_ppnix",
       "name": "PPnix[py]",
       "type": 3,
-      "api": "https://clun.top/py/ppnix.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/ppnix.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -133,7 +133,7 @@
       "key": "py_libvio",
       "name": "LIBVIO[py]",
       "type": 3,
-      "api": "https://clun.top/py/libvio.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/libvio.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -142,7 +142,7 @@
       "key": "py_wbbb",
       "name": "歪比巴卜[py]",
       "type": 3,
-      "api": "https://clun.top/py/wbbb.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/wbbb.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -151,7 +151,7 @@
       "key": "py_kkys",
       "name": "可可追剧[py]",
       "type": 3,
-      "api": "https://clun.top/py/kkys.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/kkys.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -160,7 +160,7 @@
       "key": "py_bubuzhuiju",
       "name": "布布追剧[py]",
       "type": 3,
-      "api": "https://clun.top/py/bubuzhuiju.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/bubuzhuiju.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -169,14 +169,14 @@
       "key": "py_dsystv",
       "name": "袋鼠影视[py]",
       "type": 3,
-      "api": "https://clun.top/py/dsystv.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/dsystv.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
       "key": "py_ysttv",
-      "name": "[192ms|https://clun.top/fun.json] 成人短剧[py]",
+      "name": "[342ms|https://clun.top/fun.json] 成人短剧[py]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/25175/tvyuan/master/py/ysttv.py",
       "searchable": 1,
@@ -196,7 +196,7 @@
       "key": "py_shanzha",
       "name": "山楂影视[py]",
       "type": 3,
-      "api": "https://clun.top/py/shanzha.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/shanzha.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -205,7 +205,7 @@
       "key": "py_qiyoudy",
       "name": "奇优影视[py]",
       "type": 3,
-      "api": "https://clun.top/py/qiyoudy.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/qiyoudy.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -223,7 +223,7 @@
       "key": "py_yangguang",
       "name": "阳光影视[py]",
       "type": 3,
-      "api": "https://clun.top/py/yangguang.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/yangguang.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -232,7 +232,7 @@
       "key": "py_saohuo",
       "name": "骚火影视[py]",
       "type": 3,
-      "api": "https://clun.top/py/saohuo.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/saohuo.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -241,7 +241,7 @@
       "key": "py_duoduo",
       "name": "多多影视[py]",
       "type": 3,
-      "api": "https://clun.top/py/duoduo.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/duoduo.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -250,7 +250,7 @@
       "key": "py_oule",
       "name": "欧乐影院[py]",
       "type": 3,
-      "api": "https://clun.top/py/oule.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/oule.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -268,7 +268,7 @@
       "key": "py_fqdm",
       "name": "番茄动漫[py]",
       "type": 3,
-      "api": "https://clun.top/py/fqdm.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/fqdm.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -277,7 +277,7 @@
       "key": "py_高清电影",
       "name": "高清电影[py]",
       "type": 3,
-      "api": "https://clun.top/py/高清电影.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/高清电影.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -286,7 +286,7 @@
       "key": "py_金牌影院",
       "name": "金牌影院[py]",
       "type": 3,
-      "api": "https://clun.top/py/goldmedal.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/goldmedal.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -295,7 +295,7 @@
       "key": "py_奇优动漫",
       "name": "奇优动漫[py]",
       "type": 3,
-      "api": "https://clun.top/py/奇优动漫.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/奇优动漫.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -304,7 +304,7 @@
       "key": "py_粤漫动漫",
       "name": "粤漫动漫[py]",
       "type": 3,
-      "api": "https://clun.top/py/粤漫.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/粤漫.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -322,7 +322,7 @@
       "key": "py_aigua",
       "name": "爱瓜TV[py]",
       "type": 3,
-      "api": "https://clun.top/py/aigua.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/aigua.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -331,7 +331,7 @@
       "key": "py_guowaiju",
       "name": "国外剧情[py]",
       "type": 3,
-      "api": "https://clun.top/py/guowaiju.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/guowaiju.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -340,7 +340,7 @@
       "key": "py_偷乐",
       "name": "偷乐短剧[py]",
       "type": 3,
-      "api": "https://clun.top/py/偷乐短剧.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/偷乐短剧.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -349,7 +349,7 @@
       "key": "py_嗨皮",
       "name": "嗨皮影视[py]",
       "type": 3,
-      "api": "https://clun.top/py/嗨皮影视.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/嗨皮影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -358,7 +358,7 @@
       "key": "py_云端",
       "name": "云端影视[py]",
       "type": 3,
-      "api": "https://clun.top/py/云端影视.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/云端影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -367,7 +367,7 @@
       "key": "py_云速",
       "name": "云速影视[py]",
       "type": 3,
-      "api": "https://clun.top/py/云速影视.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/云速影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -376,7 +376,7 @@
       "key": "py_农牧",
       "name": "农牧影视[py]",
       "type": 3,
-      "api": "https://clun.top/py/农民影视.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/农民影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -394,7 +394,7 @@
       "key": "py_4KAV",
       "name": "4KAV[py]",
       "type": 3,
-      "api": "https://clun.top/py/4KAV.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/4KAV.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -403,7 +403,7 @@
       "key": "py_YYMP3",
       "name": "YYMP3[py]",
       "type": 3,
-      "api": "https://clun.top/py/yymp3.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/yymp3.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -412,7 +412,7 @@
       "key": "py_mifun",
       "name": "MiFun｜动漫",
       "type": 3,
-      "api": "https://clun.top/py/mifun.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/mifun.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -421,7 +421,7 @@
       "key": "py_yinhuaone",
       "name": "樱花｜动漫",
       "type": 3,
-      "api": "https://clun.top/py/yinhuaone.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/yinhuaone.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -509,9 +509,9 @@
     },
     {
       "key": "SZ",
-      "name": "山楂影视",
+      "name": "🦋 山楂影视.py(关梯)",
       "type": 3,
-      "api": "https://mpimg.cn/down.php/e02034214f0705bfe1e5f4d936f0925f.py",
+      "api": "https://lytvs.top/py/shanzhayingshi.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -554,9 +554,9 @@
     },
     {
       "key": "看剧AI",
-      "name": "看剧AI",
+      "name": "🦋 看剧AI.py(关梯)",
       "type": 3,
-      "api": "https://mpimg.cn/down.php/f05fb3db58ed6eeb41e2e850f4b09115.py",
+      "api": "https://lytvs.top/py/kanjuAI.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -653,7 +653,7 @@
     },
     {
       "key": "Acfun",
-      "name": "[406ms|直播] Acfun",
+      "name": "💖分享Acfun",
       "type": 3,
       "api": "https://fastlink.cokey.xyz/f/XB4Oik/Acfun.py",
       "searchable": 1,
@@ -662,9 +662,9 @@
     },
     {
       "key": "布布",
-      "name": "🐷布布",
+      "name": "[609ms|直播] 🐷布布",
       "type": 3,
-      "api": "https://meow.668yun.top/api/s/v0Xfu7h1qtUVcXDSvxUvp3gh5BW8E5co/这是布布.py",
+      "api": "https://pan.szfx.top/down.php/ca1d0aee761c0cf8d47d1fddcddb9a30.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -698,7 +698,7 @@
     },
     {
       "key": "jieyingshi",
-      "name": "[406ms|直播] 界影",
+      "name": "界影",
       "type": 3,
       "api": "https://fastlink.cokey.xyz/f/5rMnUd/jieyingshi.py",
       "searchable": 1,
@@ -761,7 +761,7 @@
     },
     {
       "key": "短剧｜聚合",
-      "name": "[406ms|直播] 聚合剧➋",
+      "name": "聚合剧➋",
       "type": 3,
       "api": "http://nn.4688888.xyz/py/短剧聚合.py",
       "searchable": 1,
@@ -770,7 +770,7 @@
     },
     {
       "key": "界影PY",
-      "name": "[406ms|直播] 👖裤佬丨界影丨PY",
+      "name": "👖裤佬丨界影丨PY",
       "type": 3,
       "api": "https://mpimg.cn/down.php/4440a9a56b6d222647a856452eefb21a.py",
       "searchable": 1,
@@ -779,7 +779,7 @@
     },
     {
       "key": "央视PY",
-      "name": "丨央视丨",
+      "name": "央视",
       "type": 3,
       "api": "https://mpimg.cn/down.php/a01436462aacba707ad6b678fe42cfa1.py",
       "searchable": 1,
@@ -788,7 +788,7 @@
     },
     {
       "key": "耐看",
-      "name": "[406ms|直播] 👀耐看┃",
+      "name": "👀耐看┃",
       "type": 3,
       "api": "https://mpimg.cn/down.php/64822fa89d2b95024b3d621b379dc166.py",
       "searchable": 1,
@@ -815,7 +815,7 @@
     },
     {
       "key": "人人影视",
-      "name": "[406ms|直播] ♨️人人｜影视",
+      "name": "[609ms|直播] ♨️人人｜影视",
       "type": 3,
       "api": "https://17264.kstore.space/人人影视.py",
       "searchable": 1,
@@ -824,9 +824,9 @@
     },
     {
       "key": "皮皮虾",
-      "name": "[406ms|直播] ♨️皮虾｜皮皮",
+      "name": "♨️皮虾｜4K",
       "type": 3,
-      "api": "https://pan.szfx.top/down.php/540e0c721a30390c4f5d2d77b8286905.py",
+      "api": "http://gh.llkk.cc/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/ppx.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -842,7 +842,7 @@
     },
     {
       "key": "七猫",
-      "name": "[406ms|直播] 七猫｜短剧",
+      "name": "七猫｜短剧",
       "type": 3,
       "api": "https://mpimg.cn/down.php/fd932d46caef0995cb0b6936f0413946.py",
       "searchable": 1,
@@ -851,9 +851,9 @@
     },
     {
       "key": "qw",
-      "name": "七味",
+      "name": "🦋 七味.py(关梯)",
       "type": 3,
-      "api": "https://pan.vron.cn/down.php/64c724e1188ce33d5e8f04eccbcd455e.py",
+      "api": "https://lytvs.top/py/qiwei.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1177,7 +1177,7 @@
       "key": "py_yangshipin",
       "name": "直播[py]",
       "type": 3,
-      "api": "https://clun.top/py/yangshipin.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/yangshipin.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1204,7 +1204,7 @@
       "key": "py_Asyouwish",
       "name": "如意[py]",
       "type": 3,
-      "api": "https://clun.top/py/ruyishipin.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/ruyishipin.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1213,7 +1213,7 @@
       "key": "py_pufferfish",
       "name": "河豚[py]",
       "type": 3,
-      "api": "https://clun.top/py/pufferfish.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/pufferfish.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1256,7 +1256,7 @@
     },
     {
       "key": "大师兄",
-      "name": "大师兄",
+      "name": "💝分享师兄",
       "type": 3,
       "api": "https://mpimg.cn/down.php/9f46cd2d278e847a096e1543fb81329b.py",
       "searchable": 1,
@@ -1391,7 +1391,7 @@
     },
     {
       "key": "盘库",
-      "name": "盘库",
+      "name": "💝分享盘库",
       "type": 3,
       "api": "https://mpimg.cn/down.php/42c2170121ea4d0ce07e0d3dfc4d09d6.py",
       "searchable": 1,
@@ -1411,7 +1411,7 @@
       "key": "py_Egg",
       "name": "蛋蛋[py]",
       "type": 3,
-      "api": "https://clun.top/py/ddmf.py",
+      "api": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/ddmf.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1508,9 +1508,9 @@
     },
     {
       "key": "聚搜",
-      "name": "🚗聚搜┃影视",
+      "name": "🐢聚搜┃影视",
       "type": 3,
-      "api": "https://play.iptv365.org/小米/api/AppToV5.py",
+      "api": "https://play.iptv365.org/欧歌/api/AppToV5.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1528,7 +1528,7 @@
       "key": "资源管理",
       "name": "资源管理",
       "type": 3,
-      "api": "https://gh-proxy.com/raw.githubusercontent.com/zheng197600/tvbox/main/js/资源管理.py",
+      "api": "https://raw.githubusercontent.com/zheng197600/tvbox/main/js/资源管理.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1537,7 +1537,7 @@
       "key": "喜马拉雅",
       "name": "喜马拉雅",
       "type": 3,
-      "api": "https://gh-proxy.com/raw.githubusercontent.com/zheng197600/tvbox/main/js/喜马拉雅.py",
+      "api": "https://raw.githubusercontent.com/zheng197600/tvbox/main/js/喜马拉雅.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1546,7 +1546,7 @@
       "key": "音乐",
       "name": "音乐",
       "type": 3,
-      "api": "https://gh-proxy.com/raw.githubusercontent.com/zheng197600/tvbox/main/js/音乐.py",
+      "api": "https://raw.githubusercontent.com/zheng197600/tvbox/main/js/音乐.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1555,7 +1555,7 @@
       "key": "电影导航",
       "name": "电影导航",
       "type": 3,
-      "api": "https://gh-proxy.com/raw.githubusercontent.com/zheng197600/tvbox/main/js/电影导航.py",
+      "api": "https://raw.githubusercontent.com/zheng197600/tvbox/main/js/电影导航.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1564,7 +1564,7 @@
       "key": "X影视",
       "name": "X影视",
       "type": 3,
-      "api": "https://gh-proxy.com/raw.githubusercontent.com/zheng197600/tvbox/main/js/X影视.py",
+      "api": "https://raw.githubusercontent.com/zheng197600/tvbox/main/js/X影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1573,7 +1573,7 @@
       "key": "网盘搜索",
       "name": "网盘搜索",
       "type": 3,
-      "api": "https://gh-proxy.com/raw.githubusercontent.com/zheng197600/tvbox/main/js/网盘搜索.py",
+      "api": "https://raw.githubusercontent.com/zheng197600/tvbox/main/js/网盘搜索.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1582,7 +1582,7 @@
       "key": "咸鱼影视",
       "name": "咸鱼影视",
       "type": 3,
-      "api": "https://gh-proxy.com/raw.githubusercontent.com/zheng197600/tvbox/main/js/咸鱼影视.py",
+      "api": "https://raw.githubusercontent.com/zheng197600/tvbox/main/js/咸鱼影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1591,16 +1591,16 @@
       "key": "可可影视",
       "name": "可可影视",
       "type": 3,
-      "api": "https://gh-proxy.com/raw.githubusercontent.com/zheng197600/tvbox/main/js/可可影视.py",
+      "api": "https://raw.githubusercontent.com/zheng197600/tvbox/main/js/可可影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
       "key": "果果短剧",
-      "name": "果果丨短剧合集",
+      "name": "💝分享果果",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tushen6/James/refs/heads/main/py/hgtv.py",
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/果果短剧.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1616,7 +1616,7 @@
     },
     {
       "key": "光鸭社区",
-      "name": "[3094ms|2] 光鸭｜社区搜索",
+      "name": "[8878ms|2] 光鸭｜社区搜索",
       "type": 3,
       "api": "https://raw.githubusercontent.com/25175/tvyuan/master/py/光鸭社区.py",
       "searchable": 1,
@@ -1753,7 +1753,7 @@
       "key": "kkys",
       "name": "可可 • 影视",
       "type": 3,
-      "api": "https://qist.ugigc.dpdns.org/py/kkys.py",
+      "api": "https://fastly.jsdelivr.net/gh/qist/tvbox@master/py/kkys.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1762,7 +1762,7 @@
       "key": "yangguang",
       "name": "阳光 • 影视",
       "type": 3,
-      "api": "https://qist.ugigc.dpdns.org/py/yangguang.py",
+      "api": "https://fastly.jsdelivr.net/gh/qist/tvbox@master/py/yangguang.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1771,7 +1771,7 @@
       "key": "fqdm",
       "name": "番茄 • 动漫",
       "type": 3,
-      "api": "https://qist.ugigc.dpdns.org/py/fqdm.py",
+      "api": "https://fastly.jsdelivr.net/gh/qist/tvbox@master/py/fqdm.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1780,7 +1780,7 @@
       "key": "fantuansjz",
       "name": "饭团 • 影视",
       "type": 3,
-      "api": "https://qist.ugigc.dpdns.org/py/饭团影视.py",
+      "api": "https://fastly.jsdelivr.net/gh/qist/tvbox@master/py/饭团影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1796,7 +1796,7 @@
     },
     {
       "key": "py_porn",
-      "name": "[192ms|https://clun.top/fun.json] 肉视频[py]",
+      "name": "[342ms|https://clun.top/fun.json] 肉视频[py]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/25175/tvyuan/master/js/ss/porn.py",
       "searchable": 1,
@@ -1805,7 +1805,7 @@
     },
     {
       "key": "py_huangguo",
-      "name": "[192ms|https://clun.top/fun.json] 黄果短剧[py]",
+      "name": "[342ms|https://clun.top/fun.json] 黄果短剧[py]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/25175/tvyuan/master/js/ss/huangguo.py",
       "searchable": 1,
@@ -1814,7 +1814,7 @@
     },
     {
       "key": "py_huangdou",
-      "name": "[192ms|https://clun.top/fun.json] 黄豆短剧[py]",
+      "name": "[342ms|https://clun.top/fun.json] 黄豆短剧[py]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/25175/tvyuan/master/js/ss/huangdou.py",
       "searchable": 1,
@@ -1823,7 +1823,7 @@
     },
     {
       "key": "py_lsys111",
-      "name": "[192ms|https://clun.top/fun.json] 恋丝影视[py]",
+      "name": "[342ms|https://clun.top/fun.json] 恋丝影视[py]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/25175/tvyuan/master/js/ss/lsys111.py",
       "searchable": 1,
@@ -1832,7 +1832,7 @@
     },
     {
       "key": "py_rolizxwnoble",
-      "name": "[192ms|https://clun.top/fun.json] 乱伦仓库[py]",
+      "name": "[342ms|https://clun.top/fun.json] 乱伦仓库[py]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/25175/tvyuan/master/js/ss/rolizxwnoble.py",
       "searchable": 1,
@@ -1841,7 +1841,7 @@
     },
     {
       "key": "py_shaofu36",
-      "name": "[192ms|https://clun.top/fun.json] 少妇喝了[py]",
+      "name": "[342ms|https://clun.top/fun.json] 少妇喝了[py]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/25175/tvyuan/master/js/ss/shaofu36.py",
       "searchable": 1,
@@ -1850,7 +1850,7 @@
     },
     {
       "key": "py_xx01",
-      "name": "[192ms|https://clun.top/fun.json] 猎奇影视[py]",
+      "name": "[342ms|https://clun.top/fun.json] 猎奇影视[py]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/25175/tvyuan/master/js/ss/xx01.py",
       "searchable": 1,
@@ -1859,7 +1859,7 @@
     },
     {
       "key": "py_ybhz51",
-      "name": "[192ms|https://clun.top/fun.json] 玉蚌含珠[py]",
+      "name": "[342ms|https://clun.top/fun.json] 玉蚌含珠[py]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/25175/tvyuan/master/js/ss/ybhz51.py",
       "searchable": 1,
@@ -1868,7 +1868,7 @@
     },
     {
       "key": "py_花都",
-      "name": "[192ms|https://clun.top/fun.json] 花都影院[py]",
+      "name": "[342ms|https://clun.top/fun.json] 花都影院[py]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/25175/tvyuan/master/js/ss/花都影院.py",
       "searchable": 1,
@@ -1877,7 +1877,7 @@
     },
     {
       "key": "py_redtube",
-      "name": "[192ms|https://clun.top/fun.json] RedTube[py]",
+      "name": "[342ms|https://clun.top/fun.json] RedTube[py]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/25175/tvyuan/master/js/ss/redtube.py",
       "searchable": 1,
@@ -1886,7 +1886,7 @@
     },
     {
       "key": "py_Youavhub",
-      "name": "[192ms|https://clun.top/fun.json] Youavhub[py]",
+      "name": "[342ms|https://clun.top/fun.json] Youavhub[py]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/25175/tvyuan/master/js/ss/youav.py",
       "searchable": 1,
@@ -1895,7 +1895,7 @@
     },
     {
       "key": "py_owoav",
-      "name": "[192ms|https://clun.top/fun.json] owoav[py]",
+      "name": "[342ms|https://clun.top/fun.json] owoav[py]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/25175/tvyuan/master/js/ss/owoav.py",
       "searchable": 1,
@@ -1904,7 +1904,7 @@
     },
     {
       "key": "py_91porn",
-      "name": "[192ms|https://clun.top/fun.json] 91porn[py]",
+      "name": "[342ms|https://clun.top/fun.json] 91porn[py]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/25175/tvyuan/master/js/ss/91porn.py",
       "searchable": 1,
@@ -1913,7 +1913,7 @@
     },
     {
       "key": "py_xigua",
-      "name": "[192ms|https://clun.top/fun.json] 51吃瓜[py]",
+      "name": "[342ms|https://clun.top/fun.json] 51吃瓜[py]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/25175/tvyuan/master/js/ss/xigua51.py",
       "searchable": 1,
@@ -1922,7 +1922,7 @@
     },
     {
       "key": "py_51短剧",
-      "name": "[192ms|https://clun.top/fun.json] 51短剧[py]",
+      "name": "[342ms|https://clun.top/fun.json] 51短剧[py]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/25175/tvyuan/master/js/ss/51短剧.py",
       "searchable": 1,
@@ -1931,7 +1931,7 @@
     },
     {
       "key": "女优色库",
-      "name": "[192ms|https://clun.top/fun.json] 女优色库[py]",
+      "name": "[342ms|https://clun.top/fun.json] 女优色库[py]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/25175/tvyuan/master/js/ss/女优色库.py",
       "searchable": 1,
@@ -1940,7 +1940,7 @@
     },
     {
       "key": "py_jable",
-      "name": "[192ms|https://clun.top/fun.json] jable[py]",
+      "name": "[342ms|https://clun.top/fun.json] jable[py]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/25175/tvyuan/master/py/jable.py",
       "searchable": 1,
@@ -1949,7 +1949,7 @@
     },
     {
       "key": "py_七区",
-      "name": "[192ms|https://clun.top/fun.json] 七区[py]",
+      "name": "[342ms|https://clun.top/fun.json] 七区[py]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/25175/tvyuan/master/py/district.py",
       "searchable": 1,
@@ -1958,7 +1958,7 @@
     },
     {
       "key": "py_javdb",
-      "name": "[192ms|https://clun.top/fun.json] javdb[py]",
+      "name": "[342ms|https://clun.top/fun.json] javdb[py]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/25175/tvyuan/master/js/ss/javdb.py",
       "searchable": 1,
@@ -1967,7 +1967,7 @@
     },
     {
       "key": "py_18",
-      "name": "[192ms|https://clun.top/fun.json] 🔞 | 快递",
+      "name": "[342ms|https://clun.top/fun.json] 🔞 | 快递",
       "type": 3,
       "api": "https://raw.githubusercontent.com/25175/tvyuan/master/py/18.py",
       "searchable": 1,
@@ -1976,7 +1976,7 @@
     },
     {
       "key": "py_ 小黄书",
-      "name": "[192ms|https://clun.top/fun.json] 小黄书[py]",
+      "name": "[342ms|https://clun.top/fun.json] 小黄书[py]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/25175/tvyuan/master/js/ss/小黄书.py",
       "searchable": 1,
@@ -1985,7 +1985,7 @@
     },
     {
       "key": "lav",
-      "name": "[192ms|https://clun.top/fun.json] lav",
+      "name": "[342ms|https://clun.top/fun.json] lav",
       "type": 3,
       "api": "https://raw.githubusercontent.com/fish2018/lib/main/py/py_lav.py",
       "searchable": 1,
@@ -1994,7 +1994,7 @@
     },
     {
       "key": "xhm",
-      "name": "[192ms|https://clun.top/fun.json] xhm",
+      "name": "[342ms|https://clun.top/fun.json] xhm",
       "type": 3,
       "api": "https://raw.githubusercontent.com/fish2018/lib/main/py/py_Xhm.py",
       "searchable": 1,
@@ -2003,7 +2003,7 @@
     },
     {
       "key": "pornhub",
-      "name": "[192ms|https://clun.top/fun.json] py_Phb",
+      "name": "[342ms|https://clun.top/fun.json] py_Phb",
       "type": 3,
       "api": "https://raw.githubusercontent.com/fish2018/lib/main/py/py_Phb.py",
       "searchable": 1,
@@ -2012,7 +2012,7 @@
     },
     {
       "key": "推特",
-      "name": "[192ms|https://clun.top/fun.json] 推特",
+      "name": "[342ms|https://clun.top/fun.json] 推特",
       "type": 3,
       "api": "https://raw.githubusercontent.com/fish2018/lib/main/py/py_推特.py",
       "searchable": 1,
@@ -2021,7 +2021,7 @@
     },
     {
       "key": "Hanime",
-      "name": "[192ms|https://clun.top/fun.json] Hanime[py]",
+      "name": "[342ms|https://clun.top/fun.json] Hanime[py]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/25175/tvyuan/master/py/Hanime.py",
       "searchable": 1,
@@ -2030,63 +2030,63 @@
     },
     {
       "key": "808yr",
-      "name": "[223ms|5] 808影院",
+      "name": "🦋 808影院.py(关梯)",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/25175/tvyuan/master/py/808影院.py",
+      "api": "https://lytvs.top/py/808yingyuan.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
       "key": "gqc",
-      "name": "[223ms|5] 共青春影院",
+      "name": "🦋 共青春影院.py(关梯)",
       "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/py/共青春影院.py",
+      "api": "https://lytvs.top/py/gongqingchunyingyuan.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
       "key": "zzvm",
-      "name": "[223ms|5] 枝枝影视",
+      "name": "🦋 枝枝影视.py(关梯)",
       "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/py/枝枝影视.py",
+      "api": "https://lytvs.top/py/zhizhiyingshi.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
       "key": "knvm",
-      "name": "[223ms|5] 柯南影视",
+      "name": "🦋 柯南影视.py(关梯)",
       "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/py/柯南影视.py",
+      "api": "https://lytvs.top/py/kenanyingshi.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
       "key": "teys",
-      "name": "[223ms|5] 太乙影视",
+      "name": "🦋 太乙影视.py(关梯)",
       "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/py/太乙影视.py",
+      "api": "https://lytvs.top/py/taiyiyingshi.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
       "key": "wkvm",
-      "name": "[223ms|5] 悟空影视",
+      "name": "🦋 悟空影视.py(关梯)",
       "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/py/悟空影视.py",
+      "api": "https://lytvs.top/py/wukongyingshi.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
       "key": "xmvm",
-      "name": "[223ms|5] 神马影视",
+      "name": "🦋 神马影视.py(关梯)",
       "type": 3,
-      "api": "https://ghfast.top/https://raw.githubusercontent.com/FGBLH/HKL/refs/heads/main/py/神马影视.py",
+      "api": "https://lytvs.top/py/shenmayingshi.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -2102,7 +2102,7 @@
     },
     {
       "key": "爱看剧",
-      "name": "[406ms|直播] 还行吧",
+      "name": "[609ms|直播] 还行吧",
       "type": 3,
       "api": "https://pan.szfx.top/down.php/56ac2028f2dd8336dccad017927cbef1.py",
       "searchable": 1,
@@ -2111,7 +2111,7 @@
     },
     {
       "key": "雷子",
-      "name": "[406ms|直播] ️​雷子",
+      "name": "[609ms|直播] ️​雷子",
       "type": 3,
       "api": "https://pan.29o.cn/down.php/2897f8eeef055ff1cde206111571d8fd.py",
       "searchable": 1,
@@ -2120,7 +2120,7 @@
     },
     {
       "key": "裤佬央视PY",
-      "name": "[406ms|直播] 👖裤佬丨央视丨PY",
+      "name": "[609ms|直播] 👖裤佬丨央视丨PY",
       "type": 3,
       "api": "https://mpimg.cn/down.php/2dfd46b7b542f1f4ac34e0af4ec5549b.py",
       "searchable": 1,
@@ -2129,7 +2129,7 @@
     },
     {
       "key": "裤佬七星短剧",
-      "name": "[406ms|直播] 👖裤佬丨七星丨短剧",
+      "name": "七星丨短剧",
       "type": 3,
       "api": "https://mpimg.cn/down.php/48e9d346cdf6da376c53136693bec95a.py",
       "searchable": 1,
@@ -3194,6 +3194,1590 @@
       "name": "咖啡体育直播",
       "type": 3,
       "api": "https://gitee.com/kevin0973/lc/raw/master/lib/咖啡直播.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "豆瓣py",
+      "name": "💌┃影视导航[py]",
+      "type": 3,
+      "api": "http://ficfac.com/tv/py/douban.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "红豆短剧",
+      "name": "红豆短剧",
+      "type": 3,
+      "api": "http://ficfac.com/tv/py/红豆短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "裤佬爱剧PY",
+      "name": "DG秒播",
+      "type": 3,
+      "api": "http://ficfac.com/tv/py/ppx.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "瓜子py",
+      "name": "瓜子秒播",
+      "type": 3,
+      "api": "http://ficfac.com/tv/py/瓜子.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "袋鼠影视",
+      "name": "🦋 袋鼠影视.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/daishuyingshi.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "猎手影视",
+      "name": "猎手┃影视",
+      "type": 3,
+      "api": "https://ygbh.site/max/py/猎手影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "云云",
+      "name": "云云",
+      "type": 3,
+      "api": "http://ficfac.com/tv/py/云云.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "4KVM",
+      "name": "4KVM",
+      "type": 3,
+      "api": "http://ficfac.com/tv/py/4KVM.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "麦田影院",
+      "name": "麦田影院",
+      "type": 3,
+      "api": "http://ficfac.com/tv/py/麦田影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "欣欣影视",
+      "name": "欣欣影视",
+      "type": 3,
+      "api": "http://ficfac.com/tv/py/欣欣影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "八戒影视",
+      "name": "🦋 八戒影视.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/bajieyingshi.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "骚火影视",
+      "name": "骚火影视",
+      "type": 3,
+      "api": "http://ficfac.com/tv/py/骚火影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "哇哇",
+      "name": "哇哇",
+      "type": 3,
+      "api": "http://ficfac.com/tv/py/哇哇.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "测试v4",
+      "name": "测试V4",
+      "type": 3,
+      "api": "https://mpimg.cn/down.php/9a74bfc73bb24b1582d75d4fc1af6bee.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "19005",
+      "name": "小草||野草口令|CF6F",
+      "type": 3,
+      "api": "http://ficfac.com/tv/py/1905.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "TangDou_Spider",
+      "name": "💝分享糖豆",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/分享者糖豆.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "小苹果.py",
+      "name": "💝分享苹果",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/main/PY/分享者小苹果.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "mqxhtv",
+      "name": "💝分享星河",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/幕启星河.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "zy4ktv",
+      "name": "💝分享追忆",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/分享追忆.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "fktv",
+      "name": "💝分享凡客",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/凡客.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "K看客",
+      "name": "💝分享看客",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/分享看客.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "聚会.py",
+      "name": "💝分享多源",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/4K多源.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "sz4k",
+      "name": "💝分享米诺",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/山楂.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "gg4k",
+      "name": "💝分享咕咕",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/咕噜噜.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "pomoys",
+      "name": "💝分享pomo",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/pomo修复v2.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "555ys",
+      "name": "💝分享三无",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/555电影网.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "hT.py",
+      "name": "💝分享河豚",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/河豚.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "ky4K",
+      "name": "💝分享酷影",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/酷影聚.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "ay4K",
+      "name": "💝分享爱影",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/分享爱影.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "kk4K",
+      "name": "💝分享大咖",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/分享咖咖.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "kjai4K",
+      "name": "💝分享看AI",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/看剧ai1.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "hj4K",
+      "name": "💝分享华界",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/华视界.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "mk4K",
+      "name": "💝分享秒看",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/MiaoKan4K.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "qkyy",
+      "name": "💝分享全看",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/分享者全看.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "华视影视.py",
+      "name": "💝分享华视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/华视影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "大米星球.py",
+      "name": "💝分享大米",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/大米星球.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "db_agent",
+      "name": "💝分享豆播",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/豆播AI.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "分享多多.py",
+      "name": "💝分享多多",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/dd.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "大马猴",
+      "name": "🦋 大马猴.py(关梯)",
+      "type": 3,
+      "api": "https://lytvs.top/py/damahou.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "分享半日",
+      "name": "💝分享半日",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/app99.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "快映fox",
+      "name": "💝分享快映",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/Appfox.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "小鸡看看",
+      "name": "💝分享看看",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/小鸡看看.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "kky_py",
+      "name": "💝分享看鸭",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/看看鸭.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "小蜜蜂",
+      "name": "💝分享蜜蜂",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/小蜜蜂.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "sf_py",
+      "name": "💝分享珊瑚",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/珊瑚影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_极速",
+      "name": "💖分享极速",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/极速追剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "追剧达人",
+      "name": "💝分享达人",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/追剧达人.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "厂长影视",
+      "name": "🦋 厂长影视.py(关梯)",
+      "type": 3,
+      "api": "https://lytvs.top/py/changzhangyingshi.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "壹影.py",
+      "name": "💝分享壹影",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/壹影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "剧迷TV[APP]",
+      "name": "💝分享剧迷",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/看客TV.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_灵虎_APP",
+      "name": "💝分享灵虎",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/getapp3.4.6.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "茉莉Get",
+      "name": "💝分享茉莉",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/py/getapp3.4.6.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "独播库_async",
+      "name": "💝分享独播",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/py/独播库.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "看客联盟[skapp]",
+      "name": "💝分享联盟",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/skapp.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "xg_py",
+      "name": "💝分享西瓜",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/南瓜影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cy_xsx",
+      "name": "💝分享视讯",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/分享者新视讯.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "美剧侠.py",
+      "name": "💝分享美剧",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/美剧侠.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "山有木兮",
+      "name": "💝分享木兮",
+      "type": 3,
+      "api": "https://fastlink.cokey.xyz/f/p6rZcj/山有木兮.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nn",
+      "name": "💝分享牛牛",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/分享者牛牛.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "电影侠.py",
+      "name": "💝分享影侠",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/电影侠.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "lX.py",
+      "name": "💝分享洛雪",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/落雪.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "分享者影巢.py",
+      "name": "💝分享影巢",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/分享者影巢.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "jy.py",
+      "name": "💝分享界影",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/界影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "开端影视",
+      "name": "💝分享开端",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/开端影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "白洋影院",
+      "name": "💝分享白洋",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/白洋影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "枫叶,影院",
+      "name": "💝分享红叶",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/main/PY/枫叶影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "腾爱优b站.js",
+      "name": "💝分享AYTM",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/腾爱优芒B.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "一起影视",
+      "name": "💝分享一起",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/一起看.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "VS影院",
+      "name": "💝分享影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/VS影院.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "菠菜_py",
+      "name": "💝分享菠菜",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/菠菜园.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_fk",
+      "name": "💝分享飞快",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/PY/飞快[推].py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "爱奇艺",
+      "name": "💝分享奇艺",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/maoystv/6/main/PY/爱奇艺.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "YK",
+      "name": "🦋 优酷视频.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/youkushipin.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "txvm",
+      "name": "🦋 腾讯视频.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/tengxunshipin.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "MGtv",
+      "name": "🦋 芒果TV.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/mangguoTV.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "推特APP",
+      "name": "✨Aries|推特APP✨",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/yigedashu/xwck/main/lib/apiv323推特APP.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "好色™ Tv",
+      "name": "✨Aries|好色™ Tv.py✨",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/yigedashu/xwck/main/lib/apiv1125好色™ Tv.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "lavAPP.py",
+      "name": "lavAPP.py",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/yigedashu/xwck/main/lib/apiv1535lavAPP.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "Phb.py",
+      "name": "Phb.py",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/yigedashu/xwck/main/lib/apiv1561Phb.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "DSYS",
+      "name": "DSYS.py",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/yigedashu/xwck/main/lib/apiv1587DSYS.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "51吸瓜动态版.py",
+      "name": "51吸瓜动态版.py",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/yigedashu/xwck/main/lib/apiv161351吸瓜动态版.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "Xvideos.py",
+      "name": "Xvideos.py",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/yigedashu/xwck/main/lib/apiv1665Xvideos.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "Xhamster.py",
+      "name": "Xhamster.py",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/yigedashu/xwck/main/lib/apiv1691Xhamster.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "4Kpy",
+      "name": "数逼毛",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/yigedashu/xwck/main/lib/apiv17174k.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "黑料",
+      "name": "黑料",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/yigedashu/xwck/main/lib/apiv1743黑料.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "九个区.py",
+      "name": "九个区.py",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/yigedashu/xwck/main/lib/apiv1769九个区.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "香蕉",
+      "name": "香蕉.py",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/yigedashu/xwck/main/lib/apiv1795香蕉.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "小红薯APP.py",
+      "name": "小红薯APP.py",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/yigedashu/xwck/main/lib/apiv1821小红薯APP.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "推特APP.py",
+      "name": "推特APP.py",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/yigedashu/xwck/main/lib/apiv1847推特APP.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_蓝莓短剧",
+      "name": "✨蓝新公众号【盒子迷MAX】",
+      "type": 3,
+      "api": "https://cnb.cool/fish2018/duanju/-/git/raw/main/py/py_蓝莓短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_偷乐短剧",
+      "name": "✨偷乐短剧✨",
+      "type": 3,
+      "api": "https://cnb.cool/fish2018/duanju/-/git/raw/main/py/py_偷乐短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_甜圈短剧",
+      "name": "✨甜圈短剧✨",
+      "type": 3,
+      "api": "https://cnb.cool/fish2018/duanju/-/git/raw/main/py/py_甜圈短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "jieys",
+      "name": "界影视",
+      "type": 3,
+      "api": "https://raw.bgithub.xyz/MingHoChen/tvbox_cluntop/refs/heads/main/py/py_jieyingshi.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "偷乐短剧",
+      "name": "偷乐┃短剧",
+      "type": 3,
+      "api": "https://ygbh.site/max/py/偷乐短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "美帕影视",
+      "name": "美帕┃影视",
+      "type": 3,
+      "api": "https://ygbh.site/max/py/美帕影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "凯少爷3k极光",
+      "name": "凯少爷3k极光",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/gta6664/gta6664/main/瓜子影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "JP",
+      "name": "🦋 金牌APP.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/jinpaiAPP.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "xhvm",
+      "name": "🦋 骚火影视.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/saohuoyingshi.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "dsys",
+      "name": "🦋 毒舌影视.py(关梯)",
+      "type": 3,
+      "api": "https://lytvs.top/py/dusheyingshi.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "韩剧巴士",
+      "name": "🦋 韩剧巴士.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/hanjubashi.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_油管",
+      "name": "🦋 YOUTUBE.py",
+      "type": 3,
+      "api": "https://cnb.cool/fish2035/xs/-/git/raw/main/py/ytb1_m8.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "腾爱优芒B",
+      "name": "🦋 腾爱优芒B.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/tengaiyoumangB.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "youtube",
+      "name": "🦋 油管,py",
+      "type": 3,
+      "api": "https://lytvs.top/py/youguan.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "泡泡影院",
+      "name": "🦋 泡泡影院.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/paopaoyingyuan.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "楓林網",
+      "name": "🦋 楓林網.py(关梯)",
+      "type": 3,
+      "api": "https://lytvs.top/py/fenglinwang.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "30剧集网",
+      "name": "🦋 30剧集网.py(关梯)",
+      "type": 3,
+      "api": "https://lytvs.top/py/30jujiwang.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "宅男影视",
+      "name": "🦋 宅男影视.py(关梯)",
+      "type": 3,
+      "api": "https://lytvs.top/py/zhainanyingshi.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "追影",
+      "name": "🦋 追影.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/zhuiying.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "网飞TV",
+      "name": "🦋 网飞TV.py(关梯)",
+      "type": 3,
+      "api": "https://lytvs.top/py/wangfeiTV.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "FreeOK",
+      "name": "🦋 FreeOK.py(关梯)",
+      "type": 3,
+      "api": "https://lytvs.top/py/FreeOK.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "奈非工厂",
+      "name": "🦋 奈非工厂.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/naifeigongchang.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "视觉影院",
+      "name": "🦋 视觉影院.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/shijueyingyuan.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "蝶卡影视",
+      "name": "🦋 蝶卡影视.py(关梯)",
+      "type": 3,
+      "api": "https://lytvs.top/py/diekayingshi.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cbh",
+      "name": "🦋 茶杯狐.py(关梯)",
+      "type": 3,
+      "api": "https://lytvs.top/py/chabeihu.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "ppx",
+      "name": "🦋 皮皮虾.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/pipixia.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "ddvm",
+      "name": "🦋 嘀嗒影视.py(关梯)",
+      "type": 3,
+      "api": "https://lytvs.top/py/didayingshi.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "枫叶影院",
+      "name": "🦋 枫叶影院.py(关梯)",
+      "type": 3,
+      "api": "https://lytvs.top/py/fengyeyingyuan.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "qlys",
+      "name": "🦋 麒麟影视.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/qilinyingshi.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "qdvm",
+      "name": "🦋 奇点影视.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/qidianyingshi.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "bbzj",
+      "name": "🦋 布布追剧.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/bubuzhuiju.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "hxq",
+      "name": "🦋 韩小圈.py(关梯)",
+      "type": 3,
+      "api": "https://lytvs.top/py/hanxiaoquan.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "美剧天堂",
+      "name": "🦋 美剧天堂.py(关梯)",
+      "type": 3,
+      "api": "https://lytvs.top/py/meijutiantang.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "ww",
+      "name": "🦋 哇哇APP.py(关梯)",
+      "type": 3,
+      "api": "https://lytvs.top/py/wawaAPP.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "rb",
+      "name": "🦋 热播APP.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/reboAPP.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nnyy",
+      "name": "🦋 努努影院.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/nunuyingyuan.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "dnyy",
+      "name": "🦋 多瑙影院.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/duonaoyingyuan.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nvm",
+      "name": "🦋 泥视频.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/nishipin.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "QU",
+      "name": "🦋 奇优影院.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/qiyouyingyuan.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "yl",
+      "name": "🦋 永乐视频.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/yongleshipin.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "mtyy",
+      "name": "🦋 麦田影院.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/maitianyingyuan.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "58vy",
+      "name": "🦋 58影视.py(关梯)",
+      "type": 3,
+      "api": "https://lytvs.top/py/58yingshi.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "sdvy",
+      "name": "🦋 兄弟影视.py(关梯)",
+      "type": 3,
+      "api": "https://lytvs.top/py/xiongdiyingshi.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "jgvy",
+      "name": "🦋 追光影视.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/zhuiguangyingshi.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "ikbot",
+      "name": "🦋 爱看机器人.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/aikanjiqiren.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "jok",
+      "name": "🦋 剧OK.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/juOK.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "ayf",
+      "name": "🦋 爱壹帆影视.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/aiyifan.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "MH",
+      "name": "🦋 麻花影视.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/mahuayingshi.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "XH",
+      "name": "🦋 星河影视.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/xingheyingshi.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "guanfeng",
+      "name": "🦋 观风影视.py(关梯)",
+      "type": 3,
+      "api": "https://lytvs.top/py/guanfengyingshi.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "qmvm",
+      "name": "🦋 七猫影视.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/qimaoyingshi.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nmvm",
+      "name": "🦋 农民影视.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/nongminyingshi.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "xc",
+      "name": "🦋 星辰影院.py(关梯)",
+      "type": 3,
+      "api": "https://lytvs.top/py/xingchenyingyuan.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "dttv",
+      "name": "🦋 蛋挞TV.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/dantaTV.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "456dy",
+      "name": "🦋 456电影网.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/456dianyingwang.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "8tdy",
+      "name": "🦋 八天电影.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/batiandianying.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cjjh",
+      "name": "🦋 采集聚合.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/caijijuhe.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "ytb",
+      "name": "🦋 悦听吧.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/yuetingba.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "4KYY",
+      "name": "🦋 4K影院.py",
+      "type": 3,
+      "api": "https://ghfast.top/https://raw.githubusercontent.com/GodLike631/Ly_live/refs/heads/main/datas/4k.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "啊哈DJ网",
+      "name": "🦋 啊哈DJ网.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/%E5%95%8A%E5%93%88DJ%E7%BD%91.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "DJGEM音乐网",
+      "name": "🦋 DJGEM音乐网.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/DJGEM%E9%9F%B3%E4%B9%90%E7%BD%91.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "月之祠",
+      "name": "🦋 月之祠（番剧）.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/%E6%9C%88%E4%B9%8B%E7%A5%A0.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "猫又影视",
+      "name": "🦋 猫又影视.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/%E7%8C%AB%E5%8F%88%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "EcoHub影视",
+      "name": "🦋 EcoHub影视.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/EcoHub影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "枫叶4K",
+      "name": "🦋 枫叶4K.py(关梯)",
+      "type": 3,
+      "api": "https://lytvs.top/py/fengye4K.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "短剧巴士",
+      "name": "🦋 短剧巴士.py(关梯)",
+      "type": 3,
+      "api": "https://lytvs.top/py/duanjubashi.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "悟圣短剧",
+      "name": "🦋 悟圣短剧.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/wushengduanju.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "喜福网",
+      "name": "🦋 喜福短剧.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/xifuduanju.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "smdj",
+      "name": "🦋 星芽短剧.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/xingyaduanju.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "hmjc",
+      "name": "🦋 河马剧场.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/hemajuchang.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "djjh",
+      "name": "🦋 短剧聚合.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/duanjujuhe.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "糯米短剧",
+      "name": "🦋 糯米短剧.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/nuomiduanju.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "MiFun",
+      "name": "🦋 动漫MiFun动漫.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/MiFundongman.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "动漫巴士",
+      "name": "🦋 动漫动漫巴士.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/dongmanbashi.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "青空次元",
+      "name": "🦋 动漫青空次元.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/qingkongciyuan.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "共和国动漫",
+      "name": "🦋 动漫共和国动漫.py(关梯)",
+      "type": 3,
+      "api": "https://lytvs.top/py/gongheguodongman.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "ysxq",
+      "name": "🦋 映像星球.py(关梯)",
+      "type": 3,
+      "api": "https://lytvs.top/py/yingxiangxingqiu.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "sm",
+      "name": "🦋 熊猫直播",
+      "type": 3,
+      "api": "https://lytvs.top/py/xiongmaozhibo.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "blzb",
+      "name": "🦋 哔哩直播.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/bilizhibo.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "jhzb",
+      "name": "🦋 聚合直播.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/juhezhibo.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "youtube2",
+      "name": "🦋 油管直播,py",
+      "type": 3,
+      "api": "https://lytvs.top/py/youguanzhibo.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "275ts",
+      "name": "🦋 275听书.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/275tingshu.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "枫叶音乐",
+      "name": "🦄枫叶｜音乐",
+      "type": 3,
+      "api": "https://xn--fjq53n.xyz/Ting/yinyue/枫叶音乐.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "kwms",
+      "name": "🦋 酷我音乐.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/kuwoyinyue.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "djyy",
+      "name": "🦋 DJ呦呦.py",
+      "type": 3,
+      "api": "https://lytvs.top/py/DJyouyou.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "浪酷",
+      "name": "🌻浪酷🌻",
+      "type": 3,
+      "api": "https://ghfast.top/https://raw.githubusercontent.com/xuge188/TVBOX/main/py/%E6%B5%AA%E9%85%B7.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "网易云音乐1",
+      "name": "🦄网易云1｜音乐",
+      "type": 3,
+      "api": "https://xn--fjq53n.xyz/Ting/yinyue/网易云音乐1.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1

@@ -1,0 +1,10 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="直播4线",直播4线
+
+
+404: Not Found
+CCTV,#genre#
+卫视,#genre#
+山西卫视,http://liveflash.sxrtv.com/live/sxwshd.m3u8?sub_m3u8=true&edge_slice=true
+精品,#genre#
+[session-7b489d84] Repository or file not found
