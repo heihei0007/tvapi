@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.7",
+  "versionCode": 9,
+  "versionName": "1.0.8",
   "url": "https://heihei0007.github.io/tvapi/mytv.apk",
-  "sha256": "f964fabad12ab709fdd640e1fad5ace486684336a0be3540b9397a3f22223c0c",
-  "notes": "1. 云端自动打包发布 v1.0.7（版本号 8，签名与原包一致）；\n2. 可在 GitHub Releases 页下载安装包。"
+  "sha256": "4417eccd6405899d9e8ec1c4040aa08d49eb5df22e9c1cef55cd438d5f4444d3",
+  "notes": "1. 云端自动打包发布 v1.0.8（版本号 9，签名与原包一致）；\n2. 可在 GitHub Releases 页下载安装包。"
 }
