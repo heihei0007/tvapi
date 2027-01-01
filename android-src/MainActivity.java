@@ -23,16 +23,17 @@ import android.widget.TextView;
 
 public class MainActivity extends Activity {
     WebView web;
+    private FrameLayout mFrame;
+    private LinearLayout mRoot;
+    private LinearLayout mBar;
+    private Button mGuideBtn;
+    private boolean mNight;
+    private volatile boolean mPageLoaded;
 
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        try {
-            getWindow().setStatusBarColor(Color.rgb(0xee, 0xf2, 0xf7));
-            if (Build.VERSION.SDK_INT >= 23) {
-                getWindow().getDecorView().setSystemUiVisibility(View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR);
-            }
-            getWindow().setNavigationBarColor(Color.WHITE);
-        } catch (Exception e) {}
+        mPageLoaded = false;
+        applyChromeTheme();
 
         FrameLayout frame = new FrameLayout(this);
         frame.setBackgroundColor(Color.rgb(0xee, 0xf2, 0xf7));
@@ -49,11 +50,15 @@ public class MainActivity extends Activity {
         s.setUseWideViewPort(true);
         s.setBuiltInZoomControls(false);
         s.setMixedContentMode(WebSettings.MIXED_CONTENT_ALWAYS_ALLOW);
+        if (Build.VERSION.SDK_INT >= 29) {
+            try { s.setForceDark(WebSettings.FORCE_DARK_OFF); } catch (Exception e) {}
+        }
         web.setBackgroundColor(Color.rgb(0xee, 0xf2, 0xf7));
         web.setWebViewClient(new WebViewClient() {
             @Override
             public void onPageFinished(WebView view, String url) {
                 super.onPageFinished(view, url);
+                mPageLoaded = true;
                 injectHeaderExtras();
                 view.postDelayed(new Runnable() {
                     public void run() { injectHeaderExtras(); }
@@ -136,6 +141,11 @@ public class MainActivity extends Activity {
             }
         });
 
+        mFrame = frame;
+        mRoot = root;
+        mBar = bar;
+        mGuideBtn = guideBtn;
+        applyChromeTheme();
         setContentView(frame);
         web.loadUrl(Util.REPO);
         web.postDelayed(new Runnable() {
@@ -143,10 +153,57 @@ public class MainActivity extends Activity {
         }, 1500);
     }
 
+    private boolean isNightMode() {
+        try {
+            android.app.UiModeManager um = (android.app.UiModeManager) getSystemService(android.content.Context.UI_MODE_SERVICE);
+            if (um != null && um.getNightMode() == android.app.UiModeManager.MODE_NIGHT_YES) return true;
+        } catch (Exception e) {}
+        int mode = getResources().getConfiguration().uiMode & android.content.res.Configuration.UI_MODE_NIGHT_MASK;
+        return mode == android.content.res.Configuration.UI_MODE_NIGHT_YES;
+    }
+
+    private void applyChromeTheme() {
+        mNight = isNightMode();
+        int bg = mNight ? Color.rgb(0x11, 0x15, 0x1c) : Color.rgb(0xee, 0xf2, 0xf7);
+        int barBg = mNight ? Color.rgb(0x1a, 0x21, 0x2c) : Color.WHITE;
+        try {
+            getWindow().setStatusBarColor(bg);
+            getWindow().setNavigationBarColor(barBg);
+            if (Build.VERSION.SDK_INT >= 23) {
+                getWindow().getDecorView().setSystemUiVisibility(mNight ? 0 : View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR);
+            }
+        } catch (Exception e) {}
+        if (mFrame != null) mFrame.setBackgroundColor(bg);
+        if (mRoot != null) mRoot.setBackgroundColor(bg);
+        if (mBar != null) mBar.setBackgroundColor(barBg);
+        if (web != null) web.setBackgroundColor(bg);
+        if (mGuideBtn != null) {
+            GradientDrawable pill = Util.round(barBg, this, 18);
+            pill.setStroke(Util.dp(this, 1), Color.rgb(0x4a, 0x9e, 0xff));
+            mGuideBtn.setBackground(pill);
+        }
+    }
+
+    @Override
+    public void onConfigurationChanged(android.content.res.Configuration newConfig) {
+        super.onConfigurationChanged(newConfig);
+        applyChromeTheme();
+        if (mPageLoaded) injectHeaderExtras();
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        if (isNightMode() != mNight) {
+            applyChromeTheme();
+            if (mPageLoaded) injectHeaderExtras();
+        }
+    }
+
     private void injectHeaderExtras() {
         final String ver = Updater.localVersionName(this);
         String js = "javascript:(function(){try{"
-            + "document.body.style.paddingTop='6px';document.body.style.background='#eef2f7';"
+            + "document.body.style.paddingTop='6px';window.__tvNativeTheme='" + (mNight ? "dark" : "light") + "';if(window.__tvApplyTheme){window.__tvApplyTheme();}document.body.style.removeProperty('background');"
             + "var hb=document.querySelector('.header-block');"
             + "var h1=hb?hb.querySelector('h1'):null;"
             + "var sp=document.getElementById('header-title');"

@@ -90,7 +90,7 @@ def main():
             "--repo", "heihei0007/tvapi",
             "--target", out(["git", "rev-parse", "HEAD"]),
             "--title", f"我的TV源库 v{vn}",
-            "--notes", f"## 我的TV源库 v{vn}\n\n- versionCode: {vc}\n- versionName: {vn}\n- SHA-256: `{sha}`\n\n{notes}\n",
+            "--notes", f"## 我的TV源库 v{vn}\n\n- versionCode: {vc}\n- versionName: {vn}\n- SHA-256: `{sha}`\n\n{notes}\n\n许可证：GNU GPL-3.0（详见仓库 LICENSE）\n对应完整源码（Corresponding Source）：本 Release 对应 tag `{tag}` 的 Source code (zip/tar.gz) 或仓库 `android-src/`、`android-build/` 目录（https://github.com/heihei0007/tvapi/tree/{tag}）\n",
         ], env=gh_env)
 
     # 2) 提交根目录 mytv.apk 与 version.json 到 main（Pages 原子同步）
