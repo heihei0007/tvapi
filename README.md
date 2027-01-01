@@ -1,3 +1,14 @@
+## 📌 Fork 二次修改与许可证声明（2026-12-31 更新）
+
+> 本段为本仓库二次修改者的显著说明，下方原上游 README 原文完整保留以供参考。
+
+- **上游原项目与许可**：本项目 Fork 自上游开源项目 [`lubin776/tvbox-api-backup`](https://github.com/lubin776/tvbox-api-backup)（接口资源整理署名：误道者），原项目采用 **GNU GPL-3.0** 许可证，完整许可证文本见本仓库根目录 `LICENSE`。
+- **二次修改声明与日期**：本仓库自 **2026-12-31** 起由 `heihei0007` 进行独立二次修改并持续更新，已与上游原版不同。主要修改包括：新增猫源（CatTV `.js.md5`）独立收集与 MD5 校验备份、增加「猫源」选项卡、新增城通订阅源抓取及原始 txt 只保留 3 份的轮转存档、增加 4 条固定纯直播保护、将站点标题与下载入口改为自建的「我的TV源库」、新增 `android-src/` 与 `android-build/` 云端自动打包签名与 Release 发布流程等。具体修改日期与逐次变更内容见本仓库公开 Git 提交记录。
+- **许可证与对应源码（Corresponding Source）声明**：本项目的二次修改版本（含所有修改文件，以及新增的 `android-src/`、`android-build/`、`custom_*.py` 与工作流文件）整体继续按 **GNU GPL-3.0** 许可证发布。本公开仓库即为对应完整源码所在处：当获取/下载本项目的 APK 安装包（`mytv.apk` 或 Releases 内安装包）时，可在本仓库对应版本标签（tag）或 commit 下获取完整的安卓源码目录 `android-src/`、资源文件 `AndroidManifest.xml`/`res/`、构建脚本目录 `android-build/`（含 `build_apk.py`、`SignTool.java`）及 `.github/workflows/build-apk.yml`，或在对应 Release 页直接下载 GitHub 附带的 `Source code` 压缩包。
+- **说明**：原 README 中的上游网站域名、QQ 群与更新日志均为上游原版信息，仅作来源与历史参考；本站实际在线地址为 `https://heihei0007.github.io/tvapi/`，社群与页面展示以本站当前配置为准。
+
+---
+
 # 海量接口搬运备份站
 
 一个基于 GitHub Actions 自动化 + 静态托管的 TVBox 接口搬运备份项目。三套脚本每日定时抓取、解析、聚合各类 TVBox 接口与直播源，产物自动提交回仓库，前端页面实时读取展示，支持一键复制、搜索、多域名备份。
