@@ -264,10 +264,11 @@ def patch_index():
         raise RuntimeError("未找到完整 head 标签，无法修正 favicon")
     _p0 = _head_start + len("<head>")
     _head_inner = h[_p0:_head_end]
-    _clean_inner = _re.sub(r'<link\b[^>]*\brel=["\'][^"\']*icon[^"\']*["\'][^>]*>\s*', '', _head_inner, flags=_re.I)
-    _icon_tags = ('<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">'
-                  '<link rel="shortcut icon" href="favicon.ico">'
-                  '<link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">')
+    _clean_inner = _re.sub(r'<link\b[^>]*\brel=["\'][^"\']*icon[^"\']*["\'][^>]*>', '', _head_inner, flags=_re.I)
+    _icon_tags = ('<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png?v=20270101">'
+                  '<link rel="shortcut icon" href="favicon.ico?v=20270101">'
+                  '<link rel="apple-touch-icon" sizes="180x180" href="icon-180.png?v=20270101">'
+                  '<link rel="apple-touch-icon-precomposed" sizes="180x180" href="apple-touch-icon-precomposed.png?v=20270101">')
     h = h[:_p0] + _icon_tags + _clean_inner + h[_head_end:]
 
 
