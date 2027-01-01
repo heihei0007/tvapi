@@ -251,6 +251,90 @@ def patch_config():
     return changed
 
 
+
+DARK_THEME_STYLE = r"""<style id="tv-dark-theme">
+html.tv-dark { color-scheme: dark; background-color: #11151c !important; }
+html.tv-dark body { background-color: #11151c !important; color: #d5dfeb !important; }
+html.tv-dark .main-card { background: #1a212c !important; border-color: #2b3648 !important; }
+html.tv-dark #modeToggleBtn { background: #1a212c !important; color: #6cb6ff !important; border-color: #3b82f6 !important; }
+html.tv-dark h1, html.tv-dark .api-item-name, html.tv-dark .live-item-name,
+html.tv-dark .online-item-name, html.tv-dark .dl-item-name, html.tv-dark #about-panel h3,
+html.tv-dark .dl-group-title, html.tv-dark .dl-subgroup-title,
+html.tv-dark #about-domains-list .domain-group-name, html.tv-dark .contributor-name,
+html.tv-dark .mail-modal-title, html.tv-dark .mail-address { color: #eef3fa !important; }
+html.tv-dark .subtitle, html.tv-dark .loading, html.tv-dark .page-footer,
+html.tv-dark .online-item-desc, html.tv-dark .dl-item-desc, html.tv-dark .dl-group-desc,
+html.tv-dark .live-info-inline, html.tv-dark .contributor-desc { color: #8fa3b8 !important; }
+html.tv-dark .api-item, html.tv-dark .live-item { border-bottom-color: #2b3648 !important; }
+html.tv-dark .header-divider, html.tv-dark .panel-divider { background: #2b3648 !important; border-color: #2b3648 !important; }
+html.tv-dark .search-box { background: #232c3a !important; border-color: #3a485e !important; color: #eef3fa !important; }
+html.tv-dark .search-box::placeholder { color: #7a8fa3 !important; }
+html.tv-dark .url-line, html.tv-dark .live-url-line, html.tv-dark #about-domains-list .domain-line {
+  background: #232c3a !important; border-color: #334155 !important;
+}
+html.tv-dark .url-tag, html.tv-dark .live-url-tag { background: #263850 !important; color: #7cc2ff !important; }
+html.tv-dark .url-text, html.tv-dark .live-url-text, html.tv-dark #about-domains-list .domain-line .url-text { color: #6cb6ff !important; }
+html.tv-dark .qq-link { color: #6cb6ff !important; }
+html.tv-dark .nav-tab, html.tv-dark .panel-side-btn, html.tv-dark .mail-btn {
+  background: #232c3a !important; color: #6cb6ff !important; border-color: #3b82f6 !important;
+}
+html.tv-dark .mail-btn { color: #d5dfeb !important; border-color: #3a485e !important; }
+html.tv-dark .nav-tab.active, html.tv-dark .panel-side-btn.active,
+html.tv-dark .mail-btn-primary, html.tv-dark .copy-btn, html.tv-dark .dl-item-btn {
+  background: #4a9eff !important; color: #ffffff !important; border-color: #4a9eff !important;
+}
+html.tv-dark .live-top-aggregate .copy-btn { background: rgba(255,255,255,0.92) !important; color: #1a4a7a !important; border-color: transparent !important; }
+html.tv-dark .panel-side-btn.panel-pinned { background: #2b271c !important; color: #f5b94c !important; border-color: #f5a623 !important; }
+html.tv-dark .panel-side-btn.panel-pinned.active { background: linear-gradient(135deg, #f5a623 0%, #e08a00 100%) !important; color: #fff !important; }
+html.tv-dark .online-item, html.tv-dark .tool-chip, html.tv-dark .download-card,
+html.tv-dark #about-domains-list .domain-group-card, html.tv-dark .contributor-card {
+  background: #232c3a !important; border-color: #323e52 !important; color: #d5dfeb !important;
+}
+html.tv-dark .online-item:active, html.tv-dark .tool-chip:active, html.tv-dark .download-card:active { background: #2a3648 !important; border-color: #4a9eff !important; }
+html.tv-dark .online-item-icon, html.tv-dark .dl-item-icon { background: #2b3648 !important; }
+html.tv-dark .tool-chip .tool-icon { background: transparent !important; }
+html.tv-dark #about-panel > div { background: #222b38 !important; border-color: #323e52 !important; }
+html.tv-dark #about-panel > div > div:not(#about-domains-list) { background: #2b3647 !important; border-color: #3b4a61 !important; }
+html.tv-dark #about-panel p, html.tv-dark #about-panel li { color: #c6d2e0 !important; }
+html.tv-dark #about-domains-list, html.tv-dark #about-quick-links { background: transparent !important; }
+html.tv-dark #about-domains-list .domain-group-desc, html.tv-dark .contributor-role { background: #223a5c !important; color: #7cc2ff !important; }
+html.tv-dark .quick-label { color: #9fb0c4 !important; }
+html.tv-dark .badge-new, html.tv-dark .live-badge-new { color: #4ade80 !important; }
+html.tv-dark .badge-old, html.tv-dark .live-badge-old { color: #eab308 !important; }
+html.tv-dark .error-msg { background: #2c1a1d !important; border-color: #5c2b30 !important; color: #ff8a8a !important; }
+html.tv-dark .mail-modal-mask { background: rgba(0, 0, 0, 0.68) !important; }
+html.tv-dark .mail-modal-panel { background: #1e2735 !important; color: #eef3fa !important; box-shadow: 0 18px 50px rgba(0,0,0,0.5) !important; }
+html.tv-dark .mail-address { background: #232c3a !important; border-color: #3b4a61 !important; }
+html.tv-dark [style*="color:#5a6f88"], html.tv-dark [style*="color:#8b9eb0"], html.tv-dark [style*="color:#8fa3b8"] { color: #9fb0c4 !important; }
+html.tv-dark [style*="color:#0b1e33"], html.tv-dark [style*="color:#0a1a2b"] { color: #eef3fa !important; }
+html.tv-dark [style*="background:#f8fafc"] { background: #232c3a !important; border-color: #323e52 !important; }
+</style>"""
+
+DARK_THEME_SCRIPT = r"""<script id="tv-dark-mode-js">
+(function() {
+  var mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+  window.__tvNativeTheme = window.__tvNativeTheme || null;
+  function applyTvTheme() {
+    var dark = (window.__tvNativeTheme !== null)
+      ? (window.__tvNativeTheme === 'dark')
+      : (mq ? mq.matches : false);
+    var el = document.documentElement;
+    if (dark) { el.classList.add('tv-dark'); } else { el.classList.remove('tv-dark'); }
+    try { el.style.colorScheme = dark ? 'dark' : 'light'; } catch (e) {}
+    var tc = document.querySelector('meta[name="theme-color"]');
+    if (tc) tc.setAttribute('content', dark ? '#11151c' : '#2563eb');
+  }
+  window.__tvApplyTheme = applyTvTheme;
+  applyTvTheme();
+  if (mq) {
+    if (mq.addEventListener) mq.addEventListener('change', function() { applyTvTheme(); });
+    else if (mq.addListener) mq.addListener(function() { applyTvTheme(); });
+  }
+  document.addEventListener('DOMContentLoaded', applyTvTheme);
+})();
+</script>"""
+
+
 def patch_index():
     with open(INDEX_PATH, "r", encoding="utf-8") as f:
         h = f.read()
@@ -270,6 +354,17 @@ def patch_index():
                   '<link rel="apple-touch-icon" sizes="180x180" href="icon-180.png?v=20270101">'
                   '<link rel="apple-touch-icon-precomposed" sizes="180x180" href="apple-touch-icon-precomposed.png?v=20270101">')
     h = h[:_p0] + _icon_tags + _clean_inner + h[_head_end:]
+
+    # 跟随系统深浅色主题：清理旧块并统一 color-scheme，支持浅色/深色实时跟随
+    h = _re.sub(r'<meta\b[^>]*\bname=["\']color-scheme["\'][^>]*>', '<meta name="color-scheme" content="light dark">', h, flags=_re.I)
+    if 'name="color-scheme"' not in h:
+        h = h.replace("</head>", '<meta name="color-scheme" content="light dark">\n</head>', 1)
+    h = _re.sub(r'<style[^>]*id=["\']tv-dark-theme["\'][^>]*>[\s\S]*?</style>\s*', '', h, flags=_re.I)
+    h = _re.sub(r'<script[^>]*id=["\']tv-dark-mode-js["\'][^>]*>[\s\S]*?</script>\s*', '', h, flags=_re.I)
+    _dark_head_block = DARK_THEME_STYLE + "\n" + DARK_THEME_SCRIPT + "\n</head>"
+    if h.count("</head>") != 1:
+        raise RuntimeError("head 闭合标签数量异常，无法注入深色主题")
+    h = h.replace("</head>", _dark_head_block, 1)
 
 
     if 'id="mao-panel"' not in h:
