@@ -1,3 +1,7 @@
+王子多情zb固定.txt|20270101|273.0K|http://wangziduoqing.cn/yuan/zb.txt|固定清单|null|
+看电视呗直播.txt|20270101|94.9K|http://8.138.7.223/live.txt|固定清单|null|
+DG直播.txt|20270101|83.1K|http://1.94.31.214/live/live9/dgtv.txt|固定清单|null|
+天空直播.txt|20270101|67.2K|http://west.shaonv.me/tvbox/live.txt|固定清单|null|
 综合直播.php|20270101|41.9K|http://193.123.86.190:14888/TV/iptv.php|124_223_214_31_124|bingcha/1.1 (mianfeifenxiang)|
 百宝箱箱.txt|20270101|569B|https://live.iptv365.org/live.txt|2|null|
 IPV6.txt|20270101|36.6K|https://play.iptv365.org/骚零/lives/IPV6.txt|22|null|
@@ -323,10 +327,6 @@ FMMIPV6.txt|20261103|14.9K|https://m3u.ibert.me/txt/fmml_ipv6.txt|高天流云_X
 尘墨.php|20261231|11.7K|https://52xiaobai.cn/ceshi/zb.php|哈吉米|null|
 电视家丰彩三方会员过期直播将不稳定.txt|20261231|155.1K|http://47.94.35.147:8899/m3u|聚合|null|
 虎牙TV直播.php|20261231|58.5K|https://yg.ygbox.de5.net/huya.php|裤佬多仓|null|
-王子多情zb固定.txt|20261231|273.0K|http://wangziduoqing.cn/yuan/zb.txt|固定清单|null|
-看电视呗直播.txt|20261231|94.9K|http://8.138.7.223/live.txt|固定清单|null|
-DG直播.txt|20261231|102.5K|http://1.94.31.214/live/live9/dgtv.txt|固定清单|null|
-天空直播.txt|20261231|67.2K|http://west.shaonv.me/tvbox/live.txt|固定清单|null|
 Kimentanm.m3u|20261231|21.8K|https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u|clun|null|
 电视直播.txt|20261231|117.5K|http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt|东篱|null|
 Yoursmile.txt|20261231|117.4K|https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/live.txt|南风|okhttp/3.15|
