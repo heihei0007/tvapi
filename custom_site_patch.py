@@ -256,6 +256,21 @@ def patch_index():
         h = f.read()
     orig = h
 
+    # 统一收藏夹 favicon 与苹果触控图标为自建小电视图标，清除上游 vip/jueson.jpg 等旧图标标签
+    import re as _re
+    _head_start = h.find("<head>")
+    _head_end = h.find("</head>")
+    if _head_start == -1 or _head_end == -1 or _head_end < _head_start:
+        raise RuntimeError("未找到完整 head 标签，无法修正 favicon")
+    _p0 = _head_start + len("<head>")
+    _head_inner = h[_p0:_head_end]
+    _clean_inner = _re.sub(r'<link\b[^>]*\brel=["\'][^"\']*icon[^"\']*["\'][^>]*>\s*', '', _head_inner, flags=_re.I)
+    _icon_tags = ('<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">'
+                  '<link rel="shortcut icon" href="favicon.ico">'
+                  '<link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">')
+    h = h[:_p0] + _icon_tags + _clean_inner + h[_head_end:]
+
+
     if 'id="mao-panel"' not in h:
         anchor = '<div class="tab-panel" id="download-panel">'
         if anchor in h:
