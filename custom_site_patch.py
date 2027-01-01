@@ -334,6 +334,15 @@ DARK_THEME_SCRIPT = r"""<script id="tv-dark-mode-js">
 })();
 </script>"""
 
+NO_TAP_RING_STYLE = r"""<style id="tv-no-tap-ring">
+* { -webkit-tap-highlight-color: rgba(0, 0, 0, 0) !important; }
+button, a, input, select, textarea, [tabindex] {
+  outline: none !important;
+  -webkit-focus-ring-color: rgba(0, 0, 0, 0) !important;
+}
+</style>"""
+
+
 
 def patch_index():
     with open(INDEX_PATH, "r", encoding="utf-8") as f:
@@ -361,7 +370,8 @@ def patch_index():
         h = h.replace("</head>", '<meta name="color-scheme" content="light dark">\n</head>', 1)
     h = _re.sub(r'<style[^>]*id=["\']tv-dark-theme["\'][^>]*>[\s\S]*?</style>\s*', '', h, flags=_re.I)
     h = _re.sub(r'<script[^>]*id=["\']tv-dark-mode-js["\'][^>]*>[\s\S]*?</script>\s*', '', h, flags=_re.I)
-    _dark_head_block = DARK_THEME_STYLE + "\n" + DARK_THEME_SCRIPT + "\n</head>"
+    h = _re.sub(r'<style[^>]*id=["\']tv-no-tap-ring["\'][^>]*>[\s\S]*?</style>\s*', '', h, flags=_re.I)
+    _dark_head_block = NO_TAP_RING_STYLE + "\n" + DARK_THEME_STYLE + "\n" + DARK_THEME_SCRIPT + "\n</head>"
     if h.count("</head>") != 1:
         raise RuntimeError("head 闭合标签数量异常，无法注入深色主题")
     h = h.replace("</head>", _dark_head_block, 1)
