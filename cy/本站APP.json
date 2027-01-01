@@ -6,7 +6,7 @@
       "name": "我的TV源库 APP（安卓安装包）",
       "url": "https://heihei0007.github.io/tvapi/mytv.apk",
       "icon": "icon-512.png",
-      "desc": "最新版 APK 安装包（与 Releases 最新版一致）· 点击下载，含测速、推送换源、投屏、猫源"
+      "desc": "GPL-3.0开源·点击下载｜源码：github.com/heihei0007/tvapi"
     }
   ]
 }
