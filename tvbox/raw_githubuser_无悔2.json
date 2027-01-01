@@ -1,0 +1,168 @@
+{
+  "spider": "https://static.1405241.xyz/tn0610.jar;md5;3f80ef8713c6f1a209c183e7afd7a5f9",
+  "wallpaper": "http://www.kf666888.cn/api/tvbox/img",
+  "lives": [
+    {
+      "name": "tvlive",
+      "type": 0,
+      "url": "https://static.1405241.xyz/new.txt",
+      "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://epg.112114.xyz/logo/{name}.png"
+    }
+  ],
+  "sites": [
+    {
+      "key": "豆豆",
+      "name": " 💥仅供测试，自行配置最新线路",
+      "type": 3,
+      "api": "csp_Douban",
+      "searchable": 0
+    },
+    {
+      "key": "drpy_js_榜单荐片",
+      "name": "💞公众号：花生疾风",
+      "type": 3,
+      "api": "csp_Douban",
+      "searchable": 0
+    },
+    {
+      "key": "本地",
+      "name": "💞本地视频",
+      "type": 3,
+      "api": "csp_LocalFile"
+    },
+    {
+      "key": "FirstAid",
+      "name": "💞急救知识 ",
+      "type": 3,
+      "api": "csp_FirstAid",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 3.8
+      }
+    },
+    {
+      "key": "dr_兔小贝",
+      "name": "🙆儿童启蒙",
+      "type": 3,
+      "style": {
+        "type": "rect",
+        "ratio": 1.597
+      },
+      "api": "https://static.1405241.xyz/apiv1231apiv1117apiv491drpy2.min.js",
+      "ext": "https://static.1405241.xyz/兔小贝.js",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "量子",
+      "name": "仅供测试",
+      "jar": "https://static.1405241.xyz/spider.jar",
+      "api": "http://cj.lziapi.com/api.php/provide/vod/",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [
+        "动作片",
+        "战争片",
+        "恐怖片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "剧情片",
+        "国产剧",
+        "香港剧",
+        "韩国剧",
+        "欧美剧",
+        "台湾剧",
+        "日本剧",
+        "海外剧",
+        "泰国剧",
+        "大陆综艺",
+        "港台综艺",
+        "日韩综艺",
+        "欧美综艺",
+        "国产动漫",
+        "欧美动漫",
+        "日韩动漫",
+        "港台动漫"
+      ]
+    },
+    {
+      "key": "搜索",
+      "name": "搜索",
+      "type": 3,
+      "api": "csp_PanSearch",
+      "searchable": 1,
+      "filterable": 0,
+      "changeable": 1,
+      "ext": {
+        "token": "http://127.0.0.1:9978/file/TVBox/token.txt",
+        "danmu": true
+      }
+    },
+    {
+      "key": "push_agenat",
+      "name": "💞源来源网仅供测试勿信广草<",
+      "type": 3,
+      "api": "csp_Push",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "http://127.0.0.1:9978/file/tvboxqq/token.txt"
+    },
+    {
+      "key": "push_ageznat",
+      "name": "💕禁未满18岁测试，请24小时删除<",
+      "type": 3,
+      "api": "csp_Push",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "http://127.0.0.1:9978/file/tvboxqq/token.txt"
+    },
+    {
+      "key": "push_agent",
+      "name": "📽推送",
+      "type": 3,
+      "api": "csp_PushAgent",
+      "playerType": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": "http://127.0.0.1:9978/file/tvboxqq/tok.txt"
+    },
+    {
+      "key": "drpy_js_榜单荐片b1",
+      "name": "⭕仅供测试请24小时删除",
+      "type": 3,
+      "api": "csp_DouDou",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "push_agenat2",
+      "name": "💞仅供测试<",
+      "type": 3,
+      "api": "csp_Push",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "http://127.0.0.1:9978/file/tvboxqq/token.txt"
+    }
+  ],
+  "parses": [
+    {
+      "name": "通用",
+      "type": 0,
+      "url": "https://jx.xmflv.com/?url="
+    }
+  ],
+  "rules": []
+}
