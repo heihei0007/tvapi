@@ -1,3 +1,7 @@
+王子多情zb固定.txt|20270102|273.0K|http://wangziduoqing.cn/yuan/zb.txt|固定清单|null|
+看电视呗直播.txt|20270102|94.9K|http://8.138.7.223/live.txt|固定清单|null|
+DG直播.txt|20270102|105.1K|http://1.94.31.214/live/live9/dgtv.txt|固定清单|null|
+天空直播.txt|20270102|67.2K|http://west.shaonv.me/tvbox/live.txt|固定清单|null|
 综合直播.php|20270102|41.9K|http://193.123.86.190:14888/TV/iptv.php|124_223_214_31_124|bingcha/1.1 (mianfeifenxiang)|
 百宝箱箱.txt|20270102|569B|https://live.iptv365.org/live.txt|2|null|
 IPV6.txt|20270102|36.6K|https://play.iptv365.org/骚零/lives/IPV6.txt|22|null|
@@ -287,10 +291,6 @@ SAO07线.txt|20270102|71.8K|https://gh-proxy.org/https:/raw.githubusercontent.co
 ipv66线.txt|20270102|151.0K|https://fastly.jsdelivr.net/gh/qist/tvbox@master/tvboxtv.txt|饭太硬_道长|okhttp/3.8.1|
 初秋语1线.txt|20270102|15.7K|https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/list.txt|高天流云|null|
 初秋语2线.txt|20270102|15.7K|https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/list.txt|高天流云js|null|
-王子多情zb固定.txt|20270101|273.0K|http://wangziduoqing.cn/yuan/zb.txt|固定清单|null|
-看电视呗直播.txt|20270101|94.9K|http://8.138.7.223/live.txt|固定清单|null|
-DG直播.txt|20270101|83.1K|http://1.94.31.214/live/live9/dgtv.txt|固定清单|null|
-天空直播.txt|20270101|67.2K|http://west.shaonv.me/tvbox/live.txt|固定清单|null|
 liveipv6m3u.m3u|20261231|24.6K|https://live.fanmingming.com/tv/m3u/ipv6.m3u|3043_kstore_sp_bh|okhttp/3.15|
 SMT直播py.txt|20270101|67.9K|https://bh.bhkj.de5.net/smt2.txt|3043_kstore_sp_bhkj|null|
 范明明需开启V6网络.m3u|20261103|12.5K|https://nos.netease.com/ysf/3d75a78a0fc7ede372c03598d6d10367.m3u|宝盒|null|
