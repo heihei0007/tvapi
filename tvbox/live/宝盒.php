@@ -3,7 +3,7 @@
 #EXTM3U x-tvg-url="https://epg.catvod.com/epg.xml"
 #EXTINF:-1 tvg-name="可以打赏" tvg-logo="https://logo.catvod.com/可以打赏.png" group-title="宝盒BOX",小程序【宝盒BOX】
 https://gitee.com/baohe2025/bh/raw/master/bh.mp4
-[session-c64f559e] Route error: The Repository has been blocked. see: https://gitee.com/zy2zy7/iptv_alive
+[session-294175a1] Route error: The Repository has been blocked. see: https://gitee.com/zy2zy7/iptv_alive
 #EXTINF:-1 tvg-name="007电影" tvg-logo="https://logo.catvod.com/007电影.png" group-title="虎牙.电影",007电影
 https://lunbo.ottiptv.cc/huya/23903085
 #EXTINF:-1 tvg-name="梁家辉" tvg-logo="https://logo.catvod.com/梁家辉.png" group-title="虎牙.电影",梁家辉
